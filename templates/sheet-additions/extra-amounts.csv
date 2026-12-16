@@ -1,0 +1,8 @@
+No.,What it is,Name in the wording,Denmark,Would replace this fixed text,Used in
+A13,Day by which BAs ideally book the coming week,{book_by},Friday,(not in the sheet yet),Q1
+A14,How far ahead BAs can book,{booking_window},2 weeks,(not in the sheet yet),Q1
+A15,Most missions a BA can do in a day,{max_per_day},3 missions,(not in the sheet yet),Q1
+A16,How close to the pin BAs must be to check in,{check_in_distance},100 meters,"""Be at your pin""",Q9
+A17,Longest wait in a quiet spot before moving,{quiet_spot_wait},20 minutes,"""20 minutes"" written into Q17",Q17
+A18,Who to tell when a mission is at risk right now,{urgent_contact},your group chat or the app chat,"""Message us in the app chat"" in Q10","Q10, Q11"
+A19,What to do out of hours or at weekends,{out_of_hours},"do your mission anyway, with a manual check-in in the app chat",(not in the sheet yet),"Q10, Q32"

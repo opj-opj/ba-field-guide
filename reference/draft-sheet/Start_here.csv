@@ -1,0 +1,35 @@
+,Field guide
+,Write the answers brand ambassadors (BAs) read on the website and get from the chat agent.
+
+,Three things to know
+,1.  Type only in the white boxes. The grey cells fill themselves in.
+,"2.  Leave a box empty, and BAs read the shared wording. Write in it, and BAs in your country read your version instead."
+,3.  BAs see your changes after you choose Field guide > Publish in the menu at the top (we are adding this menu; it isn't there yet).
+
+,What do you want to do?
+,I want to,Open this tab,Then
+,"Change an amount, such as a charge",Your country,Find it at the top of the tab. Type the new amount in column F.
+,Change an answer for my country,Your country,Find the question. Type your short answer in column F and the steps in column G.
+,See what BAs in a city read,Your country,Choose the city in cell E2. Read column E.
+,Change something for one city only,City changes,"In the next empty row, choose the city and what is different. Then type the city's version."
+,Change the pickup times,Pickup times,"Type over last week's times, or use the next empty row."
+,Change a heading or a topic name,Website text,Type the new text in column C.
+,Change the wording for every country,Shared wording,Type in columns F and G. Countries with their own version keep it.
+,See what BAs asked and did not find,Questions to answer,Write the answer on your country's tab. Then choose Answer written.
+
+,Start from the shared wording
+,"To change only a few words, open the Shared wording tab and copy the white boxes in columns F and G for that question."
+,"Paste them into columns F and G of the same question on your tab, and change the words you need. Keep the names in curly brackets."
+
+,Add a new country
+,1.  Open the Countries and cities tab. Add the country on the left and at least one of its cities on the right.
+,2.  Right-click the New country tab at the bottom of the screen and choose Duplicate.
+,"3.  Right-click the copy, choose Rename, and type the country's name exactly as you typed it in step 1."
+,"4.  On the new tab, choose the country in cell C2."
+,"5.  Fill in everything marked MISSING in red, starting with the amounts at the top."
+,6.  Add each city's times on the Pickup times tab. Then choose Field guide > Publish.
+
+,How far each country is
+,Country,Owner,"Answers ready, for the city shown on the country's tab"
+,Denmark,Name here,Copenhagen: 30 of 30 answers ready. Nothing is missing.
+,United States,Name here,"New York: 13 of 29 answers ready. Still missing: Q1, Q3, Q5, Q7, Q8, Q10, Q11, Q13, Q16, Q19, Q21, Q22, Q23, Q24, Q25, Q27"

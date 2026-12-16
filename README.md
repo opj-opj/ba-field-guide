@@ -1,0 +1,42 @@
+# BA Field Guide
+
+The brand ambassador (BA) field guide: every answer a BA needs, from booking a mission to getting paid. It started in Denmark in September 2026 (Olivia Polins-Jones). It's now being set up so every country can use it, with an AI agent in the Oppizi app chat answering from it.
+
+- **Live (Denmark):** https://old-hall-2170.opjtrash.workers.dev
+- **Showcase** (connected and per-country pages, sample data): https://square-mode-857c.opjtrash.workers.dev
+
+## Start here
+| Doc | What's in it |
+|---|---|
+| [docs/00-brief.md](docs/00-brief.md) | How the guide was received, Scott's proposed design, and every design point raised |
+| [docs/01-answers-to-the-ai-team.md](docs/01-answers-to-the-ai-team.md) | An answer to every point and question from the AI team and NYC |
+| [docs/02-how-the-denmark-guide-works.md](docs/02-how-the-denmark-guide-works.md) | What BAs see, how search and routing work, how it stays correct |
+| [docs/03-build-and-deploy.md](docs/03-build-and-deploy.md) | Building the site, deploying to Cloudflare, exporting the content |
+| [docs/04-content-rules-and-logic.md](docs/04-content-rules-and-logic.md) | Writing rules, how an answer is built, the 30 answers mapped to the sheet, messages, urgent questions, search |
+| [docs/05-per-country-considerations.md](docs/05-per-country-considerations.md) | The four layers, the settings each country fills in, who to message per country, known differences |
+| [docs/06-sheet-review.md](docs/06-sheet-review.md) | The draft sheet checked against Denmark: what's right, what's missing, what to add |
+| [docs/07-team-leaders-and-pickup-sheets.md](docs/07-team-leaders-and-pickup-sheets.md) | The team leader role, the pickup sheets, and the proposal for the new system |
+| [docs/08-platform-connection-and-login.md](docs/08-platform-connection-and-login.md) | The four platform connections, tailored Notify messages, login and personal links |
+| [docs/09-agents-and-connectors.md](docs/09-agents-and-connectors.md) | The BA chat agent and the knowledge base agent: message types, tiers, cards, handoff, connectors |
+| [docs/10-rollout-plan.md](docs/10-rollout-plan.md) | Steps, owners and what to measure |
+| [docs/11-design-notes.md](docs/11-design-notes.md) | Olivia's design thoughts for later: open ideas, not conditions |
+| [docs/12-open-questions-and-conflicts.md](docs/12-open-questions-and-conflicts.md) | Conflicts in the content and decisions still needed |
+| [docs/13-editing-options.md](docs/13-editing-options.md) | Where ops edit it: the sheet, an ops-platform editor, a headless CMS and more, compared |
+
+## Templates
+- `templates/new-country-checklist.md`: setting up a country, step by step
+- `templates/country-settings.csv`: every setting, with Denmark's values as the example
+- `templates/answer-template.csv`: the portable fields for one answer, whatever editor is used
+- `templates/sheet-additions/`: extra questions and amounts proposed for the draft sheet, with Denmark's wording from the guide
+- `templates/team-leader-pickup-sheet.csv` and `templates/team-leader-pickup-sheet-how-to.md`: a city's pickup sheet
+- `templates/messages/`: the 16 ready-to-send messages, onboarding welcomes, and outgoing (Notify) chat messages
+- `templates/agent/cards-and-handoff.md`: the change-request card, the other cards, the Slack handoff and the availability tracker
+- `templates/deploy-change-note.md`: a change note for each publish
+
+## Code and data
+- `src/`: the Denmark guide's source (build with `PREVIEW=0 python3 build.py` inside `src/`). See docs/03.
+- `data/knowledge-denmark.json`: Denmark's content as one file for an agent or a sheet: 30 answers, 16 messages, routing and 67 search patterns. Remake it with `python3 tools/export_knowledge.py`.
+- `reference/`: Scott's draft sheet (one CSV per tab), his preview site and his diagram, as shared on 15 December.
+
+## Privacy
+This repo holds no personal contact details. Team leader names and phone numbers, WhatsApp group invite links, storage addresses and pickup sheet ids are placeholders in `src/build.py`. The real values are only in Olivia's local copy.

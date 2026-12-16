@@ -1,0 +1,26 @@
+Amount names
+The amounts and times that shared wording can use. Each country fills in its own on its tab.
+"To add one, fill in the next empty row. It then appears on every country's tab, marked as missing until the country fills it in."
+No.,What it is,Name in the wording,Example,Used in
+,Type here. Managers see this name.,"Type here. Small letters, in curly brackets. Keep it the same once it is used.",Type here. Shows managers how to write theirs.,This column fills itself in.
+A1,Day new missions are posted,{posting_day},Tuesday,1 answer,,{posting_day}
+A2,Who to tell about a pickup problem,{pickup_contact},team leader,1 answer,,{pickup_contact}
+A3,Charge for a lost pack,{lost_pack},500 DKK,1 answer,,{lost_pack}
+A4,Hours we answer the app chat,{office_hours},"Monday to Friday, 9:00 AM to 5:30 PM",1 answer,,{office_hours}
+A5,How early BAs can check in,{check_in_opens},20 minutes,1 answer,,{check_in_opens}
+A6,How late BAs can check in,{check_in_closes},30 minutes,1 answer,,{check_in_closes}
+A7,Length of one mission,{mission_length},3 hours,1 answer,,{mission_length}
+A8,Pay for one mission,{pay_per_mission},450 DKK,1 answer,,{pay_per_mission}
+A9,Bonus for new customers,{bonus},7.5 DKK for every first-time customer who orders with your code,2 answers,,{bonus}
+A10,How long orders count for the bonus,{bonus_window},2 weeks,1 answer,,{bonus_window}
+A11,Referral reward for each person,{referral},"1,400 kr",1 answer,,{referral}
+A12,Missions a friend must complete,{referral_missions},8 missions,1 answer,,{referral_missions}
+A13,,,,,,{unused 13}
+A14,,,,,,{unused 14}
+A15,,,,,,{unused 15}
+A16,,,,,,{unused 16}
+
+These three fill themselves in. You can use them in any wording:
+,the city's times from the Pickup times tab,{pickup_times}
+,the name of the BA's city,{city}
+,the name of the BA's country,{country}

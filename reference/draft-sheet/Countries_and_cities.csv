@@ -1,0 +1,8 @@
+Countries and cities
+"Every country and city in the guide, and who looks after it. The owner keeps the answers right and publishes them."
+Countries are on the left and cities on the right. Use the next empty row.
+Country,Short name,Owner,Backup owner,Check,,City,Country,Short name,Owner,Backup owner,Pickup times BAs read
+Type here.,"Two letters, such as dk. Never change it.",Type a name.,Type a name.,This column fills itself in.,,Type here.,Choose from the list.,"Small letters, such as new-york. Never change it.",Type a name.,Type a name.,From the Pickup times tab.
+Denmark,dk,Name here,Name here,Good,,Copenhagen,Denmark,copenhagen,Name here,Name here,"Tuesday, 3:00 to 4:00 PM (sample time); Thursday, 3:00 to 4:00 PM (sample time)",Denmark|1,"Tuesday, 3:00 to 4:00 PM (sample time); Thursday, 3:00 to 4:00 PM (sample time)"
+United States,us,Name here,Name here,Good,,Aarhus,Denmark,aarhus,Name here,Name here,"Wednesday, 5:00 to 6:00 PM (sample time)",Denmark|2,"Wednesday, 5:00 to 6:00 PM (sample time)"
+,,,,,,New York,United States,new-york,Name here,Name here,MISSING. No pickup times yet.,United States|1

@@ -1,0 +1,331 @@
+Denmark,,,,Copenhagen: 30 of 30 answers ready,Nothing is missing.,,,,,,{pickup_times},,(this city's pickup times),,"Tuesday, 3:00 to 4:00 PM (sample time); Thursday, 3:00 to 4:00 PM (sample time)"
+Country,,Denmark,Show this city,Copenhagen,Choose another city to see what BAs read there.,,,,,,{city},,(the city's name),,Copenhagen
+Owner: Name here,,,,"Type only in the white boxes. For something only one city does differently, use the City changes tab.",,,,,,,{country},,Denmark,,Denmark
+No.,Topic,Question or amount,Where it comes from,What BAs read,"Short answer, or the amount",Steps,Good to know,Picture,Shared wording,,,,,,Copenhagen
+,,,Red means missing.,For the city chosen above. This column fills itself in.,Type here. Empty means BAs read the shared wording.,"Type here. One step on each line. New line: Ctrl+Enter, or Cmd+Enter on a Mac.",Optional. One short note.,Optional. A link or file name.,To compare with your own version.
+Amounts and times. The shared wording uses these.,,,,,,,,,,,,,,,,,,Copenhagen,1
+A1,,Day new missions are posted,Filled in,Tuesday,Tuesday,,,,For example: Tuesday,,{posting_day},,Tuesday,,Tuesday,,,Aarhus,2
+A2,,Who to tell about a pickup problem,Filled in,team leader,team leader,,,,For example: team leader,,{pickup_contact},,team leader,,team leader,,,,3
+A3,,Charge for a lost pack,Filled in,500 DKK,500 DKK,,,,For example: 500 DKK,,{lost_pack},,500 DKK,,500 DKK,,,,4
+A4,,Hours we answer the app chat,Filled in,"Monday to Friday, 9:00 AM to 5:30 PM","Monday to Friday, 9:00 AM to 5:30 PM",,,,"For example: Monday to Friday, 9:00 AM to 5:30 PM",,{office_hours},,"Monday to Friday, 9:00 AM to 5:30 PM",,"Monday to Friday, 9:00 AM to 5:30 PM",,,,5
+A5,,How early BAs can check in,Filled in,20 minutes,20 minutes,,,,For example: 20 minutes,,{check_in_opens},,20 minutes,,20 minutes,,,,6
+A6,,How late BAs can check in,Filled in,30 minutes,30 minutes,,,,For example: 30 minutes,,{check_in_closes},,30 minutes,,30 minutes,,,,7
+A7,,Length of one mission,Filled in,3 hours,3 hours,,,,For example: 3 hours,,{mission_length},,3 hours,,3 hours,,,,8
+A8,,Pay for one mission,Filled in,450 DKK,450 DKK,,,,For example: 450 DKK,,{pay_per_mission},,450 DKK,,450 DKK,,,,9
+A9,,Bonus for new customers,Filled in,7.5 DKK for every first-time customer who orders with your code,7.5 DKK for every first-time customer who orders with your code,,,,For example: 7.5 DKK for every first-time customer who orders with your code,,{bonus},,7.5 DKK for every first-time customer who orders with your code,,7.5 DKK for every first-time customer who orders with your code,,,,10
+A10,,How long orders count for the bonus,Filled in,2 weeks,2 weeks,,,,For example: 2 weeks,,{bonus_window},,2 weeks,,2 weeks,,,,11
+A11,,Referral reward for each person,Filled in,"1,400 kr","1,400 kr",,,,"For example: 1,400 kr",,{referral},,"1,400 kr",,"1,400 kr",,,,12
+A12,,Missions a friend must complete,Filled in,8 missions,8 missions,,,,For example: 8 missions,,{referral_missions},,8 missions,,8 missions,,,,13
+A13,,,,,,,,,,,{unused 13},,[ADD: ],,[ADD: ],,,,14
+A14,,,,,,,,,,,{unused 14},,[ADD: ],,[ADD: ],,,,15
+A15,,,,,,,,,,,{unused 15},,[ADD: ],,[ADD: ],,,,16
+A16,,,,,,,,,,,{unused 16},,[ADD: ],,[ADD: ],,,,17
+Answers,,,,,,,,,,,,,,,,,,,18
+Q1,Booking missions,"When can I book, and how many missions?","Shared wording, with your amounts","Missions are posted every Tuesday, for the coming week.
+• Book as far ahead as you can. The more you book, the more you earn.
+• Booking for today or tomorrow is fine if you already have enough packs.",,,,,Same as column E.,,"Missions are posted every {posting_day}, for the coming week.
+• Book as far ahead as you can. The more you book, the more you earn.
+• Booking for today or tomorrow is fine if you already have enough packs.","Missions are posted every {posting_day}, for the coming week.
+• Book as far ahead as you can. The more you book, the more you earn.
+• Booking for today or tomorrow is fine if you already have enough packs.","Missions are posted every Tuesday, for the coming week.
+• Book as far ahead as you can. The more you book, the more you earn.
+• Booking for today or tomorrow is fine if you already have enough packs.",,"Missions are posted every {posting_day}, for the coming week.
+• Book as far ahead as you can. The more you book, the more you earn.
+• Booking for today or tomorrow is fine if you already have enough packs.",1,,,19
+Q2,Booking missions,Can I do missions with a friend?,Shared wording,"Yes. Message us in the app chat with the date, time, location and your friend's name.
+• You each do your own mission, so your results count for you and theirs for them.",,,,,Same as column E.,,"Yes. Message us in the app chat with the date, time, location and your friend's name.
+• You each do your own mission, so your results count for you and theirs for them.","Yes. Message us in the app chat with the date, time, location and your friend's name.
+• You each do your own mission, so your results count for you and theirs for them.","Yes. Message us in the app chat with the date, time, location and your friend's name.
+• You each do your own mission, so your results count for you and theirs for them.",,"Yes. Message us in the app chat with the date, time, location and your friend's name.
+• You each do your own mission, so your results count for you and theirs for them.",1,,,20
+Q3,Booking missions,I can't make a mission I've booked. What should I do?,Denmark version,"Send a change request as early as you can, with the new day and time you'd like.
+• Before the day: ask to move it, not cancel it. You're paid per completed mission.
+• On the day: message us before your start time.
+• More than 30 minutes late and the mission is cancelled.","Send a change request as early as you can, with the new day and time you'd like.","Before the day: ask to move it, not cancel it. You're paid per completed mission.
+On the day: message us before your start time.
+More than 30 minutes late and the mission is cancelled.",,,There is no shared wording. Every country writes its own.,,,"Send a change request as early as you can, with the new day and time you'd like.
+• Before the day: ask to move it, not cancel it. You're paid per completed mission.
+• On the day: message us before your start time.
+• More than 30 minutes late and the mission is cancelled.","Send a change request as early as you can, with the new day and time you'd like.
+• Before the day: ask to move it, not cancel it. You're paid per completed mission.
+• On the day: message us before your start time.
+• More than 30 minutes late and the mission is cancelled.",,"Send a change request as early as you can, with the new day and time you'd like.
+• Before the day: ask to move it, not cancel it. You're paid per completed mission.
+• On the day: message us before your start time.
+• More than 30 minutes late and the mission is cancelled.",1,,,21
+Q4,Booking missions,I can't log in to the app,Shared wording,"Try these in order, logging in again after each one.
+• Check your email and password, or tap Forgot Password.
+• Switch to a different network.
+• Update the app, then restart your phone.
+• Still stuck? Message your team leader.",,,,,Same as column E.,,"Try these in order, logging in again after each one.
+• Check your email and password, or tap Forgot Password.
+• Switch to a different network.
+• Update the app, then restart your phone.
+• Still stuck? Message your team leader.","Try these in order, logging in again after each one.
+• Check your email and password, or tap Forgot Password.
+• Switch to a different network.
+• Update the app, then restart your phone.
+• Still stuck? Message your team leader.","Try these in order, logging in again after each one.
+• Check your email and password, or tap Forgot Password.
+• Switch to a different network.
+• Update the app, then restart your phone.
+• Still stuck? Message your team leader.",,"Try these in order, logging in again after each one.
+• Check your email and password, or tap Forgot Password.
+• Switch to a different network.
+• Update the app, then restart your phone.
+• Still stuck? Message your team leader.",1,,,22
+Q5,Pickups and packs,When and where are the pickups in my city?,"Shared wording, with your amounts","Tuesday, 3:00 to 4:00 PM (sample time); Thursday, 3:00 to 4:00 PM (sample time).
+• Book your missions first, then come any time in the hour.
+• Give the pickup notice in the group chat a thumbs up if you're coming.",,,,,Same as column E.,,"{pickup_times}.
+• Book your missions first, then come any time in the hour.
+• Give the pickup notice in the group chat a thumbs up if you're coming.","{pickup_times}.
+• Book your missions first, then come any time in the hour.
+• Give the pickup notice in the group chat a thumbs up if you're coming.","(this city's pickup times).
+• Book your missions first, then come any time in the hour.
+• Give the pickup notice in the group chat a thumbs up if you're coming.",,"{pickup_times}.
+• Book your missions first, then come any time in the hour.
+• Give the pickup notice in the group chat a thumbs up if you're coming.",1,,,23
+Q6,Pickups and packs,How do I scan my packs into the app?,Shared wording,"Scan each pack as soon as you get it.
+• Open the menu and tap Pickup.
+• Scan the QR code on the pack, with your phone right up close.
+• Do it once for every pack. If a pack isn't scanned, you can't check in with it.",,,,,Same as column E.,,"Scan each pack as soon as you get it.
+• Open the menu and tap Pickup.
+• Scan the QR code on the pack, with your phone right up close.
+• Do it once for every pack. If a pack isn't scanned, you can't check in with it.","Scan each pack as soon as you get it.
+• Open the menu and tap Pickup.
+• Scan the QR code on the pack, with your phone right up close.
+• Do it once for every pack. If a pack isn't scanned, you can't check in with it.","Scan each pack as soon as you get it.
+• Open the menu and tap Pickup.
+• Scan the QR code on the pack, with your phone right up close.
+• Do it once for every pack. If a pack isn't scanned, you can't check in with it.",,"Scan each pack as soon as you get it.
+• Open the menu and tap Pickup.
+• Scan the QR code on the pack, with your phone right up close.
+• Do it once for every pack. If a pack isn't scanned, you can't check in with it.",1,,,24
+Q7,Pickups and packs,None of the pickup times work for me,"Shared wording, with your amounts","Check every pickup on your city's schedule first, and plan your week around one.
+• Still can't make any? Tell your team leader as early as you can, before your missions.",,,,,Same as column E.,,"Check every pickup on your city's schedule first, and plan your week around one.
+• Still can't make any? Tell your {pickup_contact} as early as you can, before your missions.","Check every pickup on your city's schedule first, and plan your week around one.
+• Still can't make any? Tell your {pickup_contact} as early as you can, before your missions.","Check every pickup on your city's schedule first, and plan your week around one.
+• Still can't make any? Tell your team leader as early as you can, before your missions.",,"Check every pickup on your city's schedule first, and plan your week around one.
+• Still can't make any? Tell your {pickup_contact} as early as you can, before your missions.",1,,,25
+Q8,Pickups and packs,How do I look after my packs and jacket?,"Shared wording, with your amounts","One new, unopened pack per mission. Keep them somewhere safe until then.
+• Never reuse leftover flyers on another mission.
+• A lost pack costs 500 DKK.",,,,,Same as column E.,,"One new, unopened pack per mission. Keep them somewhere safe until then.
+• Never reuse leftover flyers on another mission.
+• A lost pack costs {lost_pack}.","One new, unopened pack per mission. Keep them somewhere safe until then.
+• Never reuse leftover flyers on another mission.
+• A lost pack costs {lost_pack}.","One new, unopened pack per mission. Keep them somewhere safe until then.
+• Never reuse leftover flyers on another mission.
+• A lost pack costs 500 DKK.",,"One new, unopened pack per mission. Keep them somewhere safe until then.
+• Never reuse leftover flyers on another mission.
+• A lost pack costs {lost_pack}.",1,,,26
+Q9,Checking in and out,How do I check in?,Shared wording,"Be at your pin, then tap Check in and follow the steps.
+• Take a photo of the whole, unopened pack.
+• Take a clear photo of the code, then pick the matching code.
+• Take a selfie in your campaign jacket.",,,,,Same as column E.,,"Be at your pin, then tap Check in and follow the steps.
+• Take a photo of the whole, unopened pack.
+• Take a clear photo of the code, then pick the matching code.
+• Take a selfie in your campaign jacket.","Be at your pin, then tap Check in and follow the steps.
+• Take a photo of the whole, unopened pack.
+• Take a clear photo of the code, then pick the matching code.
+• Take a selfie in your campaign jacket.","Be at your pin, then tap Check in and follow the steps.
+• Take a photo of the whole, unopened pack.
+• Take a clear photo of the code, then pick the matching code.
+• Take a selfie in your campaign jacket.",,"Be at your pin, then tap Check in and follow the steps.
+• Take a photo of the whole, unopened pack.
+• Take a clear photo of the code, then pick the matching code.
+• Take a selfie in your campaign jacket.",1,,,27
+Q10,Checking in and out,I can't check in,"Shared wording, with your amounts","Your pack probably isn't scanned in yet.
+• Scan it in the Pickup tab.
+• Close the app completely, open it and try again.
+• Still stuck? Message us in the app chat. We answer Monday to Friday, 9:00 AM to 5:30 PM.",,,,,Same as column E.,,"Your pack probably isn't scanned in yet.
+• Scan it in the Pickup tab.
+• Close the app completely, open it and try again.
+• Still stuck? Message us in the app chat. We answer {office_hours}.","Your pack probably isn't scanned in yet.
+• Scan it in the Pickup tab.
+• Close the app completely, open it and try again.
+• Still stuck? Message us in the app chat. We answer {office_hours}.","Your pack probably isn't scanned in yet.
+• Scan it in the Pickup tab.
+• Close the app completely, open it and try again.
+• Still stuck? Message us in the app chat. We answer Monday to Friday, 9:00 AM to 5:30 PM.",,"Your pack probably isn't scanned in yet.
+• Scan it in the Pickup tab.
+• Close the app completely, open it and try again.
+• Still stuck? Message us in the app chat. We answer {office_hours}.",1,,,28
+Q11,Checking in and out,"When can I check in, and what if I'm running late?","Shared wording, with your amounts","From 20 minutes before your start time to 30 minutes after.
+• Any later and the mission is cancelled.
+• Running late? Tell your team leader straight away and ask to move your start time.",,,,,Same as column E.,,"From {check_in_opens} before your start time to {check_in_closes} after.
+• Any later and the mission is cancelled.
+• Running late? Tell your team leader straight away and ask to move your start time.","From {check_in_opens} before your start time to {check_in_closes} after.
+• Any later and the mission is cancelled.
+• Running late? Tell your team leader straight away and ask to move your start time.","From 20 minutes before your start time to 30 minutes after.
+• Any later and the mission is cancelled.
+• Running late? Tell your team leader straight away and ask to move your start time.",,"From {check_in_opens} before your start time to {check_in_closes} after.
+• Any later and the mission is cancelled.
+• Running late? Tell your team leader straight away and ask to move your start time.",1,,,29
+Q12,Checking in and out,When and how do I check out?,Shared wording,"When your pack is empty, or at the end of your mission time, whichever comes first.
+• Tap Check out and enter how many flyers you have left.
+• Give any leftovers to your team leader at your next pickup.",,,,,Same as column E.,,"When your pack is empty, or at the end of your mission time, whichever comes first.
+• Tap Check out and enter how many flyers you have left.
+• Give any leftovers to your team leader at your next pickup.","When your pack is empty, or at the end of your mission time, whichever comes first.
+• Tap Check out and enter how many flyers you have left.
+• Give any leftovers to your team leader at your next pickup.","When your pack is empty, or at the end of your mission time, whichever comes first.
+• Tap Check out and enter how many flyers you have left.
+• Give any leftovers to your team leader at your next pickup.",,"When your pack is empty, or at the end of your mission time, whichever comes first.
+• Tap Check out and enter how many flyers you have left.
+• Give any leftovers to your team leader at your next pickup.",1,,,30
+Q13,How to do a mission,"What's the offer, and what do I say?",Denmark version,"200 DKK off Uber Eats across the first 2 orders, for new customers.
+• 150 DKK minimum on every order.
+• Expires 31 March 2027.","200 DKK off Uber Eats across the first 2 orders, for new customers.","150 DKK minimum on every order.
+Expires 31 March 2027.",,,There is no shared wording. Every country writes its own.,,,"200 DKK off Uber Eats across the first 2 orders, for new customers.
+• 150 DKK minimum on every order.
+• Expires 31 March 2027.","200 DKK off Uber Eats across the first 2 orders, for new customers.
+• 150 DKK minimum on every order.
+• Expires 31 March 2027.",,"200 DKK off Uber Eats across the first 2 orders, for new customers.
+• 150 DKK minimum on every order.
+• Expires 31 March 2027.",1,,,31
+Q14,How to do a mission,How do I hand out flyers properly?,Shared wording,"Every person gets eye contact, the offer, and a flyer in their hand.
+• Smile first, then say the offer before they reach you.
+• Extend your arm fully, flyer face up.
+• Be persistent, never pushy.",,,,,Same as column E.,,"Every person gets eye contact, the offer, and a flyer in their hand.
+• Smile first, then say the offer before they reach you.
+• Extend your arm fully, flyer face up.
+• Be persistent, never pushy.","Every person gets eye contact, the offer, and a flyer in their hand.
+• Smile first, then say the offer before they reach you.
+• Extend your arm fully, flyer face up.
+• Be persistent, never pushy.","Every person gets eye contact, the offer, and a flyer in their hand.
+• Smile first, then say the offer before they reach you.
+• Extend your arm fully, flyer face up.
+• Be persistent, never pushy.",,"Every person gets eye contact, the offer, and a flyer in their hand.
+• Smile first, then say the offer before they reach you.
+• Extend your arm fully, flyer face up.
+• Be persistent, never pushy.",1,,,32
+Q15,How to do a mission,Nobody is taking flyers,Shared wording,"Stay positive and keep going. Numbers often dip while you look for a better spot.
+• Move to where the people are, then carry on as normal.",,,,,Same as column E.,,"Stay positive and keep going. Numbers often dip while you look for a better spot.
+• Move to where the people are, then carry on as normal.","Stay positive and keep going. Numbers often dip while you look for a better spot.
+• Move to where the people are, then carry on as normal.","Stay positive and keep going. Numbers often dip while you look for a better spot.
+• Move to where the people are, then carry on as normal.",,"Stay positive and keep going. Numbers often dip while you look for a better spot.
+• Move to where the people are, then carry on as normal.",1,,,33
+Q16,How to do a mission,How long is a mission?,"Shared wording, with your amounts","3 hours, or until your whole pack is handed out, whichever comes first.
+• Your time starts when you check in.",,,,,Same as column E.,,"{mission_length}, or until your whole pack is handed out, whichever comes first.
+• Your time starts when you check in.","{mission_length}, or until your whole pack is handed out, whichever comes first.
+• Your time starts when you check in.","3 hours, or until your whole pack is handed out, whichever comes first.
+• Your time starts when you check in.",,"{mission_length}, or until your whole pack is handed out, whichever comes first.
+• Your time starts when you check in.",1,,,34
+Q17,Help on the spot,My spot is empty. Can I move?,Shared wording,"Yes, move.
+• Never wait more than 20 minutes.
+• Post “It's quiet here, moving to ___” in the group chat and go. No need to wait for a reply.
+• Stay nearby, somewhere you know is busy.",,,,,Same as column E.,,"Yes, move.
+• Never wait more than 20 minutes.
+• Post “It's quiet here, moving to ___” in the group chat and go. No need to wait for a reply.
+• Stay nearby, somewhere you know is busy.","Yes, move.
+• Never wait more than 20 minutes.
+• Post “It's quiet here, moving to ___” in the group chat and go. No need to wait for a reply.
+• Stay nearby, somewhere you know is busy.","Yes, move.
+• Never wait more than 20 minutes.
+• Post “It's quiet here, moving to ___” in the group chat and go. No need to wait for a reply.
+• Stay nearby, somewhere you know is busy.",,"Yes, move.
+• Never wait more than 20 minutes.
+• Post “It's quiet here, moving to ___” in the group chat and go. No need to wait for a reply.
+• Stay nearby, somewhere you know is busy.",1,,,35
+Q18,Help on the spot,"What does every mission need, to count?",Shared wording,"Hand out for the whole mission, moving with the flow of people.
+• Keep your jacket on, and the app open with location on.
+• Stay on public ground. At a station, stand outside.",,,,,Same as column E.,,"Hand out for the whole mission, moving with the flow of people.
+• Keep your jacket on, and the app open with location on.
+• Stay on public ground. At a station, stand outside.","Hand out for the whole mission, moving with the flow of people.
+• Keep your jacket on, and the app open with location on.
+• Stay on public ground. At a station, stand outside.","Hand out for the whole mission, moving with the flow of people.
+• Keep your jacket on, and the app open with location on.
+• Stay on public ground. At a station, stand outside.",,"Hand out for the whole mission, moving with the flow of people.
+• Keep your jacket on, and the app open with location on.
+• Stay on public ground. At a station, stand outside.",1,,,36
+Q19,Help on the spot,The weather has turned bad,Denmark version,"Tell us in the group chat straight away. Your safety comes first.
+• We'll move your mission, cancel it, or end it early and pay you for the part you've done.
+• Just a short shower? You can wait it out.",Tell us in the group chat straight away. Your safety comes first.,"We'll move your mission, cancel it, or end it early and pay you for the part you've done.
+Just a short shower? You can wait it out.",,,There is no shared wording. Every country writes its own.,,,"Tell us in the group chat straight away. Your safety comes first.
+• We'll move your mission, cancel it, or end it early and pay you for the part you've done.
+• Just a short shower? You can wait it out.","Tell us in the group chat straight away. Your safety comes first.
+• We'll move your mission, cancel it, or end it early and pay you for the part you've done.
+• Just a short shower? You can wait it out.",,"Tell us in the group chat straight away. Your safety comes first.
+• We'll move your mission, cancel it, or end it early and pay you for the part you've done.
+• Just a short shower? You can wait it out.",1,,,37
+Q20,Help on the spot,The police or a security guard came over,Shared wording,"Stay calm, be respectful, and move.
+• It usually means you've walked onto private land by mistake.
+• Never argue. Not sure what to do? Call your team leader.",,,,,Same as column E.,,"Stay calm, be respectful, and move.
+• It usually means you've walked onto private land by mistake.
+• Never argue. Not sure what to do? Call your team leader.","Stay calm, be respectful, and move.
+• It usually means you've walked onto private land by mistake.
+• Never argue. Not sure what to do? Call your team leader.","Stay calm, be respectful, and move.
+• It usually means you've walked onto private land by mistake.
+• Never argue. Not sure what to do? Call your team leader.",,"Stay calm, be respectful, and move.
+• It usually means you've walked onto private land by mistake.
+• Never argue. Not sure what to do? Call your team leader.",1,,,38
+Q21,Pay and bonuses,When will I get paid?,Denmark version,"On a Friday, two weeks after the week of your missions.
+• Missions from Monday to Sunday are paid together.
+• Your invoice shows in the app on the Wednesday before.","On a Friday, two weeks after the week of your missions.","Missions from Monday to Sunday are paid together.
+Your invoice shows in the app on the Wednesday before.",,,There is no shared wording. Every country writes its own.,,,"On a Friday, two weeks after the week of your missions.
+• Missions from Monday to Sunday are paid together.
+• Your invoice shows in the app on the Wednesday before.","On a Friday, two weeks after the week of your missions.
+• Missions from Monday to Sunday are paid together.
+• Your invoice shows in the app on the Wednesday before.",,"On a Friday, two weeks after the week of your missions.
+• Missions from Monday to Sunday are paid together.
+• Your invoice shows in the app on the Wednesday before.",1,,,39
+Q22,Pay and bonuses,How much do I get paid?,"Shared wording, with your amounts","450 DKK for every completed mission, plus 7.5 DKK for every first-time customer who orders with your code.
+• Finished your pack early? Check out, and you're still paid the full amount.",,,,,Same as column E.,,"{pay_per_mission} for every completed mission, plus {bonus}.
+• Finished your pack early? Check out, and you're still paid the full amount.","{pay_per_mission} for every completed mission, plus {bonus}.
+• Finished your pack early? Check out, and you're still paid the full amount.","450 DKK for every completed mission, plus 7.5 DKK for every first-time customer who orders with your code.
+• Finished your pack early? Check out, and you're still paid the full amount.",,"{pay_per_mission} for every completed mission, plus {bonus}.
+• Finished your pack early? Check out, and you're still paid the full amount.",1,,,40
+Q23,Pay and bonuses,How do bonuses work?,"Shared wording, with your amounts","7.5 DKK for every first-time customer who orders with your code.
+• Orders count for 2 weeks after your mission.",,,,,Same as column E.,,"{bonus}.
+• Orders count for {bonus_window} after your mission.","{bonus}.
+• Orders count for {bonus_window} after your mission.","7.5 DKK for every first-time customer who orders with your code.
+• Orders count for 2 weeks after your mission.",,"{bonus}.
+• Orders count for {bonus_window} after your mission.",1
+Q24,Pay and bonuses,What do I need to set up to get paid?,Denmark version,"Add your bank details in My Profile before your first pay day.
+• Any EU bank account works. It doesn't have to be Danish.",Add your bank details in My Profile before your first pay day.,Any EU bank account works. It doesn't have to be Danish.,,,There is no shared wording. Every country writes its own.,,,"Add your bank details in My Profile before your first pay day.
+• Any EU bank account works. It doesn't have to be Danish.","Add your bank details in My Profile before your first pay day.
+• Any EU bank account works. It doesn't have to be Danish.",,"Add your bank details in My Profile before your first pay day.
+• Any EU bank account works. It doesn't have to be Danish.",1
+Q25,Pay and bonuses,How does tax work?,Denmark version,"You report your income to SKAT yourself.
+• You're freelance, and you're paid the gross amount.",You report your income to SKAT yourself.,"You're freelance, and you're paid the gross amount.",,,There is no shared wording. Every country writes its own.,,,"You report your income to SKAT yourself.
+• You're freelance, and you're paid the gross amount.","You report your income to SKAT yourself.
+• You're freelance, and you're paid the gross amount.",,"You report your income to SKAT yourself.
+• You're freelance, and you're paid the gross amount.",1
+Q26,Promotions and referrals,How does the 8-mission bonus work?,Denmark version,"Do 8 missions in one week and get an extra 400 DKK, while the promotion is running.
+• The week runs Monday to Sunday.","Do 8 missions in one week and get an extra 400 DKK, while the promotion is running.",The week runs Monday to Sunday.,,,There is no shared wording. Every country writes its own.,,,"Do 8 missions in one week and get an extra 400 DKK, while the promotion is running.
+• The week runs Monday to Sunday.","Do 8 missions in one week and get an extra 400 DKK, while the promotion is running.
+• The week runs Monday to Sunday.",,"Do 8 missions in one week and get an extra 400 DKK, while the promotion is running.
+• The week runs Monday to Sunday.",1
+Q27,Promotions and referrals,How do referrals work?,"Shared wording, with your amounts","Invite a friend with Earn more in the menu.
+• You both get 1,400 kr once they've completed 8 missions.",,,,,Same as column E.,,"Invite a friend with Earn more in the menu.
+• You both get {referral} once they've completed {referral_missions}.","Invite a friend with Earn more in the menu.
+• You both get {referral} once they've completed {referral_missions}.","Invite a friend with Earn more in the menu.
+• You both get 1,400 kr once they've completed 8 missions.",,"Invite a friend with Earn more in the menu.
+• You both get {referral} once they've completed {referral_missions}.",1
+Q28,Your results,"What results count, and where do I see mine?",Shared wording,"Three results count on every mission: scans, sign-ups and first orders.
+• You can see scans and sign-ups in the app during your mission.",,,,,Same as column E.,,"Three results count on every mission: scans, sign-ups and first orders.
+• You can see scans and sign-ups in the app during your mission.","Three results count on every mission: scans, sign-ups and first orders.
+• You can see scans and sign-ups in the app during your mission.","Three results count on every mission: scans, sign-ups and first orders.
+• You can see scans and sign-ups in the app during your mission.",,"Three results count on every mission: scans, sign-ups and first orders.
+• You can see scans and sign-ups in the app during your mission.",1
+Q29,Your results,What does a good mission look like?,Shared wording,"Your whole pack handed out, person to person, with the offer every time.
+• You keep moving with the flow of people.",,,,,Same as column E.,,"Your whole pack handed out, person to person, with the offer every time.
+• You keep moving with the flow of people.","Your whole pack handed out, person to person, with the offer every time.
+• You keep moving with the flow of people.","Your whole pack handed out, person to person, with the offer every time.
+• You keep moving with the flow of people.",,"Your whole pack handed out, person to person, with the offer every time.
+• You keep moving with the flow of people.",1
+Q30,Your results,How are missions checked?,Shared wording,"Every mission is recorded in the app and compared with other missions automatically.
+• That's why location stays on the whole time.",,,,,Same as column E.,,"Every mission is recorded in the app and compared with other missions automatically.
+• That's why location stays on the whole time.","Every mission is recorded in the app and compared with other missions automatically.
+• That's why location stays on the whole time.","Every mission is recorded in the app and compared with other missions automatically.
+• That's why location stays on the whole time.",,"Every mission is recorded in the app and compared with other missions automatically.
+• That's why location stays on the whole time.",1
+Q31
+Q32
+Q33
+Q34
+Q35
+Q36
+Q37
+Q38
+Q39
+Q40

@@ -1,0 +1,4 @@
+answer_id,topic,question,short_answer,steps,good_to_know,picture,urgent,type,country,city,campaign,ready_to_send_message,who_to_contact,search_words,status,last_reviewed_by,last_reviewed_on
+cant-check-in,checking-in-and-out,I can't check in,Your pack probably isn't scanned in yet.,"Scan it in the Pickup tab.
+Close the app completely, open it and try again.
+Still stuck? {urgent_contact}. Weekends and out of hours: {out_of_hours}.",,,yes,fill,dk,,,Hi! I can't check in to my mission at [location]. I've scanned my pack in the Pickup tab and restarted the app. My pack code is [code].,group chat or app chat,no flyer codes available cant check in checkin not working start mission,approved,[name],[date]

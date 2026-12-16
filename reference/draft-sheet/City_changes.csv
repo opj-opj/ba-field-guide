@@ -1,0 +1,12 @@
+City changes
+For anything one city does differently from the rest of its country. Use one row for each answer or amount. A city with no rows here reads its country's answers.
+"Use the next empty row: choose the city, choose what is different, then type the city's version. To go back to the country's answer, clear the white boxes in the row."
+City,Country,What is different,Check,What BAs read without this row,"Short answer, or the amount",Steps,Good to know,Picture
+Choose from the list.,Fills itself in.,Choose a question or an amount from the list.,This column fills itself in.,This column fills itself in.,Type here.,"Type here. One step on each line. New line: Ctrl+Enter, or Cmd+Enter on a Mac.",Optional. One short note.,Optional. A link or file name.
+New York,United States,Q17 My spot is empty. Can I move?,BAs in New York read this row,"Yes, move.
+• Never wait more than 20 minutes.
+• Post “It's quiet here, moving to ___” in the group chat and go. No need to wait for a reply.
+• Stay nearby, somewhere you know is busy.","Ask your team lead before you move. (Example wording, for New York to confirm)","They'll approve a new spot inside the same area.
+Stay where you are until they reply.",,,Q17,New York|Q17,"Ask your team lead before you move. (Example wording, for New York to confirm)
+• They'll approve a new spot inside the same area.
+• Stay where you are until they reply."

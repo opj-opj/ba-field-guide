@@ -1,0 +1,28 @@
+Website text
+The headings and messages on the website's pages. They are the same in every country.
+You can use {city} or {country} in any of them. The website puts in the right name.
+No.,Where it appears,Text,Line under the name,Name in links
+,,Type here.,Type here. Topics only.,Never change it after publishing.
+W1,Home page: main heading,How can we help?,,home_title
+W2,Home page: line under the heading,"Answers for your city, from booking a mission to getting paid.",,home_intro
+W3,Home page: grey text in the search box,"Search, for example: late",,search_hint
+W4,Home page: heading above the urgent questions,On a mission now,,urgent_title
+W5,Every answer: heading of the note,Good to know,,note_title
+W6,Shown when an answer is missing,We don't have this answer for your city yet. Ask in the app chat and the team will help.,,missing_answer
+W7,Shown when a search finds nothing,"No answer for that yet. Try another word, or ask in the app chat.",,no_result
+W8
+W9
+W10
+Topics. The website shows them in this order.
+T1,Topic with 4 questions,Booking missions,"When to book, changing a mission",booking-missions
+T2,Topic with 4 questions,Pickups and packs,"Where to collect, scanning packs",pickups-and-packs
+T3,Topic with 4 questions,Checking in and out,"Steps, times, problems",checking-in-and-out
+T4,Topic with 4 questions,How to do a mission,The offer and handing out,how-to-do-a-mission
+T5,Topic with 4 questions,Help on the spot,"Quiet spot, weather, security",help-on-the-spot
+T6,Topic with 5 questions,Pay and bonuses,"Pay days, bank, tax",pay-and-bonuses
+T7,Topic with 2 questions,Promotions and referrals,Extra ways to earn,promotions-and-referrals
+T8,Topic with 3 questions,Your results,"What counts, how it's checked",your-results
+T9,Spare row for a new topic,,,topic-9
+T10,Spare row for a new topic,,,topic-10
+T11,Spare row for a new topic,,,topic-11
+T12,Spare row for a new topic,,,topic-12

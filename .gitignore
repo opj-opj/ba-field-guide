@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+src/site/
+src/site-preview/
+src/site-poc/
+src/ba-field-guide.html
+src/ba-field-guide-preview.html
+.DS_Store

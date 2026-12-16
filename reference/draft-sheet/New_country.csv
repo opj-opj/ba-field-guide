@@ -1,0 +1,278 @@
+New country,,,,Choose the country in cell C2.,,,,,,,{pickup_times},,(this city's pickup times),,[ADD: pickup times]
+Country,,,Show this city,,Choose another city to see what BAs read there.,,,,,,{city},,(the city's name)
+Choose the country in the white box above.,,,,"Type only in the white boxes. For something only one city does differently, use the City changes tab.",,,,,,,{country}
+No.,Topic,Question or amount,Where it comes from,What BAs read,"Short answer, or the amount",Steps,Good to know,Picture,Shared wording
+,,,Red means missing.,For the city chosen above. This column fills itself in.,Type here. Empty means BAs read the shared wording.,"Type here. One step on each line. New line: Ctrl+Enter, or Cmd+Enter on a Mac.",Optional. One short note.,Optional. A link or file name.,To compare with your own version.
+Amounts and times. The shared wording uses these.,,,,,,,,,,,,,,,,,,,1
+A1,,Day new missions are posted,MISSING. Type it in column F.,,,,,,For example: Tuesday,,{posting_day},,[ADD: Day new missions are posted],,[ADD: Day new missions are posted],,,,2
+A2,,Who to tell about a pickup problem,MISSING. Type it in column F.,,,,,,For example: team leader,,{pickup_contact},,[ADD: Who to tell about a pickup problem],,[ADD: Who to tell about a pickup problem],,,,3
+A3,,Charge for a lost pack,MISSING. Type it in column F.,,,,,,For example: 500 DKK,,{lost_pack},,[ADD: Charge for a lost pack],,[ADD: Charge for a lost pack],,,,4
+A4,,Hours we answer the app chat,MISSING. Type it in column F.,,,,,,"For example: Monday to Friday, 9:00 AM to 5:30 PM",,{office_hours},,[ADD: Hours we answer the app chat],,[ADD: Hours we answer the app chat],,,,5
+A5,,How early BAs can check in,MISSING. Type it in column F.,,,,,,For example: 20 minutes,,{check_in_opens},,[ADD: How early BAs can check in],,[ADD: How early BAs can check in],,,,6
+A6,,How late BAs can check in,MISSING. Type it in column F.,,,,,,For example: 30 minutes,,{check_in_closes},,[ADD: How late BAs can check in],,[ADD: How late BAs can check in],,,,7
+A7,,Length of one mission,MISSING. Type it in column F.,,,,,,For example: 3 hours,,{mission_length},,[ADD: Length of one mission],,[ADD: Length of one mission],,,,8
+A8,,Pay for one mission,MISSING. Type it in column F.,,,,,,For example: 450 DKK,,{pay_per_mission},,[ADD: Pay for one mission],,[ADD: Pay for one mission],,,,9
+A9,,Bonus for new customers,MISSING. Type it in column F.,,,,,,For example: 7.5 DKK for every first-time customer who orders with your code,,{bonus},,[ADD: Bonus for new customers],,[ADD: Bonus for new customers],,,,10
+A10,,How long orders count for the bonus,MISSING. Type it in column F.,,,,,,For example: 2 weeks,,{bonus_window},,[ADD: How long orders count for the bonus],,[ADD: How long orders count for the bonus],,,,11
+A11,,Referral reward for each person,MISSING. Type it in column F.,,,,,,"For example: 1,400 kr",,{referral},,[ADD: Referral reward for each person],,[ADD: Referral reward for each person],,,,12
+A12,,Missions a friend must complete,MISSING. Type it in column F.,,,,,,For example: 8 missions,,{referral_missions},,[ADD: Missions a friend must complete],,[ADD: Missions a friend must complete],,,,13
+A13,,,,,,,,,,,{unused 13},,[ADD: ],,[ADD: ],,,,14
+A14,,,,,,,,,,,{unused 14},,[ADD: ],,[ADD: ],,,,15
+A15,,,,,,,,,,,{unused 15},,[ADD: ],,[ADD: ],,,,16
+A16,,,,,,,,,,,{unused 16},,[ADD: ],,[ADD: ],,,,17
+Answers,,,,,,,,,,,,,,,,,,,18
+Q1,Booking missions,"When can I book, and how many missions?",MISSING. Fill in the amounts marked ADD. They are at the top of this tab.,"Missions are posted every [ADD: Day new missions are posted], for the coming week.
+• Book as far ahead as you can. The more you book, the more you earn.
+• Booking for today or tomorrow is fine if you already have enough packs.",,,,,Same as column E.,,"Missions are posted every {posting_day}, for the coming week.
+• Book as far ahead as you can. The more you book, the more you earn.
+• Booking for today or tomorrow is fine if you already have enough packs.","Missions are posted every {posting_day}, for the coming week.
+• Book as far ahead as you can. The more you book, the more you earn.
+• Booking for today or tomorrow is fine if you already have enough packs.","Missions are posted every [ADD: Day new missions are posted], for the coming week.
+• Book as far ahead as you can. The more you book, the more you earn.
+• Booking for today or tomorrow is fine if you already have enough packs.",,"Missions are posted every {posting_day}, for the coming week.
+• Book as far ahead as you can. The more you book, the more you earn.
+• Booking for today or tomorrow is fine if you already have enough packs.",0,", Q1",,19
+Q2,Booking missions,Can I do missions with a friend?,Shared wording,"Yes. Message us in the app chat with the date, time, location and your friend's name.
+• You each do your own mission, so your results count for you and theirs for them.",,,,,Same as column E.,,"Yes. Message us in the app chat with the date, time, location and your friend's name.
+• You each do your own mission, so your results count for you and theirs for them.","Yes. Message us in the app chat with the date, time, location and your friend's name.
+• You each do your own mission, so your results count for you and theirs for them.","Yes. Message us in the app chat with the date, time, location and your friend's name.
+• You each do your own mission, so your results count for you and theirs for them.",,"Yes. Message us in the app chat with the date, time, location and your friend's name.
+• You each do your own mission, so your results count for you and theirs for them.",1,", Q1",,20
+Q3,Booking missions,I can't make a mission I've booked. What should I do?,MISSING. Write it in columns F and G.,,,,,,There is no shared wording. Every country writes its own.,,,,,,,0,", Q1, Q3",,21
+Q4,Booking missions,I can't log in to the app,Shared wording,"Try these in order, logging in again after each one.
+• Check your email and password, or tap Forgot Password.
+• Switch to a different network.
+• Update the app, then restart your phone.
+• Still stuck? Message your team leader.",,,,,Same as column E.,,"Try these in order, logging in again after each one.
+• Check your email and password, or tap Forgot Password.
+• Switch to a different network.
+• Update the app, then restart your phone.
+• Still stuck? Message your team leader.","Try these in order, logging in again after each one.
+• Check your email and password, or tap Forgot Password.
+• Switch to a different network.
+• Update the app, then restart your phone.
+• Still stuck? Message your team leader.","Try these in order, logging in again after each one.
+• Check your email and password, or tap Forgot Password.
+• Switch to a different network.
+• Update the app, then restart your phone.
+• Still stuck? Message your team leader.",,"Try these in order, logging in again after each one.
+• Check your email and password, or tap Forgot Password.
+• Switch to a different network.
+• Update the app, then restart your phone.
+• Still stuck? Message your team leader.",1,", Q1, Q3",,22
+Q5,Pickups and packs,When and where are the pickups in my city?,MISSING. Add times for this city on the Pickup times tab.,"[ADD: pickup times].
+• Book your missions first, then come any time in the hour.
+• Give the pickup notice in the group chat a thumbs up if you're coming.",,,,,Same as column E.,,"{pickup_times}.
+• Book your missions first, then come any time in the hour.
+• Give the pickup notice in the group chat a thumbs up if you're coming.","{pickup_times}.
+• Book your missions first, then come any time in the hour.
+• Give the pickup notice in the group chat a thumbs up if you're coming.","(this city's pickup times).
+• Book your missions first, then come any time in the hour.
+• Give the pickup notice in the group chat a thumbs up if you're coming.",,"{pickup_times}.
+• Book your missions first, then come any time in the hour.
+• Give the pickup notice in the group chat a thumbs up if you're coming.",0,", Q1, Q3, Q5",,23
+Q6,Pickups and packs,How do I scan my packs into the app?,Shared wording,"Scan each pack as soon as you get it.
+• Open the menu and tap Pickup.
+• Scan the QR code on the pack, with your phone right up close.
+• Do it once for every pack. If a pack isn't scanned, you can't check in with it.",,,,,Same as column E.,,"Scan each pack as soon as you get it.
+• Open the menu and tap Pickup.
+• Scan the QR code on the pack, with your phone right up close.
+• Do it once for every pack. If a pack isn't scanned, you can't check in with it.","Scan each pack as soon as you get it.
+• Open the menu and tap Pickup.
+• Scan the QR code on the pack, with your phone right up close.
+• Do it once for every pack. If a pack isn't scanned, you can't check in with it.","Scan each pack as soon as you get it.
+• Open the menu and tap Pickup.
+• Scan the QR code on the pack, with your phone right up close.
+• Do it once for every pack. If a pack isn't scanned, you can't check in with it.",,"Scan each pack as soon as you get it.
+• Open the menu and tap Pickup.
+• Scan the QR code on the pack, with your phone right up close.
+• Do it once for every pack. If a pack isn't scanned, you can't check in with it.",1,", Q1, Q3, Q5",,24
+Q7,Pickups and packs,None of the pickup times work for me,MISSING. Fill in the amounts marked ADD. They are at the top of this tab.,"Check every pickup on your city's schedule first, and plan your week around one.
+• Still can't make any? Tell your [ADD: Who to tell about a pickup problem] as early as you can, before your missions.",,,,,Same as column E.,,"Check every pickup on your city's schedule first, and plan your week around one.
+• Still can't make any? Tell your {pickup_contact} as early as you can, before your missions.","Check every pickup on your city's schedule first, and plan your week around one.
+• Still can't make any? Tell your {pickup_contact} as early as you can, before your missions.","Check every pickup on your city's schedule first, and plan your week around one.
+• Still can't make any? Tell your [ADD: Who to tell about a pickup problem] as early as you can, before your missions.",,"Check every pickup on your city's schedule first, and plan your week around one.
+• Still can't make any? Tell your {pickup_contact} as early as you can, before your missions.",0,", Q1, Q3, Q5, Q7",,25
+Q8,Pickups and packs,How do I look after my packs and jacket?,MISSING. Fill in the amounts marked ADD. They are at the top of this tab.,"One new, unopened pack per mission. Keep them somewhere safe until then.
+• Never reuse leftover flyers on another mission.
+• A lost pack costs [ADD: Charge for a lost pack].",,,,,Same as column E.,,"One new, unopened pack per mission. Keep them somewhere safe until then.
+• Never reuse leftover flyers on another mission.
+• A lost pack costs {lost_pack}.","One new, unopened pack per mission. Keep them somewhere safe until then.
+• Never reuse leftover flyers on another mission.
+• A lost pack costs {lost_pack}.","One new, unopened pack per mission. Keep them somewhere safe until then.
+• Never reuse leftover flyers on another mission.
+• A lost pack costs [ADD: Charge for a lost pack].",,"One new, unopened pack per mission. Keep them somewhere safe until then.
+• Never reuse leftover flyers on another mission.
+• A lost pack costs {lost_pack}.",0,", Q1, Q3, Q5, Q7, Q8",,26
+Q9,Checking in and out,How do I check in?,Shared wording,"Be at your pin, then tap Check in and follow the steps.
+• Take a photo of the whole, unopened pack.
+• Take a clear photo of the code, then pick the matching code.
+• Take a selfie in your campaign jacket.",,,,,Same as column E.,,"Be at your pin, then tap Check in and follow the steps.
+• Take a photo of the whole, unopened pack.
+• Take a clear photo of the code, then pick the matching code.
+• Take a selfie in your campaign jacket.","Be at your pin, then tap Check in and follow the steps.
+• Take a photo of the whole, unopened pack.
+• Take a clear photo of the code, then pick the matching code.
+• Take a selfie in your campaign jacket.","Be at your pin, then tap Check in and follow the steps.
+• Take a photo of the whole, unopened pack.
+• Take a clear photo of the code, then pick the matching code.
+• Take a selfie in your campaign jacket.",,"Be at your pin, then tap Check in and follow the steps.
+• Take a photo of the whole, unopened pack.
+• Take a clear photo of the code, then pick the matching code.
+• Take a selfie in your campaign jacket.",1,", Q1, Q3, Q5, Q7, Q8",,27
+Q10,Checking in and out,I can't check in,MISSING. Fill in the amounts marked ADD. They are at the top of this tab.,"Your pack probably isn't scanned in yet.
+• Scan it in the Pickup tab.
+• Close the app completely, open it and try again.
+• Still stuck? Message us in the app chat. We answer [ADD: Hours we answer the app chat].",,,,,Same as column E.,,"Your pack probably isn't scanned in yet.
+• Scan it in the Pickup tab.
+• Close the app completely, open it and try again.
+• Still stuck? Message us in the app chat. We answer {office_hours}.","Your pack probably isn't scanned in yet.
+• Scan it in the Pickup tab.
+• Close the app completely, open it and try again.
+• Still stuck? Message us in the app chat. We answer {office_hours}.","Your pack probably isn't scanned in yet.
+• Scan it in the Pickup tab.
+• Close the app completely, open it and try again.
+• Still stuck? Message us in the app chat. We answer [ADD: Hours we answer the app chat].",,"Your pack probably isn't scanned in yet.
+• Scan it in the Pickup tab.
+• Close the app completely, open it and try again.
+• Still stuck? Message us in the app chat. We answer {office_hours}.",0,", Q1, Q3, Q5, Q7, Q8, Q10",,28
+Q11,Checking in and out,"When can I check in, and what if I'm running late?",MISSING. Fill in the amounts marked ADD. They are at the top of this tab.,"From [ADD: How early BAs can check in] before your start time to [ADD: How late BAs can check in] after.
+• Any later and the mission is cancelled.
+• Running late? Tell your team leader straight away and ask to move your start time.",,,,,Same as column E.,,"From {check_in_opens} before your start time to {check_in_closes} after.
+• Any later and the mission is cancelled.
+• Running late? Tell your team leader straight away and ask to move your start time.","From {check_in_opens} before your start time to {check_in_closes} after.
+• Any later and the mission is cancelled.
+• Running late? Tell your team leader straight away and ask to move your start time.","From [ADD: How early BAs can check in] before your start time to [ADD: How late BAs can check in] after.
+• Any later and the mission is cancelled.
+• Running late? Tell your team leader straight away and ask to move your start time.",,"From {check_in_opens} before your start time to {check_in_closes} after.
+• Any later and the mission is cancelled.
+• Running late? Tell your team leader straight away and ask to move your start time.",0,", Q1, Q3, Q5, Q7, Q8, Q10, Q11",,29
+Q12,Checking in and out,When and how do I check out?,Shared wording,"When your pack is empty, or at the end of your mission time, whichever comes first.
+• Tap Check out and enter how many flyers you have left.
+• Give any leftovers to your team leader at your next pickup.",,,,,Same as column E.,,"When your pack is empty, or at the end of your mission time, whichever comes first.
+• Tap Check out and enter how many flyers you have left.
+• Give any leftovers to your team leader at your next pickup.","When your pack is empty, or at the end of your mission time, whichever comes first.
+• Tap Check out and enter how many flyers you have left.
+• Give any leftovers to your team leader at your next pickup.","When your pack is empty, or at the end of your mission time, whichever comes first.
+• Tap Check out and enter how many flyers you have left.
+• Give any leftovers to your team leader at your next pickup.",,"When your pack is empty, or at the end of your mission time, whichever comes first.
+• Tap Check out and enter how many flyers you have left.
+• Give any leftovers to your team leader at your next pickup.",1,", Q1, Q3, Q5, Q7, Q8, Q10, Q11",,30
+Q13,How to do a mission,"What's the offer, and what do I say?",MISSING. Write it in columns F and G.,,,,,,There is no shared wording. Every country writes its own.,,,,,,,0,", Q1, Q3, Q5, Q7, Q8, Q10, Q11, Q13",,31
+Q14,How to do a mission,How do I hand out flyers properly?,Shared wording,"Every person gets eye contact, the offer, and a flyer in their hand.
+• Smile first, then say the offer before they reach you.
+• Extend your arm fully, flyer face up.
+• Be persistent, never pushy.",,,,,Same as column E.,,"Every person gets eye contact, the offer, and a flyer in their hand.
+• Smile first, then say the offer before they reach you.
+• Extend your arm fully, flyer face up.
+• Be persistent, never pushy.","Every person gets eye contact, the offer, and a flyer in their hand.
+• Smile first, then say the offer before they reach you.
+• Extend your arm fully, flyer face up.
+• Be persistent, never pushy.","Every person gets eye contact, the offer, and a flyer in their hand.
+• Smile first, then say the offer before they reach you.
+• Extend your arm fully, flyer face up.
+• Be persistent, never pushy.",,"Every person gets eye contact, the offer, and a flyer in their hand.
+• Smile first, then say the offer before they reach you.
+• Extend your arm fully, flyer face up.
+• Be persistent, never pushy.",1,", Q1, Q3, Q5, Q7, Q8, Q10, Q11, Q13",,32
+Q15,How to do a mission,Nobody is taking flyers,Shared wording,"Stay positive and keep going. Numbers often dip while you look for a better spot.
+• Move to where the people are, then carry on as normal.",,,,,Same as column E.,,"Stay positive and keep going. Numbers often dip while you look for a better spot.
+• Move to where the people are, then carry on as normal.","Stay positive and keep going. Numbers often dip while you look for a better spot.
+• Move to where the people are, then carry on as normal.","Stay positive and keep going. Numbers often dip while you look for a better spot.
+• Move to where the people are, then carry on as normal.",,"Stay positive and keep going. Numbers often dip while you look for a better spot.
+• Move to where the people are, then carry on as normal.",1,", Q1, Q3, Q5, Q7, Q8, Q10, Q11, Q13",,33
+Q16,How to do a mission,How long is a mission?,MISSING. Fill in the amounts marked ADD. They are at the top of this tab.,"[ADD: Length of one mission], or until your whole pack is handed out, whichever comes first.
+• Your time starts when you check in.",,,,,Same as column E.,,"{mission_length}, or until your whole pack is handed out, whichever comes first.
+• Your time starts when you check in.","{mission_length}, or until your whole pack is handed out, whichever comes first.
+• Your time starts when you check in.","[ADD: Length of one mission], or until your whole pack is handed out, whichever comes first.
+• Your time starts when you check in.",,"{mission_length}, or until your whole pack is handed out, whichever comes first.
+• Your time starts when you check in.",0,", Q1, Q3, Q5, Q7, Q8, Q10, Q11, Q13, Q16",,34
+Q17,Help on the spot,My spot is empty. Can I move?,Shared wording,"Yes, move.
+• Never wait more than 20 minutes.
+• Post “It's quiet here, moving to ___” in the group chat and go. No need to wait for a reply.
+• Stay nearby, somewhere you know is busy.",,,,,Same as column E.,,"Yes, move.
+• Never wait more than 20 minutes.
+• Post “It's quiet here, moving to ___” in the group chat and go. No need to wait for a reply.
+• Stay nearby, somewhere you know is busy.","Yes, move.
+• Never wait more than 20 minutes.
+• Post “It's quiet here, moving to ___” in the group chat and go. No need to wait for a reply.
+• Stay nearby, somewhere you know is busy.","Yes, move.
+• Never wait more than 20 minutes.
+• Post “It's quiet here, moving to ___” in the group chat and go. No need to wait for a reply.
+• Stay nearby, somewhere you know is busy.",,"Yes, move.
+• Never wait more than 20 minutes.
+• Post “It's quiet here, moving to ___” in the group chat and go. No need to wait for a reply.
+• Stay nearby, somewhere you know is busy.",1,", Q1, Q3, Q5, Q7, Q8, Q10, Q11, Q13, Q16",,35
+Q18,Help on the spot,"What does every mission need, to count?",Shared wording,"Hand out for the whole mission, moving with the flow of people.
+• Keep your jacket on, and the app open with location on.
+• Stay on public ground. At a station, stand outside.",,,,,Same as column E.,,"Hand out for the whole mission, moving with the flow of people.
+• Keep your jacket on, and the app open with location on.
+• Stay on public ground. At a station, stand outside.","Hand out for the whole mission, moving with the flow of people.
+• Keep your jacket on, and the app open with location on.
+• Stay on public ground. At a station, stand outside.","Hand out for the whole mission, moving with the flow of people.
+• Keep your jacket on, and the app open with location on.
+• Stay on public ground. At a station, stand outside.",,"Hand out for the whole mission, moving with the flow of people.
+• Keep your jacket on, and the app open with location on.
+• Stay on public ground. At a station, stand outside.",1,", Q1, Q3, Q5, Q7, Q8, Q10, Q11, Q13, Q16",,36
+Q19,Help on the spot,The weather has turned bad,MISSING. Write it in columns F and G.,,,,,,There is no shared wording. Every country writes its own.,,,,,,,0,", Q1, Q3, Q5, Q7, Q8, Q10, Q11, Q13, Q16, Q19",,37
+Q20,Help on the spot,The police or a security guard came over,Shared wording,"Stay calm, be respectful, and move.
+• It usually means you've walked onto private land by mistake.
+• Never argue. Not sure what to do? Call your team leader.",,,,,Same as column E.,,"Stay calm, be respectful, and move.
+• It usually means you've walked onto private land by mistake.
+• Never argue. Not sure what to do? Call your team leader.","Stay calm, be respectful, and move.
+• It usually means you've walked onto private land by mistake.
+• Never argue. Not sure what to do? Call your team leader.","Stay calm, be respectful, and move.
+• It usually means you've walked onto private land by mistake.
+• Never argue. Not sure what to do? Call your team leader.",,"Stay calm, be respectful, and move.
+• It usually means you've walked onto private land by mistake.
+• Never argue. Not sure what to do? Call your team leader.",1,", Q1, Q3, Q5, Q7, Q8, Q10, Q11, Q13, Q16, Q19",,38
+Q21,Pay and bonuses,When will I get paid?,MISSING. Write it in columns F and G.,,,,,,There is no shared wording. Every country writes its own.,,,,,,,0,", Q1, Q3, Q5, Q7, Q8, Q10, Q11, Q13, Q16, Q19, Q21",,39
+Q22,Pay and bonuses,How much do I get paid?,MISSING. Fill in the amounts marked ADD. They are at the top of this tab.,"[ADD: Pay for one mission] for every completed mission, plus [ADD: Bonus for new customers].
+• Finished your pack early? Check out, and you're still paid the full amount.",,,,,Same as column E.,,"{pay_per_mission} for every completed mission, plus {bonus}.
+• Finished your pack early? Check out, and you're still paid the full amount.","{pay_per_mission} for every completed mission, plus {bonus}.
+• Finished your pack early? Check out, and you're still paid the full amount.","[ADD: Pay for one mission] for every completed mission, plus [ADD: Bonus for new customers].
+• Finished your pack early? Check out, and you're still paid the full amount.",,"{pay_per_mission} for every completed mission, plus {bonus}.
+• Finished your pack early? Check out, and you're still paid the full amount.",0,", Q1, Q3, Q5, Q7, Q8, Q10, Q11, Q13, Q16, Q19, Q21, Q22",,40
+Q23,Pay and bonuses,How do bonuses work?,MISSING. Fill in the amounts marked ADD. They are at the top of this tab.,"[ADD: Bonus for new customers].
+• Orders count for [ADD: How long orders count for the bonus] after your mission.",,,,,Same as column E.,,"{bonus}.
+• Orders count for {bonus_window} after your mission.","{bonus}.
+• Orders count for {bonus_window} after your mission.","[ADD: Bonus for new customers].
+• Orders count for [ADD: How long orders count for the bonus] after your mission.",,"{bonus}.
+• Orders count for {bonus_window} after your mission.",0,", Q1, Q3, Q5, Q7, Q8, Q10, Q11, Q13, Q16, Q19, Q21, Q22, Q23"
+Q24,Pay and bonuses,What do I need to set up to get paid?,MISSING. Write it in columns F and G.,,,,,,There is no shared wording. Every country writes its own.,,,,,,,0,", Q1, Q3, Q5, Q7, Q8, Q10, Q11, Q13, Q16, Q19, Q21, Q22, Q23, Q24"
+Q25,Pay and bonuses,How does tax work?,MISSING. Write it in columns F and G.,,,,,,There is no shared wording. Every country writes its own.,,,,,,,0,", Q1, Q3, Q5, Q7, Q8, Q10, Q11, Q13, Q16, Q19, Q21, Q22, Q23, Q24, Q25"
+Q26,Promotions and referrals,How does the 8-mission bonus work?,Not shown here. Optional question.,,,,,,There is no shared wording. Every country writes its own.,,,,,,,,", Q1, Q3, Q5, Q7, Q8, Q10, Q11, Q13, Q16, Q19, Q21, Q22, Q23, Q24, Q25"
+Q27,Promotions and referrals,How do referrals work?,MISSING. Fill in the amounts marked ADD. They are at the top of this tab.,"Invite a friend with Earn more in the menu.
+• You both get [ADD: Referral reward for each person] once they've completed [ADD: Missions a friend must complete].",,,,,Same as column E.,,"Invite a friend with Earn more in the menu.
+• You both get {referral} once they've completed {referral_missions}.","Invite a friend with Earn more in the menu.
+• You both get {referral} once they've completed {referral_missions}.","Invite a friend with Earn more in the menu.
+• You both get [ADD: Referral reward for each person] once they've completed [ADD: Missions a friend must complete].",,"Invite a friend with Earn more in the menu.
+• You both get {referral} once they've completed {referral_missions}.",0,", Q1, Q3, Q5, Q7, Q8, Q10, Q11, Q13, Q16, Q19, Q21, Q22, Q23, Q24, Q25, Q27"
+Q28,Your results,"What results count, and where do I see mine?",Shared wording,"Three results count on every mission: scans, sign-ups and first orders.
+• You can see scans and sign-ups in the app during your mission.",,,,,Same as column E.,,"Three results count on every mission: scans, sign-ups and first orders.
+• You can see scans and sign-ups in the app during your mission.","Three results count on every mission: scans, sign-ups and first orders.
+• You can see scans and sign-ups in the app during your mission.","Three results count on every mission: scans, sign-ups and first orders.
+• You can see scans and sign-ups in the app during your mission.",,"Three results count on every mission: scans, sign-ups and first orders.
+• You can see scans and sign-ups in the app during your mission.",1,", Q1, Q3, Q5, Q7, Q8, Q10, Q11, Q13, Q16, Q19, Q21, Q22, Q23, Q24, Q25, Q27"
+Q29,Your results,What does a good mission look like?,Shared wording,"Your whole pack handed out, person to person, with the offer every time.
+• You keep moving with the flow of people.",,,,,Same as column E.,,"Your whole pack handed out, person to person, with the offer every time.
+• You keep moving with the flow of people.","Your whole pack handed out, person to person, with the offer every time.
+• You keep moving with the flow of people.","Your whole pack handed out, person to person, with the offer every time.
+• You keep moving with the flow of people.",,"Your whole pack handed out, person to person, with the offer every time.
+• You keep moving with the flow of people.",1,", Q1, Q3, Q5, Q7, Q8, Q10, Q11, Q13, Q16, Q19, Q21, Q22, Q23, Q24, Q25, Q27"
+Q30,Your results,How are missions checked?,Shared wording,"Every mission is recorded in the app and compared with other missions automatically.
+• That's why location stays on the whole time.",,,,,Same as column E.,,"Every mission is recorded in the app and compared with other missions automatically.
+• That's why location stays on the whole time.","Every mission is recorded in the app and compared with other missions automatically.
+• That's why location stays on the whole time.","Every mission is recorded in the app and compared with other missions automatically.
+• That's why location stays on the whole time.",,"Every mission is recorded in the app and compared with other missions automatically.
+• That's why location stays on the whole time.",1,", Q1, Q3, Q5, Q7, Q8, Q10, Q11, Q13, Q16, Q19, Q21, Q22, Q23, Q24, Q25, Q27"
+Q31,,,,,,,,,,,,,,,,,", Q1, Q3, Q5, Q7, Q8, Q10, Q11, Q13, Q16, Q19, Q21, Q22, Q23, Q24, Q25, Q27"
+Q32,,,,,,,,,,,,,,,,,", Q1, Q3, Q5, Q7, Q8, Q10, Q11, Q13, Q16, Q19, Q21, Q22, Q23, Q24, Q25, Q27"
+Q33,,,,,,,,,,,,,,,,,", Q1, Q3, Q5, Q7, Q8, Q10, Q11, Q13, Q16, Q19, Q21, Q22, Q23, Q24, Q25, Q27"
+Q34,,,,,,,,,,,,,,,,,", Q1, Q3, Q5, Q7, Q8, Q10, Q11, Q13, Q16, Q19, Q21, Q22, Q23, Q24, Q25, Q27"
+Q35,,,,,,,,,,,,,,,,,", Q1, Q3, Q5, Q7, Q8, Q10, Q11, Q13, Q16, Q19, Q21, Q22, Q23, Q24, Q25, Q27"
+Q36,,,,,,,,,,,,,,,,,", Q1, Q3, Q5, Q7, Q8, Q10, Q11, Q13, Q16, Q19, Q21, Q22, Q23, Q24, Q25, Q27"
+Q37,,,,,,,,,,,,,,,,,", Q1, Q3, Q5, Q7, Q8, Q10, Q11, Q13, Q16, Q19, Q21, Q22, Q23, Q24, Q25, Q27"
+Q38,,,,,,,,,,,,,,,,,", Q1, Q3, Q5, Q7, Q8, Q10, Q11, Q13, Q16, Q19, Q21, Q22, Q23, Q24, Q25, Q27"
+Q39,,,,,,,,,,,,,,,,,", Q1, Q3, Q5, Q7, Q8, Q10, Q11, Q13, Q16, Q19, Q21, Q22, Q23, Q24, Q25, Q27"
+Q40,,,,,,,,,,,,,,,,,", Q1, Q3, Q5, Q7, Q8, Q10, Q11, Q13, Q16, Q19, Q21, Q22, Q23, Q24, Q25, Q27"

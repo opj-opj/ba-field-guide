@@ -1,0 +1,108 @@
+Shared wording
+"Written once and used in every country. A change here changes what BAs read everywhere, except where a country or city wrote its own version."
+"Use a name in curly brackets for anything that differs by country, such as {pay_per_mission}. The names are on the Amount names tab."
+No.,Topic,Topic name,Question,Needed everywhere?,Short answer,Steps,Good to know,Picture,Urgent?,Name in links,Check
+,Choose T1 to T12.,From the Website text tab.,Type here. Clear it to remove the question everywhere.,No means optional.,Type here. Leave empty when every country writes its own.,"Type here. One step on each line. New line: Ctrl+Enter, or Cmd+Enter on a Mac.",Optional. One short note.,Optional. A link or file name.,Yes shows it first on the home page.,Never change it after publishing.,This column fills itself in.
+Q1,T1,Booking missions,"When can I book, and how many missions?",Yes,"Missions are posted every {posting_day}, for the coming week.","Book as far ahead as you can. The more you book, the more you earn.
+Booking for today or tomorrow is fine if you already have enough packs.",,,No,when-to-book,Good,"Missions are posted every {posting_day}, for the coming week.
+• Book as far ahead as you can. The more you book, the more you earn.
+• Booking for today or tomorrow is fine if you already have enough packs."
+Q2,T1,Booking missions,Can I do missions with a friend?,Yes,"Yes. Message us in the app chat with the date, time, location and your friend's name.","You each do your own mission, so your results count for you and theirs for them.",,,No,with-a-friend,Good,"Yes. Message us in the app chat with the date, time, location and your friend's name.
+• You each do your own mission, so your results count for you and theirs for them."
+Q3,T1,Booking missions,I can't make a mission I've booked. What should I do?,Yes,,,,,No,change-a-mission,Each country writes its own
+Q4,T1,Booking missions,I can't log in to the app,Yes,"Try these in order, logging in again after each one.","Check your email and password, or tap Forgot Password.
+Switch to a different network.
+Update the app, then restart your phone.
+Still stuck? Message your team leader.",,,No,cant-log-in,Good,"Try these in order, logging in again after each one.
+• Check your email and password, or tap Forgot Password.
+• Switch to a different network.
+• Update the app, then restart your phone.
+• Still stuck? Message your team leader."
+Q5,T2,Pickups and packs,When and where are the pickups in my city?,Yes,{pickup_times}.,"Book your missions first, then come any time in the hour.
+Give the pickup notice in the group chat a thumbs up if you're coming.",,,No,pickup-times,Good,"{pickup_times}.
+• Book your missions first, then come any time in the hour.
+• Give the pickup notice in the group chat a thumbs up if you're coming."
+Q6,T2,Pickups and packs,How do I scan my packs into the app?,Yes,Scan each pack as soon as you get it.,"Open the menu and tap Pickup.
+Scan the QR code on the pack, with your phone right up close.
+Do it once for every pack. If a pack isn't scanned, you can't check in with it.",,,No,scan-packs,Good,"Scan each pack as soon as you get it.
+• Open the menu and tap Pickup.
+• Scan the QR code on the pack, with your phone right up close.
+• Do it once for every pack. If a pack isn't scanned, you can't check in with it."
+Q7,T2,Pickups and packs,None of the pickup times work for me,Yes,"Check every pickup on your city's schedule first, and plan your week around one.","Still can't make any? Tell your {pickup_contact} as early as you can, before your missions.",,,No,cant-make-pickup,Good,"Check every pickup on your city's schedule first, and plan your week around one.
+• Still can't make any? Tell your {pickup_contact} as early as you can, before your missions."
+Q8,T2,Pickups and packs,How do I look after my packs and jacket?,Yes,"One new, unopened pack per mission. Keep them somewhere safe until then.","Never reuse leftover flyers on another mission.
+A lost pack costs {lost_pack}.",,,No,packs-and-jacket,Good,"One new, unopened pack per mission. Keep them somewhere safe until then.
+• Never reuse leftover flyers on another mission.
+• A lost pack costs {lost_pack}."
+Q9,T3,Checking in and out,How do I check in?,Yes,"Be at your pin, then tap Check in and follow the steps.","Take a photo of the whole, unopened pack.
+Take a clear photo of the code, then pick the matching code.
+Take a selfie in your campaign jacket.",,,No,how-to-check-in,Good,"Be at your pin, then tap Check in and follow the steps.
+• Take a photo of the whole, unopened pack.
+• Take a clear photo of the code, then pick the matching code.
+• Take a selfie in your campaign jacket."
+Q10,T3,Checking in and out,I can't check in,Yes,Your pack probably isn't scanned in yet.,"Scan it in the Pickup tab.
+Close the app completely, open it and try again.
+Still stuck? Message us in the app chat. We answer {office_hours}.",,,Yes,cant-check-in,Good,"Your pack probably isn't scanned in yet.
+• Scan it in the Pickup tab.
+• Close the app completely, open it and try again.
+• Still stuck? Message us in the app chat. We answer {office_hours}."
+Q11,T3,Checking in and out,"When can I check in, and what if I'm running late?",Yes,From {check_in_opens} before your start time to {check_in_closes} after.,"Any later and the mission is cancelled.
+Running late? Tell your team leader straight away and ask to move your start time.",,,Yes,check-in-times,Good,"From {check_in_opens} before your start time to {check_in_closes} after.
+• Any later and the mission is cancelled.
+• Running late? Tell your team leader straight away and ask to move your start time."
+Q12,T3,Checking in and out,When and how do I check out?,Yes,"When your pack is empty, or at the end of your mission time, whichever comes first.","Tap Check out and enter how many flyers you have left.
+Give any leftovers to your team leader at your next pickup.",,,No,check-out,Good,"When your pack is empty, or at the end of your mission time, whichever comes first.
+• Tap Check out and enter how many flyers you have left.
+• Give any leftovers to your team leader at your next pickup."
+Q13,T4,How to do a mission,"What's the offer, and what do I say?",Yes,,,,,No,the-offer,Each country writes its own
+Q14,T4,How to do a mission,How do I hand out flyers properly?,Yes,"Every person gets eye contact, the offer, and a flyer in their hand.","Smile first, then say the offer before they reach you.
+Extend your arm fully, flyer face up.
+Be persistent, never pushy.",,,No,hand-out,Good,"Every person gets eye contact, the offer, and a flyer in their hand.
+• Smile first, then say the offer before they reach you.
+• Extend your arm fully, flyer face up.
+• Be persistent, never pushy."
+Q15,T4,How to do a mission,Nobody is taking flyers,Yes,Stay positive and keep going. Numbers often dip while you look for a better spot.,"Move to where the people are, then carry on as normal.",,,No,nobody-taking,Good,"Stay positive and keep going. Numbers often dip while you look for a better spot.
+• Move to where the people are, then carry on as normal."
+Q16,T4,How to do a mission,How long is a mission?,Yes,"{mission_length}, or until your whole pack is handed out, whichever comes first.",Your time starts when you check in.,,,No,mission-length,Good,"{mission_length}, or until your whole pack is handed out, whichever comes first.
+• Your time starts when you check in."
+Q17,T5,Help on the spot,My spot is empty. Can I move?,Yes,"Yes, move.","Never wait more than 20 minutes.
+Post “It's quiet here, moving to ___” in the group chat and go. No need to wait for a reply.
+Stay nearby, somewhere you know is busy.",,,Yes,move-spot,Good,"Yes, move.
+• Never wait more than 20 minutes.
+• Post “It's quiet here, moving to ___” in the group chat and go. No need to wait for a reply.
+• Stay nearby, somewhere you know is busy."
+Q18,T5,Help on the spot,"What does every mission need, to count?",Yes,"Hand out for the whole mission, moving with the flow of people.","Keep your jacket on, and the app open with location on.
+Stay on public ground. At a station, stand outside.",,,No,what-counts,Good,"Hand out for the whole mission, moving with the flow of people.
+• Keep your jacket on, and the app open with location on.
+• Stay on public ground. At a station, stand outside."
+Q19,T5,Help on the spot,The weather has turned bad,Yes,,,,,No,bad-weather,Each country writes its own
+Q20,T5,Help on the spot,The police or a security guard came over,Yes,"Stay calm, be respectful, and move.","It usually means you've walked onto private land by mistake.
+Never argue. Not sure what to do? Call your team leader.",,,No,police-security,Good,"Stay calm, be respectful, and move.
+• It usually means you've walked onto private land by mistake.
+• Never argue. Not sure what to do? Call your team leader."
+Q21,T6,Pay and bonuses,When will I get paid?,Yes,,,,,No,when-paid,Each country writes its own
+Q22,T6,Pay and bonuses,How much do I get paid?,Yes,"{pay_per_mission} for every completed mission, plus {bonus}.","Finished your pack early? Check out, and you're still paid the full amount.",,,No,how-much,Good,"{pay_per_mission} for every completed mission, plus {bonus}.
+• Finished your pack early? Check out, and you're still paid the full amount."
+Q23,T6,Pay and bonuses,How do bonuses work?,Yes,{bonus}.,Orders count for {bonus_window} after your mission.,,,No,bonuses,Good,"{bonus}.
+• Orders count for {bonus_window} after your mission."
+Q24,T6,Pay and bonuses,What do I need to set up to get paid?,Yes,,,,,No,bank-details,Each country writes its own
+Q25,T6,Pay and bonuses,How does tax work?,Yes,,,,,No,tax,Each country writes its own
+Q26,T7,Promotions and referrals,How does the 8-mission bonus work?,No,,,,,No,weekly-bonus,Each country writes its own
+Q27,T7,Promotions and referrals,How do referrals work?,Yes,Invite a friend with Earn more in the menu.,You both get {referral} once they've completed {referral_missions}.,,,No,referrals,Good,"Invite a friend with Earn more in the menu.
+• You both get {referral} once they've completed {referral_missions}."
+Q28,T8,Your results,"What results count, and where do I see mine?",Yes,"Three results count on every mission: scans, sign-ups and first orders.",You can see scans and sign-ups in the app during your mission.,,,No,your-results,Good,"Three results count on every mission: scans, sign-ups and first orders.
+• You can see scans and sign-ups in the app during your mission."
+Q29,T8,Your results,What does a good mission look like?,Yes,"Your whole pack handed out, person to person, with the offer every time.",You keep moving with the flow of people.,,,No,good-mission,Good,"Your whole pack handed out, person to person, with the offer every time.
+• You keep moving with the flow of people."
+Q30,T8,Your results,How are missions checked?,Yes,Every mission is recorded in the app and compared with other missions automatically.,That's why location stays on the whole time.,,,No,how-checked,Good,"Every mission is recorded in the app and compared with other missions automatically.
+• That's why location stays on the whole time."
+Q31,,,,,,,,,,question-31
+Q32,,,,,,,,,,question-32
+Q33,,,,,,,,,,question-33
+Q34,,,,,,,,,,question-34
+Q35,,,,,,,,,,question-35
+Q36,,,,,,,,,,question-36
+Q37,,,,,,,,,,question-37
+Q38,,,,,,,,,,question-38
+Q39,,,,,,,,,,question-39
+Q40,,,,,,,,,,question-40

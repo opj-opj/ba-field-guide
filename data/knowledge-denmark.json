@@ -1,0 +1,1290 @@
+{
+ "country": "Denmark",
+ "source": "src/build.py and src/v89_content.py",
+ "live_site": "https://old-hall-2170.opjtrash.workers.dev/",
+ "note": "Answers are Denmark content. Each id is stable and never changes; old ids redirect (see aliases).",
+ "topics": [
+  {
+   "id": "booking",
+   "title": "Booking missions",
+   "key": "Book, book ahead, and keep us in the loop.",
+   "sub": "Missions are posted every week on Tuesday, for the coming week. Book as far ahead as you can, ideally by Friday. Up to 3 a day, 21 a week. The more you book, the more you earn.",
+   "questions": [
+    "when-to-book",
+    "with-a-friend",
+    "change-a-mission",
+    "cant-log-in"
+   ]
+  },
+  {
+   "id": "pickups",
+   "title": "Pickups and packs",
+   "key": "Scan every pack the moment you get it.",
+   "sub": "Book first, then come to any pickup in your city. No scan, no check-in.",
+   "questions": [
+    "pickup-times",
+    "scan-packs",
+    "cant-make-pickup",
+    "packs-and-jacket"
+   ]
+  },
+  {
+   "id": "check-in",
+   "title": "Checking in and out",
+   "key": "Check in on time, check out when you're done.",
+   "sub": "Check in from 20 minutes before your start time up to 30 minutes after. Check out when your pack is empty or after 3 hours.",
+   "questions": [
+    "how-to-check-in",
+    "cant-check-in",
+    "check-in-times",
+    "check-out"
+   ]
+  },
+  {
+   "id": "offer",
+   "title": "How to do a mission",
+   "key": "Every person, every time.",
+   "sub": "Say the offer, make eye contact and put a flyer in their hand, until your whole pack is gone. If you're not doing this, the mission isn't done right.",
+   "questions": [
+    "the-offer",
+    "hand-out",
+    "nobody-taking",
+    "mission-length"
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Moving spots and help on the spot",
+   "key": "Quiet spot? Move to where the people are.",
+   "sub": "What to do when your spot goes quiet, the weather turns or security comes over, and what every mission needs to count.",
+   "questions": [
+    "move-spot",
+    "what-counts",
+    "bad-weather",
+    "police-security"
+   ]
+  },
+  {
+   "id": "pay",
+   "title": "Pay and bonuses",
+   "key": "Each week of missions is paid together, on a Friday two weeks later.",
+   "sub": "450 DKK per mission, plus 7.5 DKK for every first-time eater who uses your code.",
+   "questions": [
+    "when-paid",
+    "how-much",
+    "bonuses",
+    "bank-details",
+    "tax-and-su"
+   ]
+  },
+  {
+   "id": "promotions",
+   "title": "Promotions and referrals",
+   "key": "Earn extra with promotions and referrals.",
+   "sub": "8-mission weeks, and 1,400 kr for every friend you bring in.",
+   "questions": [
+    "weekly-bonus",
+    "referrals"
+   ]
+  },
+  {
+   "id": "tracking",
+   "title": "Your results",
+   "key": "Every mission is checked. A zero is always reviewed.",
+   "sub": "Three results count on every mission, and every mission is compared automatically. Here's exactly what we look at, so there are no surprises.",
+   "questions": [
+    "your-results",
+    "good-mission",
+    "how-checked"
+   ]
+  }
+ ],
+ "answers": [
+  {
+   "id": "when-to-book",
+   "number": "1.1",
+   "topic": "booking",
+   "question": "When can I book, and how many missions?",
+   "short_answer": "Missions are posted every week on Tuesday, for the coming week. Book as far ahead as you can, ideally by Friday.",
+   "full_text": "Missions are posted every week on Tuesday, for the coming week. Book as far ahead as you can, ideally by Friday. Every Tuesday Missions are posted for the coming week, under Browse Missions By Friday Ideally, next week's missions are booked by then 2 weeks As far ahead as missions are available 3 a day Up to 21 a week, 7 days a week Your schedule is yours. Book whichever missions suit you. The more you book, the more you earn. Today or tomorrow? Yes, if you have enough packs to cover them, or can collect more in time. Then collect the packs for all of them at one pickup (see 2.1 ). Know a great spot that isn't in the app? Feel free to suggest it, and we can add it to the platform. Still need a person? Ready-to-send message Best sent to: Your team leader, then the Oppizi app chat Hi! I'd like to suggest a new location: [place and address] . It's busiest around [time] . Send it to your team leader. If they can't help, the Oppizi app chat.",
+   "search_words": "no missions none nothing available empty list cant find missions tuesday friday new missions posted release released when week schedule deadline book by",
+   "links_to": [
+    "pickup-times"
+   ],
+   "messages": [
+    "Hi! I'd like to suggest a new location: [place and address]. It's busiest around [time]."
+   ],
+   "url": "https://old-hall-2170.opjtrash.workers.dev/#when-to-book"
+  },
+  {
+   "id": "with-a-friend",
+   "number": "1.2",
+   "topic": "booking",
+   "question": "Can I do missions with a friend?",
+   "short_answer": "Yes. Message us in the Oppizi app chat with the date, time and location of the missions you want, and who you want to do them with. We can help book them in for you.",
+   "full_text": "Yes. Message us in the Oppizi app chat with the date, time and location of the missions you want, and who you want to do them with. We can help book them in for you. You're each still doing your own mission, so your results count for you, and theirs for them. Ready-to-send message Best sent to: Oppizi app chat Hi! I'd like to do missions with a friend. Date: [date] . Time: [time] . Location: [location] . My friend: [name] . Send it to your team leader. If they can't help, the Oppizi app chat.",
+   "search_words": "",
+   "links_to": [],
+   "messages": [
+    "Hi! I'd like to do missions with a friend. Date: [date]. Time: [time]. Location: [location]. My friend: [name]."
+   ],
+   "url": "https://old-hall-2170.opjtrash.workers.dev/#with-a-friend"
+  },
+  {
+   "id": "change-a-mission",
+   "number": "1.3",
+   "topic": "booking",
+   "question": "I can't make a mission I've booked, or I'm unwell. What should I do?",
+   "short_answer": "Send a change request as early as you can, with the new day and time you'd like instead.",
+   "full_text": "Send a change request as early as you can, with the new day and time you'd like instead. How changing a mission works Before the day Ask to move it, not cancel it. You're paid per completed mission, so moving it means you still do it, and get paid for it. Ask as early as you can, with the new day and time you'd like. Unwell? The same: tell us as soon as you can, and we'll reschedule it. On the day Message us before your start time. Never just not turn up. More than 30 minutes late and the mission is cancelled. Send it to your team leader. If they can't help, the Oppizi app chat. Copy this, fill in the [brackets] and send it to your team leader. If they can't help, the Oppizi app chat: Ready-to-send message Best sent to: Your team leader, then the Oppizi app chat Hi! Change request: I can't make my mission on [day] at [time] at [location] . Could we move it to [new day] at [new time] ? Thanks! Send it to your team leader. If they can't help, the Oppizi app chat. Unwell? Send this one instead. Get well soon! Still need a person? Ready-to-send message Best sent to: Your team leader, then the Oppizi app chat Hi! I'm unwell and can't do my mission on [day] at [time] at [location] . Could we move it to [new day] at [new time] ? Thanks! Send it to your team leader. If they can't help, the Oppizi app chat. Mission today? Mission help and change requests",
+   "search_words": "cancel move change reschedule swap cant go sick ill",
+   "links_to": [
+    "urgent"
+   ],
+   "messages": [
+    "Hi! Change request: I can't make my mission on [day] at [time] at [location]. Could we move it to [new day] at [new time]? Thanks!",
+    "Hi! I'm unwell and can't do my mission on [day] at [time] at [location]. Could we move it to [new day] at [new time]? Thanks!"
+   ],
+   "url": "https://old-hall-2170.opjtrash.workers.dev/#change-a-mission"
+  },
+  {
+   "id": "cant-log-in",
+   "number": "1.4",
+   "topic": "booking",
+   "question": "I can't log in to the Oppizi app. What should I do?",
+   "short_answer": "Work through these steps, trying to log in again after each one:",
+   "full_text": "Work through these steps, trying to log in again after each one: Check your email and password. Forgotten your password? Tap Forgot Password to reset it. Check your internet connection. Switch to a different network or restart your Wi-Fi. Update the app to the latest version. Restart your phone. Still stuck? Message or call your team leader and we'll fix it. Still need a person? Ready-to-send message Best sent to: Your team leader Hi! I can't log in to the Oppizi app. I've checked my email and password, tried another network, updated the app and restarted my phone. My login email is [email] . Send it to your team leader. If they can't help, the Oppizi app chat.",
+   "search_words": "",
+   "links_to": [
+    "contact"
+   ],
+   "messages": [
+    "Hi! I can't log in to the Oppizi app. I've checked my email and password, tried another network, updated the app and restarted my phone. My login email is [email]."
+   ],
+   "url": "https://old-hall-2170.opjtrash.workers.dev/#cant-log-in"
+  },
+  {
+   "id": "pickup-times",
+   "number": "2.1",
+   "topic": "pickups",
+   "question": "When and where are the pickups in my city?",
+   "short_answer": "Book your missions first, then come to any pickup below. No slot to book.",
+   "full_text": "Book your missions first, then come to any pickup below. No slot to book. Your city Pick your city to see its pickup times, address and group chat. Check the group chat. The week's times are pinned there, and they can change slightly. Coming? Thumbs up the pickup notice. When you arrive, call or text your team leader. Come any time in the hour.",
+   "search_words": "times time schedule when pickup address storage unit directions find map",
+   "links_to": [],
+   "messages": [],
+   "url": "https://old-hall-2170.opjtrash.workers.dev/#pickup-times"
+  },
+  {
+   "id": "scan-packs",
+   "number": "2.2",
+   "topic": "pickups",
+   "question": "How do I scan my packs into the app?",
+   "short_answer": "Scan each one into the app as soon as you get it. Go into the Oppizi app, tap the Pickup tab in the menu on the left, and scan the QR code on the pack.",
+   "full_text": "Scan each one into the app as soon as you get it. Go into the Oppizi app, tap the Pickup tab in the menu on the left, and scan the QR code on the pack. If a pack isn't scanned, it isn't assigned to you and you can't check in with it. Still won't scan, even after trying with your team leader? Send a photo of each pack you collected in the Oppizi app chat, and we'll assign them to you manually. Still need a person? Ready-to-send message Best sent to: Oppizi app chat Hi! My packs won't scan, even with my team leader's help. Here's a photo of each pack I collected. Send it to your team leader. If they can't help, the Oppizi app chat. Mission today? Mission help and change requests",
+   "search_words": "qr code pickup tab pack",
+   "links_to": [
+    "urgent"
+   ],
+   "messages": [
+    "Hi! My packs won't scan, even with my team leader's help. Here's a photo of each pack I collected."
+   ],
+   "url": "https://old-hall-2170.opjtrash.workers.dev/#scan-packs"
+  },
+  {
+   "id": "cant-make-pickup",
+   "number": "2.3",
+   "topic": "pickups",
+   "question": "None of the pickup times work for me. What should I do?",
+   "short_answer": "Check every pickup on your city's schedule first, and plan your week around one of them.",
+   "full_text": "Check every pickup on your city's schedule first, and plan your week around one of them. Genuinely can't make any of them? Tell your team leader as early as you can, before your missions. Book your missions, then fill this in and send it to your team leader directly, and they'll see what they can do. Your name City Choose your city Copenhagen Aarhus Odense Aalborg Your booked missions, as shown in the app When could you collect your packs? Anything else? Optional WhatsApp group links can't fill in a message for you, so this copies it. Paste it into the chat and send. Too many packs to carry in one go? Collect them over two pickups. Ideally, collect them all at one, with a small trolley or wheelie bag.",
+   "search_words": "cant make any pickup miss pickup cant attend times not work",
+   "links_to": [],
+   "messages": [],
+   "url": "https://old-hall-2170.opjtrash.workers.dev/#cant-make-pickup"
+  },
+  {
+   "id": "packs-and-jacket",
+   "number": "2.4",
+   "topic": "pickups",
+   "question": "How do I look after my packs and jacket?",
+   "short_answer": "One brand-new, unopened pack per mission. Keep them somewhere safe until your missions.",
+   "full_text": "One brand-new, unopened pack per mission. Keep them somewhere safe until your missions. 1 pack = 1 mission. Never reuse leftover flyers on another mission. Give them to your team leader at your next pickup. Your campaign jacket comes at your first pickup, in your size, along with the packs for your first missions. If a pack goes missing A lost pack is deducted from your pay: 500 DKK per pack. Stopping missions with Oppizi? Arrange to return any remaining packs and your jacket to your team leader. Anything you don't return is deducted from your pay, and that's something we really don't want to have to do! Still need a person? Ready-to-send message Best sent to: Team leader Hi! I'm leaving Oppizi. When can I return my [number] packs and my jacket? Send it to your team leader. If they can't help, the Oppizi app chat.",
+   "search_words": "quit stop working leave return jacket jacket clothes vest",
+   "links_to": [],
+   "messages": [
+    "Hi! I'm leaving Oppizi. When can I return my [number] packs and my jacket?"
+   ],
+   "url": "https://old-hall-2170.opjtrash.workers.dev/#packs-and-jacket"
+  },
+  {
+   "id": "how-to-check-in",
+   "number": "3.1",
+   "topic": "check-in",
+   "question": "How do I check in?",
+   "short_answer": "At your pin, tap Check in and follow the 4 steps.",
+   "full_text": "At your pin, tap Check in and follow the 4 steps. Charge your phone before you go, or bring a battery pack. Can't check in? See 3.2 .",
+   "search_words": "start begin selfie photo steps how to check in photo pack code select code selfie jacket 100 meters pin",
+   "links_to": [
+    "cant-check-in"
+   ],
+   "messages": [],
+   "url": "https://old-hall-2170.opjtrash.workers.dev/#how-to-check-in"
+  },
+  {
+   "id": "cant-check-in",
+   "number": "3.2",
+   "topic": "check-in",
+   "question": "I can't check in. What should I do?",
+   "short_answer": "Try the quick fix first. Still stuck? What to do depends on when it is.",
+   "full_text": "Try the quick fix first. Still stuck? What to do depends on when it is. The app says “There are no flyer codes available”? Your pack isn't scanned in yet. 1 Scan it in the Pickup tab. Hold your phone right up close. 2 Close the app completely and open it again. 3 Check in again. Right now Monday to Friday 9:00 AM to 5:30 PM Post in your group chat or the Oppizi app chat. We'll help you check in. Open the group chat Still need a person? Ready-to-send message Best sent to: Group chat or the Oppizi app chat Hi! I can't check in to my mission at [location] . I've scanned my pack in the Pickup tab and restarted the app. My pack code is [code] . Send it to your team leader. If they can't help, the Oppizi app chat. Right now Weekends and out of hours Do your mission anyway, with a manual check-in. Send it in the Oppizi app chat, using the checklist. Manual check-in checklist Manual check-in checklist Weekends and out of hours only When to use it: you can't check in, and it's the weekend or outside app chat hours (9:00 AM to 5:30 PM, Monday to Friday). In app chat hours, post in your group chat or the Oppizi app chat instead, and we'll help. Send a clear photo of your pack code and QR code , plus a short note on what went wrong. Send your check-in selfie , wearing the jacket at your location. Send the time you start : this is your “check in”. Do your mission as normal , moving to the busiest spots. Send the time you finish : this is your “check out”. Send how many flyers you have left. Send it all in the Oppizi app chat. Missed the check-in window because of this? Don't worry: we'll adjust it when we enter your mission manually the next working day. Still need a person? Ready-to-send message Best sent to: Oppizi app chat Manual check-in: I couldn't check in to my mission at [location] on [date] , outside app chat hours. What went wrong: [short note] . I started at [time] . Photos of my pack code, QR code and my check-in selfie are below. I'll send my finish time and flyers left when I'm done. Send it to your team leader. If they can't help, the Oppizi app chat.",
+   "search_words": "weekend saturday sunday holiday manual check in checkin check-in nobody answering no answer cant reach anyone offline manual checkin checklist weekend saturday sunday evening out of hours photo selfie start time finish time flyers left no flyer codes available not working help",
+   "links_to": [
+    "manual-checklist"
+   ],
+   "messages": [
+    "Hi! I can't check in to my mission at [location]. I've scanned my pack in the Pickup tab and restarted the app. My pack code is [code].",
+    "Manual check-in: I couldn't check in to my mission at [location] on [date], outside app chat hours. What went wrong: [short note]. I started at [time]. Photos of my pack code, QR code and my check-in selfie are below. I'll send my finish time and flyers left when I'm done."
+   ],
+   "url": "https://old-hall-2170.opjtrash.workers.dev/#cant-check-in"
+  },
+  {
+   "id": "check-in-times",
+   "number": "3.3",
+   "topic": "check-in",
+   "question": "When can I check in, and what if I'm running late?",
+   "short_answer": "From 20 minutes before your start time up to 30 minutes after.",
+   "full_text": "From 20 minutes before your start time up to 30 minutes after. Checking in Too early Check in now Cancelled 20 min before Start 30 min after Checking out Pack empty? Check out 3 hours? Check out Check in 3 hours More than 30 minutes late and the mission is cancelled. Your 3 hours start when you check in. Running late? Tell your team leader straight away and ask to move your start time. If they can't help, the Oppizi app chat. The sooner you ask, the easier it is to help. Mission today? Mission help and change requests",
+   "search_words": " late running late delay early window 20 minutes 30 minutes cancelled",
+   "links_to": [
+    "urgent"
+   ],
+   "messages": [],
+   "url": "https://old-hall-2170.opjtrash.workers.dev/#check-in-times"
+  },
+  {
+   "id": "check-out",
+   "number": "3.4",
+   "topic": "check-in",
+   "question": "When and how do I check out?",
+   "short_answer": "When your pack is empty or after 3 hours, whichever comes first.",
+   "full_text": "When your pack is empty or after 3 hours, whichever comes first. Tap Check out in the app. Enter how many flyers you have left , if you have any. Hopefully you don't! Flyers ran out early? That's fine. Check out as normal once you've handed them all out, and you're still paid in full. Flyers left over? Hold on to them and give them to your team leader at your next pickup. Don't use them on another mission. Forgot to check out, or your phone died? Don't worry. Message your team leader as soon as possible with the time you actually finished. If they can't help, the Oppizi app chat. We'll check you out manually and make sure your time is recorded correctly. Still need a person? Ready-to-send message Best sent to: Your team leader, then the Oppizi app chat Hi! I couldn't check out of my mission on [day] at [location] . I finished at [time] . Send it to your team leader. If they can't help, the Oppizi app chat. Next time: double-check that you've checked in at the start and checked out at the end, and charge your phone before every mission.",
+   "search_words": "",
+   "links_to": [],
+   "messages": [
+    "Hi! I couldn't check out of my mission on [day] at [location]. I finished at [time]."
+   ],
+   "url": "https://old-hall-2170.opjtrash.workers.dev/#check-out"
+  },
+  {
+   "id": "the-offer",
+   "number": "4.1",
+   "topic": "offer",
+   "question": "What's the offer, and what do I say?",
+   "short_answer": "200 DKK off Uber Eats across the first 2 orders, for new customers. Say it to everyone.",
+   "full_text": "200 DKK off Uber Eats across the first 2 orders, for new customers. Say it to everyone. ? This campaign Uber Eats · Denmark 200 DKK off Uber Eats Across the first 2 orders New customers only 150 DKK minimum, every order Expires 31 March 2027 When people ask you They ask You say What is Uber Eats? A food delivery app. You can order from restaurants, and even groceries. What restaurants are on it? Loads of places! Download the app and take a look. How does the 200 DKK work? It's 200 DKK off in total, across your first two orders. Who can use it? New customers only: people ordering on Uber Eats for the first time. Is there a minimum order? Yes, 150 DKK on every order. When does it expire? 31 March 2027. How do I use it? Scan the QR code. It opens Uber Eats so you can sign up, and the promo code is added to your profile, ready to order! You can also sign up on Uber Eats first, then type the long code from the flyer (letters and numbers) into the Promotions section. Say this to every single person Hej! 200 kr. rabat på din Uber Eats-bestilling. Hi! 200 DKK off your Uber Eats order. Say it like this Hai! To hun-dra kroh-na ra-bat pon deen oo-ber Eats be- STIL -ing. This is your hook: 200 DKK off Uber Eats. Say it over and over until it runs like clockwork, even if you don't speak Danish. Then explain it, and get them to scan “It's 200 DKK off in total, across your first two Uber Eats orders. They have restaurants and even groceries!” Get them to scan the QR code. That's always the best way. It opens Uber Eats so they can sign up, and the promo code is added to their profile, ready to order. Hesitant to scan? Pull out your phone and show them: it just opens Uber Eats to sign up. Still won't scan? Only then, tell them they can sign up on Uber Eats and type the long code from the flyer (letters and numbers) into the Promotions section.",
+   "search_words": "say what to say pitch line danish words sentence",
+   "links_to": [],
+   "messages": [],
+   "url": "https://old-hall-2170.opjtrash.workers.dev/#the-offer"
+  },
+  {
+   "id": "hand-out",
+   "number": "4.2",
+   "topic": "offer",
+   "question": "How do I hand out flyers properly?",
+   "short_answer": "Every single person gets eye contact, the offer and a flyer in their hand.",
+   "full_text": "Every single person gets eye contact, the offer and a flyer in their hand. Make eye contact and smile first , then offer. Announce the offer before they reach you, as you hand it over, and after. Don't wait, just keep saying it. When they're close, extend your arm fully , straight out towards them, not at an angle, so the flyer is easy to take. Hold the flyer face up so they can read the offer. Keep it held out a moment longer. Pulling your arm back too quickly loses people. Be persistent, never pushy. Move straight on to the next person. Don't let anyone pass without offering them one. Who gets one? Everyone. Our main target is people aged about 18 to 40, and people in their 50s too, but never skip anyone because of their age. Get everyone interested by announcing the offer and explaining what it is (see 4.1 ). Where to stand Picture yourself right by the station exit where people file out: they filter out past you, and you hand a flyer to each one as they walk by, then to everyone behind them in the line. Look all around you to see where people are coming from, and be ready before they reach you. A narrow spot with a steady flow is ideal, because people pass close to you. Face the direction people are coming from, and stand where you're clearly visible. In wider spaces, use the same technique but keep moving: float around, walk up to people and groups as they pass, smile and go person to person. Small changes to where you stand and when you offer make a big difference to how fast your pack goes. In some spots, moving around is the key to success. Getting more people to take one Go for the first person in a group or queue. People copy each other. Once the first person takes a flyer, the people behind them usually will too. Announce the offer, ideally in Danish. It gets much more attention. Smile, be confident and friendly. Someone said no? Move straight on to the next person. Don't take it personally. Stay persistent and keep announcing the offer. The mistakes to avoid Standing still and waiting for people to ask for a flyer. They won't. You go to them, every time. Handing out flyers without saying the offer. Announce it to every single person. Letting people walk past. Offer one to everyone. Pulling your arm back too quickly. Hold the flyer out a moment longer.",
+   "search_words": "",
+   "links_to": [
+    "the-offer"
+   ],
+   "messages": [],
+   "url": "https://old-hall-2170.opjtrash.workers.dev/#hand-out"
+  },
+  {
+   "id": "nobody-taking",
+   "number": "4.3",
+   "topic": "offer",
+   "question": "Nobody is taking flyers or using my code. What should I do?",
+   "short_answer": "Honestly, that almost never happens.",
+   "full_text": "Honestly, that almost never happens. Even in spots with hardly any foot traffic, it's virtually impossible to hand out nothing and get no scans or sign-ups. Your numbers might dip a little while you look for a better spot, and that's normal. Stay positive and keep going. Perseverance pays off. Once you've moved somewhere busier (see 5.1 ), carry on as normal. You'll still hand out plenty and get people scanning, signing up and using your code. Worried nobody will use your code? If you hand out your whole pack properly, that's virtually impossible. Properly means doing these three things for every single person: Announce the offer. Make eye contact. Hand them a flyer. See 4.2 for the full technique. And remember, your bonus counts their orders for 2 weeks after your mission, so they don't have to order on the day (see 6.3 ). If a mission ends with no scans or sign-ups at all, we'll follow up with you to check everything went as expected.",
+   "search_words": "",
+   "links_to": [
+    "bonuses",
+    "hand-out",
+    "move-spot"
+   ],
+   "messages": [],
+   "url": "https://old-hall-2170.opjtrash.workers.dev/#nobody-taking"
+  },
+  {
+   "id": "mission-length",
+   "number": "4.4",
+   "topic": "offer",
+   "question": "How long is a mission?",
+   "short_answer": "3 hours, or until you've handed out your whole pack, whichever comes first.",
+   "full_text": "3 hours, or until you've handed out your whole pack, whichever comes first. Your 3 hours start when you check in. Whole pack handed out before the 3 hours are up? Check out, and you're still paid the full 450 DKK (see 6.2 ). Still have flyers after 3 hours? Check out, and give the rest to your team leader at your next pickup.",
+   "search_words": "how long mission last lasts duration length hours 3 hours time long finish end",
+   "links_to": [
+    "how-much"
+   ],
+   "messages": [],
+   "url": "https://old-hall-2170.opjtrash.workers.dev/#mission-length"
+  },
+  {
+   "id": "move-spot",
+   "number": "5.1",
+   "topic": "location",
+   "question": "My spot is empty. Can I move?",
+   "short_answer": "Yes, move! Noticing a quiet spot is exactly the right call. It happens to everyone, and moving to where the people are is what makes a mission count.",
+   "full_text": "Yes, move! Noticing a quiet spot is exactly the right call. It happens to everyone, and moving to where the people are is what makes a mission count. How to move Never wait more than 20 minutes. If you've been there 20 minutes and there's still no one, go straight away. Post a quick message in your city's group chat: “It's quiet here, moving to ___”. No need to wait for a reply. Head somewhere you know is busy, nearby. You know the area, so use it. Stuck for ideas? Message us and we'll point you somewhere good. Keep moving for the whole mission. When a spot goes quiet, move on. You know your city, so trust your instincts. Still need a person? Ready-to-send message Best sent to: Group chat It's quiet here, moving to [place] . You can ignore the app's “Everything Ok?” message once you've told the group. Send it to your team leader. If they can't help, the Oppizi app chat. Where you can go The pin is only for checking in. After that, the whole area is yours. Walk to wherever the people are. You can leave the red circle. It's the area around the check-in point where we think it might be busy, and it isn't always the perfect spot. Stay in the same area. Don't cross town unless you really have to. Use your judgement. We trust you. We can't move the pin once a mission is live , but you can move, and we really want you to. The “Everything Ok?” message When you walk outside the red circle, the app sends you an “Everything Ok?” message to check you're alright. Once you've told the group chat you're moving, ignore it and keep finding the flow of people. You're doing the right thing.",
+   "search_words": "empty quiet dead nobody no one no people busy move moving change location spot area leave red circle pin far distance notification everything ok alert walk away",
+   "links_to": [],
+   "messages": [
+    "It's quiet here, moving to [place]."
+   ],
+   "url": "https://old-hall-2170.opjtrash.workers.dev/#move-spot"
+  },
+  {
+   "id": "what-counts",
+   "number": "5.2",
+   "topic": "location",
+   "question": "What does every mission need, to count?",
+   "short_answer": "These are the client's requirements for every mission. How you organise your mission within them is up to you.",
+   "full_text": "These are the client's requirements for every mission. How you organise your mission within them is up to you. Part of the service Hand out for the whole mission, moving with the flow of people. Follow the distribution steps, and know the offer by heart (see 4.1 ). Your campaign jacket on the whole time. Phone on, app open and location (GPS) on the whole time. Charge your phone before you go, or bring a battery pack, so it doesn't die mid-mission. Stay on public ground. At a station, stand outside, not inside. Not part of the service Flyers in letterboxes, on windscreens or anywhere else. Every flyer goes into someone's hand. Reusing leftover flyers on another mission. Smoking, phone calls or music during the mission. We see the scans, sign-ups and orders for every code on your missions , so great work always shows. See section 8, Your results . On your own, but never alone Every mission is your own. If you're booked at the same place and time as another BA, or a friend (see 1.2 ), you're each doing your own mission: your results count for you, and theirs for them. Your city's group chat, your team leader, the Oppizi app chat and this guide are always there for you (see who to message ).",
+   "search_words": "alone solo by myself partner toilet bathroom pause rest",
+   "links_to": [
+    "the-offer",
+    "tracking",
+    "who-to-message",
+    "with-a-friend"
+   ],
+   "messages": [],
+   "url": "https://old-hall-2170.opjtrash.workers.dev/#what-counts"
+  },
+  {
+   "id": "bad-weather",
+   "number": "5.3",
+   "topic": "location",
+   "question": "The weather has turned bad. What should I do?",
+   "short_answer": "Tell us in the group chat straight away. Your safety comes first.",
+   "full_text": "Tell us in the group chat straight away. Your safety comes first. Depending on the weather and how far into the mission you are, we'll do one of these: Move your mission to another time. Cancel it. End it early and pay you for the part you've done. Just a short shower? You can wait it out. Use your best judgement. Still need a person? Ready-to-send message Best sent to: Group chat Hi! The weather has turned bad at [location] . I'm [number] minutes into my mission. Send it to your team leader. If they can't help, the Oppizi app chat.",
+   "search_words": "rain raining snow wind cold storm",
+   "links_to": [],
+   "messages": [
+    "Hi! The weather has turned bad at [location]. I'm [number] minutes into my mission."
+   ],
+   "url": "https://old-hall-2170.opjtrash.workers.dev/#bad-weather"
+  },
+  {
+   "id": "police-security",
+   "number": "5.4",
+   "topic": "location",
+   "question": "The police or a security guard came over. What should I do?",
+   "short_answer": "Stay calm, be respectful, and move. Don't stress!",
+   "full_text": "Stay calm, be respectful, and move. Don't stress! Usually it just means you've wandered onto private land by mistake. Walk to an area that's clear and carry on. Follow any instructions they give you. Stay friendly and never argue, so the situation doesn't escalate. Not sure what to do? Message or call your team leader right away and they'll help you.",
+   "search_words": "",
+   "links_to": [],
+   "messages": [],
+   "url": "https://old-hall-2170.opjtrash.workers.dev/#police-security"
+  },
+  {
+   "id": "when-paid",
+   "number": "6.1",
+   "topic": "pay",
+   "question": "When will I get paid?",
+   "short_answer": "On a Friday, two weeks after the week of your missions.",
+   "full_text": "On a Friday, two weeks after the week of your missions. All the missions you do from Monday to Sunday are paid together, not one by one. Missions from Monday 16 to Sunday 22 November, for example, are paid on Friday 4 December. Your invoice shows in the app on the Wednesday before. Work out your pay day Your week runs Monday to Sunday. All the missions you do that week are paid together. When your week ends, count two Fridays. The second one is your pay day. Two days before, on the Wednesday, your invoice shows in the app. Your invoice Each invoice lists the missions it covers. The app shows the Wednesday date, even when it says “Paid”. That's the day your invoice is made. The money itself is sent on the Friday. Bonuses come on paydays too, on their own timing: see 6.2 .",
+   "search_words": "payday pay day salary money paid payment payout pay out second friday two fridays when friday wednesday calculator date dates after each mission every mission straight away immediately how long until invoice invoices wednesday paid status receive arrive transfer sent",
+   "links_to": [
+    "how-much"
+   ],
+   "messages": [],
+   "url": "https://old-hall-2170.opjtrash.workers.dev/#when-paid"
+  },
+  {
+   "id": "how-much",
+   "number": "6.2",
+   "topic": "pay",
+   "question": "How much do I get paid, and what comes on each payday?",
+   "short_answer": "450 DKK for every completed mission, plus 7.5 DKK for every first-time eater who uses your code.",
+   "full_text": "450 DKK for every completed mission, plus 7.5 DKK for every first-time eater who uses your code. 450 DKK for every completed mission + 7.5 DKK for every first-time eater who uses your code Finished your pack in under 3 hours? You're still paid in full. Once your pack is handed out, check out and you're paid the full mission amount. What comes on each payday 450 DKK Each mission you completed in that Monday-to-Sunday week, on the Friday two weeks later. 7.5 DKK Each first-time eater who used your code. Orders keep counting for 2 weeks after a mission, so one mission's bonus can come over more than one payday (see 6.3 ). 400 DKK 8 missions in one week , while that promotion is running. It's paid with the following week's pay (see 7.1 ). 1,400 kr Each friend you refer , on your next invoice once they've completed 8 missions (see 7.2 ).",
+   "search_words": "rate per mission earn earnings 450 money full pay paid in full finish early under 3 hours",
+   "links_to": [
+    "bonuses",
+    "referrals",
+    "weekly-bonus"
+   ],
+   "messages": [],
+   "url": "https://old-hall-2170.opjtrash.workers.dev/#how-much"
+  },
+  {
+   "id": "bonuses",
+   "number": "6.3",
+   "topic": "pay",
+   "question": "How do bonuses work?",
+   "short_answer": "7.5 DKK for every person who orders on Uber Eats for the first time using your code, within 2 weeks of your mission.",
+   "full_text": "7.5 DKK for every person who orders on Uber Eats for the first time using your code, within 2 weeks of your mission. Flyer in their hand Scan the QR code Sign-up on Uber Eats First order +7.5 DKK for you Your bonus window is 2 weeks from your mission. This is your redemption window. Orders after that don't count towards your bonus. The code itself works until the expiry date printed on the flyer. They don't have to use it on the day , but ideally, get them scanning right there with you. Where to see your numbers: scans and sign-ups in the app during your mission, first-time eaters after it, as people order with your code. Because orders keep coming in for 2 weeks, the bonus for one mission can come over more than one payday . More scans, sign-ups and orders = bigger bonuses! Push the QR code and explain the offer clearly. Your invoice shows fewer bonuses than the app? You're not missing money. Each payment only covers what's inside its pay window, and the rest comes with a later payment. Still doesn't add up? Message us in the Oppizi app chat and we'll check it for you. Still need a person? Ready-to-send message Best sent to: Oppizi app chat Hi! Could you check my invoice for the week of [date] ? [What looks wrong] . Send it to your team leader. If they can't help, the Oppizi app chat.",
+   "search_words": "bonus bonuses first-time eater eaters 7.5 code window redemption two weeks expire expiry scans signups sign-ups where see numbers results",
+   "links_to": [],
+   "messages": [
+    "Hi! Could you check my invoice for the week of [date]? [What looks wrong]."
+   ],
+   "url": "https://old-hall-2170.opjtrash.workers.dev/#bonuses"
+  },
+  {
+   "id": "bank-details",
+   "number": "6.4",
+   "topic": "pay",
+   "question": "What do I need to set up to get paid? Does it have to be a Danish bank?",
+   "short_answer": "Your bank details, in the Profile section of the app, before your first payday. Any EU bank account works.",
+   "full_text": "Your bank details, in the Profile section of the app, before your first payday. Any EU bank account works. Any EU bank account works. It doesn't have to be a Danish bank. You're paid by bank transfer, gross (before tax), against your CPR number .",
+   "search_words": "bank account danish account foreign account non-danish eu iban revolut lunar payout pay out bank account danish account foreign account non-danish eu iban revolut lunar payout pay out bank details profile setup set up eu bank account danish bank iban profile",
+   "links_to": [],
+   "messages": [],
+   "url": "https://old-hall-2170.opjtrash.workers.dev/#bank-details"
+  },
+  {
+   "id": "tax-and-su",
+   "number": "6.5",
+   "topic": "pay",
+   "question": "How does tax work, and what about SU?",
+   "short_answer": "You report your income to SKAT yourself. Oppizi doesn't do it for you.",
+   "full_text": "You report your income to SKAT yourself. Oppizi doesn't do it for you. Oppizi isn't a Danish company , so we don't report your income to Skattestyrelsen (SKAT) for you. You're freelance, not employed. There's no employer to register you. You're paid B-income (B-indkomst): the gross amount, with no tax or labour market contributions taken off before you get it. It won't show up by itself on your preliminary income assessment (forskudsopgørelse) or your annual tax return (årsopgørelse). You need to add these amounts yourself. Use your invoices as your record of what you earned (see 6.1 ). How much tax you pay depends on your own situation. Check skat.dk if you're unsure. This isn't tax advice. SU Right now, we can't guarantee that SU will accept freelance work. If you'd like to try to apply, complete 4 missions with us first, then message the Oppizi team in the app chat for next steps. Whether you qualify for SU is decided by SU, not by Oppizi. Check su.dk for your own situation. Still need a person? Ready-to-send message Best sent to: Oppizi app chat Hi! I've completed [number] missions with Oppizi in [city] and I'd like to try applying for SU. What are the next steps? Send it to your team leader. If they can't help, the Oppizi app chat.",
+   "search_words": "su paperwork contract student documents skat tax taxes register registered registration report reporting income b-income b-indkomst forskudsopgorelse arsopgorelse skattestyrelsen danish authorities forskudsopgørelse årsopgørelse eindkomst skat tax taxes register registered registration report reporting income b-income b-indkomst forskudsopgorelse arsopgorelse skattestyrelsen danish authorities forskudsopgørelse årsopgørelse eindkomst cpr gross before tax how am i paid",
+   "links_to": [
+    "when-paid"
+   ],
+   "messages": [
+    "Hi! I've completed [number] missions with Oppizi in [city] and I'd like to try applying for SU. What are the next steps?"
+   ],
+   "url": "https://old-hall-2170.opjtrash.workers.dev/#tax-and-su"
+  },
+  {
+   "id": "weekly-bonus",
+   "number": "7.1",
+   "topic": "promotions",
+   "question": "How does the 8-mission bonus work?",
+   "short_answer": "Do 8 missions in one week and get an extra 400 DKK, while the promotion is running.",
+   "full_text": "Do 8 missions in one week and get an extra 400 DKK, while the promotion is running. The week runs Monday to Sunday . All 8 missions must fall inside it. The 400 DKK is paid with the following week's pay , so a week after those 8 missions themselves are paid. When that is for your week: see 6.1 .",
+   "search_words": "8 eight missions extra 400 promotion weekly bonus 400 dkk eight missions 8 missions weekly bonus friday after",
+   "links_to": [
+    "when-paid"
+   ],
+   "messages": [],
+   "url": "https://old-hall-2170.opjtrash.workers.dev/#weekly-bonus"
+  },
+  {
+   "id": "referrals",
+   "number": "7.2",
+   "topic": "promotions",
+   "question": "How do referrals work?",
+   "short_answer": "Invite a friend through the app. Once they've completed 8 missions, you both get 1,400 kr.",
+   "full_text": "Invite a friend through the app. Once they've completed 8 missions, you both get 1,400 kr. Your friend must sign up with the phone number in your invite message . That's what links them to you. If they use a different number, the invite won't count. You'll get a notification when they join. Track your bonus in the app under Check your referral bonuses . Yours is added to your next invoice once your friend has completed 8 missions. No limit. Refer as many friends as you like, and get 1,400 kr for each one who completes 8 missions.* Once they're in, your friends can invite their own friends too. *The bonus is only paid once each friend has completed 8 missions, and only if they signed up with the number from your invite. Missions count when they're done well, so help your friends get off to a great start and share what works for you. See every screen, step by step",
+   "search_words": "friend also get 1400 kr both referral reward invited person invitee he she they invite friend refer 1400 kr referral",
+   "links_to": [],
+   "messages": [],
+   "url": "https://old-hall-2170.opjtrash.workers.dev/#referrals"
+  },
+  {
+   "id": "your-results",
+   "number": "8.1",
+   "topic": "tracking",
+   "question": "What results count, and where do I see mine?",
+   "short_answer": "Three results count on every mission: scans, sign-ups and first-time eaters.",
+   "full_text": "Three results count on every mission: scans, sign-ups and first-time eaters. Flyer in their hand Scan the QR code Sign-up on Uber Eats First order +7.5 DKK for you Scans: people who scan the QR code on your flyer. Sign-ups: new Uber Eats accounts created with your code. First-time eaters: people who place their first order with your code. This is the real target. You can see your scans and sign-ups in the app during your mission, and your first-time eaters after it.",
+   "search_words": "",
+   "links_to": [],
+   "messages": [],
+   "url": "https://old-hall-2170.opjtrash.workers.dev/#your-results"
+  },
+  {
+   "id": "good-mission",
+   "number": "8.2",
+   "topic": "tracking",
+   "question": "What does a good mission look like?",
+   "short_answer": "Your whole pack handed out, person to person, with the offer every time.",
+   "full_text": "Your whole pack handed out, person to person, with the offer every time. A good mission You hand out your whole pack, one flyer into each person's hand. You're vocal and friendly: you say the offer out loud to every single person (see 4.1 ). You keep moving with the flow of people, not standing at the pin (see 4.2 ). You stay positive when people say no, and go straight on to the next person. You check out when your pack is empty or after 3 hours. Your location stays on the whole time. What we look out for A zero in any result: 0 scans, 0 sign-ups or 0 first-time eaters. A whole pack handed out, but low numbers: few scans, sign-ups or first-time eaters for that many flyers. Consistently low results across missions. Checking out early, before your pack is empty and before 3 hours are up. Nowhere near enough of the pack handed out. Location turned off during the mission. The first two mean we review that mission automatically. See 8.3 .",
+   "search_words": "",
+   "links_to": [
+    "hand-out",
+    "how-checked",
+    "the-offer"
+   ],
+   "messages": [],
+   "url": "https://old-hall-2170.opjtrash.workers.dev/#good-mission"
+  },
+  {
+   "id": "how-checked",
+   "number": "8.3",
+   "topic": "tracking",
+   "question": "How are missions checked?",
+   "short_answer": "Every mission is recorded in the app and compared with other missions automatically.",
+   "full_text": "Every mission is recorded in the app and compared with other missions automatically. GPS during the mission. The app records your location during your mission. That's why location tracking stays on the whole time. Speed and flyers per location. We have data on how many flyers go out, and how fast, at each location on each day. Automatic comparison. Your missions are compared with other missions automatically. Your own promo code. Your code is unique to you, so your results are yours alone, and they're compared against your peers. Scans tracking. Every scan of your flyers is counted. Quality checks. We also do unannounced quality checks in the field. What gets a mission reviewed A zero, or a whole pack handed out with low numbers, means we review that mission automatically. Reviewed automatically 1 A zero in any result 0 Scans 0 Sign-ups 0 First-time eaters 2 A whole pack handed out, but low numbers Flyers handed out Whole pack Scans, sign-ups or first-time eaters Low We also check these four on every mission Duration: how long your mission lasted. Check-out location: where you checked out. Flyers distributed: how much of your pack went out. Distance: how far you moved during the mission. A review means we take a closer look at that mission, and we may follow up with you. Hand out your whole pack properly and your numbers follow. Say the offer, make eye contact and put a flyer into every person's hand. Done that way, a zero is virtually impossible. See 4.2 . Why we check To keep every mission's results strong, and so great work gets noticed. Missions done properly get great results, and because your code is yours alone, those results show. Want better numbers? Start with 4.2 .",
+   "search_words": "",
+   "links_to": [
+    "hand-out"
+   ],
+   "messages": [],
+   "url": "https://old-hall-2170.opjtrash.workers.dev/#how-checked"
+  }
+ ],
+ "ready_to_send_messages": {
+  "cantmake": {
+   "t": "I need to move a mission",
+   "who": "Your team leader, then the Oppizi app chat",
+   "when": "As early as possible",
+   "msg": "Hi! Change request: I can't make my mission on [day] at [time] at [location]. Could we move it to [new day] at [new time]? Thanks!"
+  },
+  "sick": {
+   "t": "I'm unwell and can't do a mission",
+   "who": "Your team leader, then the Oppizi app chat",
+   "when": "As soon as you can",
+   "msg": "Hi! I'm unwell and can't do my mission on [day] at [time] at [location]. Could we move it to [new day] at [new time]? Thanks!"
+  },
+  "friend": {
+   "t": "I want to do missions with a friend",
+   "who": "Oppizi app chat",
+   "when": "",
+   "msg": "Hi! I'd like to do missions with a friend. Date: [date]. Time: [time]. Location: [location]. My friend: [name]."
+  },
+  "mission": {
+   "t": "I want a mission that isn't in the app",
+   "who": "Your team leader, then the Oppizi app chat",
+   "when": "",
+   "msg": "Hi! Could you add a mission on [date] at [time] at [location]?"
+  },
+  "pickup": {
+   "t": "None of the pickup times work for me",
+   "who": "Your team leader",
+   "when": "As early as you can",
+   "msg": "Hi! I can't make any of this week's pickup times. My booked missions (as shown in the app): [day, time, location]. I could collect on [day] at [time].",
+   "first": "When and where are the pickups in my city?"
+  },
+  "su": {
+   "t": "I've done 4 missions and want to try applying for SU",
+   "who": "Oppizi app chat",
+   "when": "After 4 missions",
+   "msg": "Hi! I've completed [number] missions with Oppizi in [city] and I'd like to try applying for SU. What are the next steps?"
+  },
+  "login": {
+   "t": "I still can't log in to the app",
+   "who": "Your team leader",
+   "when": "Message or call",
+   "msg": "Hi! I can't log in to the Oppizi app. I've checked my email and password, tried another network, updated the app and restarted my phone. My login email is [email].",
+   "first": "#fix-login"
+  },
+  "scan": {
+   "t": "My packs still won't scan",
+   "who": "Oppizi app chat",
+   "when": "After trying with your team leader",
+   "msg": "Hi! My packs won't scan, even with my team leader's help. Here's a photo of each pack I collected.",
+   "first": "#fix-scan"
+  },
+  "checkin": {
+   "t": "I still can't check in",
+   "who": "Group chat or the Oppizi app chat",
+   "when": "Monday to Friday, in app chat hours",
+   "msg": "Hi! I can't check in to my mission at [location]. I've scanned my pack in the Pickup tab and restarted the app. My pack code is [code].",
+   "first": "#fix-checkin"
+  },
+  "weather": {
+   "t": "The weather has turned bad",
+   "who": "Group chat",
+   "when": "Straight away",
+   "msg": "Hi! The weather has turned bad at [location]. I'm [number] minutes into my mission."
+  },
+  "police": {
+   "t": "Police or security came over and I'm not sure what to do",
+   "who": "Your team leader",
+   "when": "Right away",
+   "msg": "",
+   "call": "Call or message your team leader right away. Stay friendly, follow any instructions they give you, and move somewhere clear.",
+   "first": "The police or a security guard came over. What should I do?"
+  },
+  "checkout": {
+   "t": "I forgot to check out, or my phone died",
+   "who": "Your team leader, then the Oppizi app chat",
+   "when": "As soon as possible",
+   "msg": "Hi! I couldn't check out of my mission on [day] at [location]. I finished at [time]."
+  },
+  "invoice": {
+   "t": "My invoice still doesn't add up",
+   "who": "Oppizi app chat",
+   "when": "",
+   "msg": "Hi! Could you check my invoice for the week of [date]? [What looks wrong].",
+   "first": "My invoice shows fewer bonuses than the app. Am I missing money?"
+  },
+  "leaving": {
+   "t": "I'm leaving Oppizi",
+   "who": "Team leader",
+   "when": "",
+   "msg": "Hi! I'm leaving Oppizi. When can I return my [number] packs and my jacket?"
+  },
+  "suggest": {
+   "t": "I know a great spot that isn't in the app",
+   "who": "Your team leader, then the Oppizi app chat",
+   "when": "",
+   "msg": "Hi! I'd like to suggest a new location: [place and address]. It's busiest around [time]."
+  },
+  "moving": {
+   "t": "I'm moving from a quiet spot",
+   "who": "Group chat",
+   "when": "No need to wait for a reply",
+   "msg": "It's quiet here, moving to [place].",
+   "note": "You can ignore the app's “Everything Ok?” message once you've told the group."
+  }
+ },
+ "who_to_message": {
+  "codes": {
+   "g": "city group chat",
+   "tl": "team leader",
+   "app": "Oppizi app chat"
+  },
+  "by_topic": {
+   "_any": {
+    "app": "1"
+   },
+   "pickup": {
+    "tl": "1"
+   },
+   "cantmake": {
+    "app": "1"
+   },
+   "sick": {
+    "app": "1"
+   },
+   "login": {
+    "tl": "1"
+   },
+   "scan": {
+    "app": "1",
+    "tl": "any"
+   },
+   "_late": {
+    "app": "1"
+   },
+   "checkin": {
+    "app": "1",
+    "tl": "any"
+   },
+   "moving": {
+    "g": "1"
+   },
+   "weather": {
+    "g": "1"
+   },
+   "police": {
+    "tl": "1"
+   },
+   "checkout": {
+    "app": "1"
+   },
+   "invoice": {
+    "app": "1"
+   },
+   "su": {
+    "app": "1"
+   },
+   "leaving": {
+    "tl": "1"
+   },
+   "suggest": {
+    "app": "1"
+   },
+   "_jacket": {
+    "tl": "1"
+   },
+   "_manual": {
+    "app": "1"
+   },
+   "_feedback": {
+    "app": "1"
+   },
+   "_city": {
+    "g": "1"
+   }
+  }
+ },
+ "search_patterns": [
+  {
+   "pattern": "\\b(when|what day|which day|how long|how soon|arriv\\w*|receiv\\w*|come through|go out|sent|transfer\\w*|havent been|not been|not paid|still not|hasnt|yet)\\b.*\\b(paid|pay|payment\\w*|money|salary|salaries|wage\\w*|payday|payout|transfer\\w*)\\b|\\b(paid|pay|payment\\w*|money|salary|salaries|wage\\w*|payday|payout|transfer\\w*)\\b.*\\b(when|arriv\\w*|receiv\\w*|come|sent|yet|late|date|day)\\b|\\bpay ?day\\b|\\bpay date\\b|\\bpayment date\\b",
+   "goes_to": "When will I get paid?",
+   "weight": 11,
+   "note": "\\b(bonus\\w*|tax\\w*|skat|how much|bank|account|fewer|wrong|missing money|su)\\b"
+  },
+  {
+   "pattern": "\\binvoice\\w*\\b",
+   "goes_to": "When will I get paid?",
+   "weight": 8,
+   "note": "\\b(wrong|fewer|less|lower|missing|short|incorrect|not right|not add|mistake|error|low)\\b"
+  },
+  {
+   "pattern": "\\b(invoice\\w*|bonus\\w*|payment\\w*|pay|paid|money)\\b.*\\b(wrong|fewer|less|lower|missing|short|incorrect|not right|not add|mistake|error|too low|not enough)\\b|\\b(wrong|fewer|missing|short|incorrect)\\b.*\\b(invoice\\w*|bonus\\w*|payment\\w*|money)\\b|\\bbonus\\w*\\b.*\\b(not paid|didnt get|not received|havent got|not there)\\b",
+   "goes_to": "My invoice shows fewer bonuses than the app. Am I missing money?",
+   "weight": 12,
+   "note": ""
+  },
+  {
+   "pattern": "\\b450\\b|\\bfull (amount|pay|450|mission amount)\\b|\\bpaid (the )?full\\b",
+   "goes_to": "How much do I get paid?",
+   "weight": 12,
+   "note": "\\b(tax\\w*|skat)\\b"
+  },
+  {
+   "pattern": "\\bhow much\\b|\\bwhat (is|s) the pay\\b|\\bpay rate\\b|\\brate\\b|\\b(pay|paid|money|earn\\w*)\\b.*\\bper mission\\b|\\bper mission\\b.*\\b(pay|paid|money|earn\\w*)\\b|\\bfinish\\w* early\\b|\\bunder 3 hours\\b|\\bless than 3 hours\\b|\\bpaid in full\\b|\\bfull pay\\b",
+   "goes_to": "How much do I get paid?",
+   "weight": 10,
+   "note": "\\b(tax\\w*|skat|bonus\\w*|packs?|flyers?)\\b"
+  },
+  {
+   "pattern": "\\b(see|check|view|find)\\b.*\\b(scan\\w*|signups?|results|numbers|stats|first ?time eaters?)\\b",
+   "goes_to": "How do bonuses work?",
+   "weight": 10,
+   "note": "\\b(not|cant|wont|fail\\w*|error)\\b"
+  },
+  {
+   "pattern": "\\bbonus\\w*\\b|\\bfirst ?time eater\\w*\\b|\\bfirsttime\\b|\\bcommission\\b|\\bper order\\b|\\bcode\\b.*\\b(last|expir\\w*|valid|window)\\b|\\bhow long\\b.*\\bcode\\b|\\bredemption\\b|\\bmy (scans|signups|results|numbers|stats)\\b",
+   "goes_to": "How do bonuses work?",
+   "weight": 10,
+   "note": "\\b(friend\\w*|refer\\w*|invite\\w*|8 missions|eight missions|6 missions|six missions|400|more missions|wrong|fewer|missing|less|not paid|didnt get|not received)\\b"
+  },
+  {
+   "pattern": "\\b(8|eight|6|six) missions\\b|\\b400\\b|\\bweekly bonus\\b|\\bbonus\\b.*\\bmore missions\\b|\\bmore missions\\b.*\\bbonus\\b",
+   "goes_to": "Is there a bonus for doing more missions?",
+   "weight": 12,
+   "note": ""
+  },
+  {
+   "pattern": "\\b(bank\\w*|iban|revolut|lunar|wise|bank details|set ?up|profile)\\b|\\baccount\\b",
+   "goes_to": "What do I need to set up to get paid?",
+   "weight": 10,
+   "note": "\\b(login|log ?in|password|signin|uber ?eats account|sign ?up)\\b"
+  },
+  {
+   "pattern": "\\b(tax\\w*|skat|cpr|b ?income|b ?indkomst|forskud\\w*|arsopgorelse|report\\w* (my )?income|register\\w*|gross)\\b",
+   "goes_to": "How does tax work? Does Oppizi report my income to SKAT?",
+   "weight": 12,
+   "note": ""
+  },
+  {
+   "pattern": "\\bsu\\b|\\bstudent grant\\b|\\bproof of (work|income|employment)\\b|\\bpaperwork\\b",
+   "goes_to": "I need proof of my work for SU. Can Oppizi help?",
+   "weight": 11,
+   "note": ""
+  },
+  {
+   "pattern": "\\b(refer\\w*|invite\\w*|friend\\w*|1400|1 400)\\b",
+   "goes_to": "How do referral bonuses work?",
+   "weight": 8,
+   "note": "\\bwork (together )?with\\b"
+  },
+  {
+   "pattern": "\\bfriend\\w*\\b.*\\b(get|also|too|receive|paid)\\b",
+   "goes_to": "Does my friend get 1,400 kr too?",
+   "weight": 10,
+   "note": "\\b(how|more than|several|many)\\b"
+  },
+  {
+   "pattern": "\\b(more than one|several|multiple|many) (friends?|people|person)\\b|\\bno limit\\b",
+   "goes_to": "Can I refer more than one person?",
+   "weight": 11,
+   "note": ""
+  },
+  {
+   "pattern": "\\b(book|reserve)\\b.*\\bpickup\\b|\\bpickup\\b.*\\b(slot|book)\\b",
+   "goes_to": "Do I need to book a pickup slot?",
+   "weight": 10,
+   "note": ""
+  },
+  {
+   "pattern": "\\b(cant|not|unable|miss\\w*|none)\\b.*\\b(pickup\\w*|collect\\w*)\\b|\\bpickup\\w*\\b.*\\b(not work|cant)\\b",
+   "goes_to": "None of the pickup times work for me. What should I do?",
+   "weight": 10,
+   "note": "\\b(scan\\w*|qr)\\b"
+  },
+  {
+   "pattern": "\\bwhere\\b.*\\b(collect|get|pickup)\\b.*\\bpacks?\\b|\\b(where|address|location|find|how do i get|directions?|map)\\b.*\\bpickup\\w*\\b|\\bpickup\\w*\\b.*\\b(where|address|located|find)\\b|\\b(address|warehouse|storage unit)\\b",
+   "goes_to": "Where is the pickup, and how do I find it?",
+   "weight": 9,
+   "note": ""
+  },
+  {
+   "pattern": "\\b(when|what time|times?|schedule|hours|today|tomorrow|this week|next)\\b.*\\bpickup\\w*\\b|\\bpickup\\w*\\b.*\\b(when|time|times|schedule|today|tomorrow|this week|open)\\b",
+   "goes_to": "When and where are the pickups in my city?",
+   "weight": 9,
+   "note": "\\b(cant|not|unable|miss\\w*|none|where|address|book|slot|two|window|long)\\b"
+  },
+  {
+   "pattern": "\\b(any|different|other|another) pickup\\b|\\bpickup\\b.*\\b(another|other|different) (day|time)\\b",
+   "goes_to": "Can I go to any pickup?",
+   "weight": 10,
+   "note": ""
+  },
+  {
+   "pattern": "\\b(two|2|both|several) pickups\\b|\\bover two\\b",
+   "goes_to": "Can I collect my packs over two pickups?",
+   "weight": 10,
+   "note": ""
+  },
+  {
+   "pattern": "\\bpickup\\b.*\\b(window|how long|long)\\b|\\bhow long\\b.*\\bpickup\\b",
+   "goes_to": "How long is the pickup window?",
+   "weight": 10,
+   "note": ""
+  },
+  {
+   "pattern": "\\b(late|running late|delay\\w*|behind schedule|not make it on time)\\b",
+   "goes_to": "How early or late can I check in?",
+   "weight": 8,
+   "note": "\\b(pay\\w*|paid|money|invoice\\w*)\\b"
+  },
+  {
+   "pattern": "\\b(early|before)\\b.*\\bcheckin\\b|\\bcheckin\\b.*\\b(early|before|window|time)\\b",
+   "goes_to": "How early or late can I check in?",
+   "weight": 9,
+   "note": ""
+  },
+  {
+   "pattern": "\\b(cancel\\w*|move|change|reschedule|swap)\\b.*\\b(mission|shift|booking)\\b|\\b(cant|unable to)\\b.*\\b(make|do|come|attend|go to)\\b.*\\b(mission|shift)\\b|\\bcant make it\\b",
+   "goes_to": "I can't make a mission I've booked. What should I do?",
+   "weight": 10,
+   "note": "\\b(pin|spot|location|area|pickup|place)\\b"
+  },
+  {
+   "pattern": "\\b(sick|ill|unwell|fever|covid|flu|doctor|hospital)\\b",
+   "goes_to": "I'm unwell and can't work. What should I do?",
+   "weight": 11,
+   "note": ""
+  },
+  {
+   "pattern": "\\b(empty|quiet|nobody|noone|no people|dead|deserted|nothing happening|not busy)\\b|\\bmove\\b.*\\b(spot|location|place|area)\\b|\\b(spot|location|place)\\b.*\\bmove\\b|\\b(leave|outside)\\b.*\\bcircle\\b|\\beverything ok\\b|\\bred circle\\b",
+   "goes_to": "My spot is empty. Can I move?",
+   "weight": 9,
+   "note": "\\b(packs?|ran out|code|scans?|bank|invoice|taking|takes|using|uses|answer\\w*|reply|weekend)\\b"
+  },
+  {
+   "pattern": "\\bnobody (is )?(taking|takes|using|uses|scanning|scans)\\b|\\b(noone|no one) (is )?(taking|takes|using|uses|scanning)\\b|\\bno scans\\b|\\bzero scans\\b|\\bnobody wants\\b",
+   "goes_to": "Nobody is taking flyers or using my code. What should I do?",
+   "weight": 12,
+   "note": ""
+  },
+  {
+   "pattern": "\\b(rain\\w*|weather|wind\\w*|snow\\w*|storm\\w*|cold|wet|umbrella|hail)\\b",
+   "goes_to": "The weather has turned bad. What should I do?",
+   "weight": 10,
+   "note": ""
+  },
+  {
+   "pattern": "\\b(jacket|uniform|vest|clothes|clothing|hoodie|coat|wear)\\b",
+   "goes_to": "When and where do I get my uniform?",
+   "weight": 9,
+   "note": "\\b(return|leaving|quit\\w*)\\b"
+  },
+  {
+   "pattern": "\\bno flyer codes?\\b|\\bcodes? (not )?available\\b|\\bno codes?\\b",
+   "goes_to": "Why does the app say “There are no flyer codes available”?",
+   "weight": 12,
+   "note": ""
+  },
+  {
+   "pattern": "\\b(cant|not|unable|fail\\w*|error|problem|broken|stuck)\\b.*\\bcheckin\\b|\\bcheckin\\b.*\\b(not work\\w*|problem|error|fail\\w*|broken|cant)\\b",
+   "goes_to": "#fix-checkin",
+   "weight": 10,
+   "note": "\\b(weekend|saturday|sunday|holiday|no ?one|nobody|answer\\w*)\\b"
+  },
+  {
+   "pattern": "\\bhow (do|can|to) i checkin\\b|\\bcheckin steps\\b|\\bhow (do|to) checkin\\b",
+   "goes_to": "How do I check in?",
+   "weight": 10,
+   "note": ""
+  },
+  {
+   "pattern": "\\b(weekend|saturday|sunday|holiday|evening|night|out of hours|after hours)\\b.*\\b(noone|no one|nobody|answer\\w*|reply|respond\\w*|help|cant|checkin)\\b|\\bmanual checkin\\b|\\b(noone|no one|nobody) (is )?answer\\w*\\b",
+   "goes_to": "I can't check in. What should I do?",
+   "weight": 12,
+   "note": ""
+  },
+  {
+   "pattern": "\\b(scan\\w*|qr)\\b.*\\b(not|cant|fail\\w*|error|broken|problem)\\b|\\b(not|cant)\\b.*\\bscan\\w*\\b",
+   "goes_to": "#fix-scan",
+   "weight": 10,
+   "note": "\\b(people|nobody|noone|customers?)\\b"
+  },
+  {
+   "pattern": "\\bhow (do|to|can) i scan\\b|\\bscan (my )?packs?\\b|\\bpickup tab\\b",
+   "goes_to": "How do I scan my packs into the app?",
+   "weight": 10,
+   "note": ""
+  },
+  {
+   "pattern": "\\b(login|signin|password|locked out|cant access)\\b",
+   "goes_to": "#fix-login",
+   "weight": 10,
+   "note": ""
+  },
+  {
+   "pattern": "\\b(cant see|not see|not seeing|no|none|empty|any)\\b.*\\bmissions?\\b.*\\b(app|available|see|showing|show)\\b|\\bno missions\\b|\\bcant see\\b.*\\bmissions?\\b",
+   "goes_to": "Why can't I see any missions in the app?",
+   "weight": 10,
+   "note": "\\b(make|cancel\\w*|move|bonus\\w*|8|eight|6|six|more missions|how many|book)\\b"
+  },
+  {
+   "pattern": "\\b(add|create|open|extra)\\b.*\\bmission\\b|\\bno mission\\b.*\\b(time|place|location|area|want)\\b",
+   "goes_to": "There's no mission at the time or place I want. Can you add one?",
+   "weight": 9,
+   "note": ""
+  },
+  {
+   "pattern": "\\b(when|what day)\\b.*\\b(new missions?|missions? (released|posted|out|come out|available|go up))\\b|\\bnew missions\\b|\\bmissions? released\\b",
+   "goes_to": "When are new missions released?",
+   "weight": 10,
+   "note": ""
+  },
+  {
+   "pattern": "\\bhow many missions\\b|\\bmissions? (a|per) (day|week)\\b|\\bmax\\w* missions\\b",
+   "goes_to": "How many missions can I book?",
+   "weight": 10,
+   "note": ""
+  },
+  {
+   "pattern": "\\b(book\\w*)\\b.*\\b(today|tomorrow|same day|last minute)\\b",
+   "goes_to": "Can I book a mission for today or tomorrow?",
+   "weight": 10,
+   "note": ""
+  },
+  {
+   "pattern": "\\bhow far\\b|\\bin advance\\b|\\bbook ahead\\b|\\bbook early\\b|\\bweeks ahead\\b",
+   "goes_to": "How far in advance can I book?",
+   "weight": 9,
+   "note": ""
+  },
+  {
+   "pattern": "\\b(own hours|own schedule|choose (my )?hours|flexible|when (can|do) i work)\\b",
+   "goes_to": "Can I choose my own hours and where I work?",
+   "weight": 9,
+   "note": ""
+  },
+  {
+   "pattern": "\\b(choose|pick)\\b.*\\b(area|neighbourhood|neighborhood|where i work)\\b",
+   "goes_to": "Can I choose the exact area I work in?",
+   "weight": 9,
+   "note": ""
+  },
+  {
+   "pattern": "\\b(leftover|left over|remaining|extra|unused) flyers?\\b|\\bflyers? left\\b|\\bflyers?\\b.*\\b(didnt|not) (hand|give)\\w* (them )?out\\b",
+   "goes_to": "What should I do with any leftover flyers?",
+   "weight": 10,
+   "note": ""
+  },
+  {
+   "pattern": "\\b(ran out|run out|out of flyers|finished (my )?pack|pack (is )?empty|no flyers left)\\b",
+   "goes_to": "My flyers ran out early. Is that OK?",
+   "weight": 10,
+   "note": ""
+  },
+  {
+   "pattern": "\\b(lost|lose|missing|stolen)\\b.*\\b(pack\\w*|flyers?)\\b",
+   "goes_to": "What happens if I lose a pack?",
+   "weight": 11,
+   "note": ""
+  },
+  {
+   "pattern": "\\b(leaving|quit\\w*|resign\\w*|stop working|leave oppizi)\\b",
+   "goes_to": "I'm leaving Oppizi. What do I need to return?",
+   "weight": 10,
+   "note": ""
+  },
+  {
+   "pattern": "\\bhow long\\b.*\\bmission\\b|\\b(3|three) hours\\b|\\bmission (length|duration)\\b",
+   "goes_to": "How long is a mission supposed to last?",
+   "weight": 9,
+   "note": "\\b(under|less than|paid|pay|full)\\b"
+  },
+  {
+   "pattern": "\\bwhen\\b.*\\bcheckout\\b|\\bcheckout\\b.*\\bwhen\\b",
+   "goes_to": "When should I check out?",
+   "weight": 10,
+   "note": ""
+  },
+  {
+   "pattern": "\\bhow (do|to|can) i checkout\\b",
+   "goes_to": "How do I check out?",
+   "weight": 10,
+   "note": ""
+  },
+  {
+   "pattern": "\\b(forgot|forget|didnt|missed)\\b.*\\bcheckout\\b|\\bphone (died|dead|off)\\b|\\bbattery\\b",
+   "goes_to": "I forgot to check out, or my phone died. What should I do?",
+   "weight": 11,
+   "note": ""
+  },
+  {
+   "pattern": "\\b(police|security|guard|kicked out|asked to leave|told to leave|private property)\\b",
+   "goes_to": "The police or a security guard came over. What should I do?",
+   "weight": 11,
+   "note": ""
+  },
+  {
+   "pattern": "\\brules?\\b|\\b(allowed|not allowed)\\b|\\b(smoke|smoking|music|headphones)\\b",
+   "goes_to": "What are the rules during a mission?",
+   "weight": 8,
+   "note": "\\b(circle|leave|break)\\b"
+  },
+  {
+   "pattern": "\\b(with|together)\\b.*\\b(friend|partner|mate|someone|another ba)s?\\b|\\b(friend|partner|mate)s?\\b.*\\b(together|same (mission|time|place|location|shift|spot))\\b|\\bsame (mission|time|place|location|shift|spot)\\b.*\\b(friend|partner|mate)s?\\b",
+   "goes_to": "Can I do missions with a friend?",
+   "weight": 13,
+   "note": "\\b(refer\\w*|invite\\w*|1400|1 400|bonus\\w*)\\b"
+  },
+  {
+   "pattern": "\\b(alone|on my own|by myself)\\b",
+   "goes_to": "Will I be working on my own?",
+   "weight": 12,
+   "note": ""
+  },
+  {
+   "pattern": "\\bwhat (do|should) i say\\b|\\bpitch\\b|\\bwhat to say\\b|\\bdanish\\b|\\bannounce\\b|\\bhow (do|to) i say\\b",
+   "goes_to": "How do I announce the offer?",
+   "weight": 10,
+   "note": ""
+  },
+  {
+   "pattern": "\\b(the offer|what is the offer|discount|promo\\w*|200 dkk|200 kr)\\b",
+   "goes_to": "What exactly is the offer?",
+   "weight": 8,
+   "note": "\\b(announce|say|danish|explain)\\b"
+  },
+  {
+   "pattern": "\\bexplain\\b|\\bget (people|them) to scan\\b|\\bhow do (people|they) use\\b",
+   "goes_to": "How do I explain the offer and get people to scan?",
+   "weight": 9,
+   "note": ""
+  },
+  {
+   "pattern": "\\bproper distribution\\b|\\bhow (do|to|should) i hand out\\b|\\bhand ?out (properly|flyers)\\b|\\btechnique\\b|\\bdistribut\\w*\\b",
+   "goes_to": "What does proper distribution look like?",
+   "weight": 9,
+   "note": ""
+  },
+  {
+   "pattern": "\\bwhere (do|should|can) i stand\\b|\\bbest (place|spot) to stand\\b|\\bkeep moving\\b|\\bstand\\b",
+   "goes_to": "Where should I stand, and should I keep moving?",
+   "weight": 10,
+   "note": ""
+  },
+  {
+   "pattern": "\\b(more people|get people|take (a )?flyers?|people (not|dont) take|refus\\w*|said no|say no|rejected)\\b",
+   "goes_to": "How can I get more people to take a flyer?",
+   "weight": 9,
+   "note": "\\b(nobody|noone|no one)\\b"
+  },
+  {
+   "pattern": "\\btrack\\w*\\b|\\bmetrics\\b|\\bwhat do you (measure|look at)\\b",
+   "goes_to": "What do you track on every mission?",
+   "weight": 8,
+   "note": ""
+  },
+  {
+   "pattern": "\\bflag\\w*\\b|\\bzero\\b|\\blow numbers\\b|\\bwarning\\b",
+   "goes_to": "What gets a mission flagged?",
+   "weight": 10,
+   "note": "\\bno scans\\b"
+  },
+  {
+   "pattern": "\\bgood mission\\b|\\bwhat makes a good\\b|\\bdo (a )?(good|great) job\\b|\\bimprove\\b|\\bbetter numbers\\b",
+   "goes_to": "What does a good mission look like?",
+   "weight": 9,
+   "note": ""
+  },
+  {
+   "pattern": "\\bgps\\b|\\bspot checks?\\b|\\bhow do you know\\b|\\bwatching\\b|\\bmonitor\\w*\\b",
+   "goes_to": "How do you know how my mission went?",
+   "weight": 9,
+   "note": ""
+  },
+  {
+   "pattern": "\\bwho (do i|to|should i) (message|contact|ask|call|text)\\b|\\bcontact\\b|\\bphone number\\b|\\bteam leader number\\b",
+   "goes_to": "#who-to-message",
+   "weight": 8,
+   "note": ""
+  }
+ ],
+ "aliases": {
+  "old_ids": {
+   "campaign": "offer",
+   "handing-out": "offer",
+   "rules": "location",
+   "check-in-length": "mission-length",
+   "location-1": "move-spot",
+   "location-2": "move-spot",
+   "location-3": "move-spot",
+   "location-4": "move-spot",
+   "location-5": "move-spot",
+   "booking-1": "when-to-book",
+   "booking-2": "when-to-book",
+   "booking-3": "when-to-book",
+   "booking-4": "when-to-book",
+   "booking-5": "when-to-book",
+   "booking-6": "when-to-book",
+   "booking-7": "cant-log-in",
+   "booking-8": "when-to-book",
+   "booking-9": "when-to-book",
+   "booking-10": "change-a-mission",
+   "booking-11": "change-a-mission",
+   "pickups-1": "pickup-times",
+   "pickups-2": "pickup-times",
+   "pickups-3": "pickup-times",
+   "pickups-4": "pickup-times",
+   "pickups-5": "packs-and-jacket",
+   "pickups-6": "packs-and-jacket",
+   "pickups-7": "cant-make-pickup",
+   "pickups-8": "pickup-times",
+   "pickups-9": "cant-make-pickup",
+   "pickups-10": "scan-packs",
+   "pickups-11": "packs-and-jacket",
+   "pickups-12": "packs-and-jacket",
+   "pickups-13": "packs-and-jacket",
+   "check-in-1": "check-in-times",
+   "check-in-2": "how-to-check-in",
+   "check-in-3": "cant-check-in",
+   "check-in-4": "cant-check-in",
+   "check-in-5": "check-out",
+   "check-in-6": "check-out",
+   "check-in-7": "check-out",
+   "check-in-8": "check-out",
+   "check-in-9": "check-out",
+   "campaign-1": "the-offer",
+   "campaign-2": "the-offer",
+   "campaign-3": "the-offer",
+   "handing-out-1": "hand-out",
+   "handing-out-2": "hand-out",
+   "handing-out-3": "hand-out",
+   "handing-out-4": "hand-out",
+   "handing-out-5": "hand-out",
+   "handing-out-6": "nobody-taking",
+   "handing-out-7": "nobody-taking",
+   "handing-out-8": "hand-out",
+   "rules-1": "what-counts",
+   "rules-2": "what-counts",
+   "rules-3": "what-counts",
+   "rules-4": "bad-weather",
+   "rules-5": "police-security",
+   "pay-1": "how-much",
+   "pay-2": "how-much",
+   "pay-3": "when-paid",
+   "pay-4": "when-paid",
+   "pay-5": "bank-details",
+   "pay-6": "bank-details",
+   "pay-7": "tax-and-su",
+   "promotions-1": "weekly-bonus",
+   "promotions-2": "referrals",
+   "promotions-3": "referrals",
+   "promotions-4": "referrals",
+   "tracking-1": "your-results",
+   "tracking-2": "how-checked",
+   "tracking-3": "how-checked",
+   "tracking-4": "good-mission",
+   "tracking-5": "how-checked",
+   "pay-8": "tax-and-su",
+   "pay-10": "bonuses",
+   "pay-11": "bonuses",
+   "location-6": "what-counts",
+   "location-7": "what-counts",
+   "location-8": "what-counts",
+   "location-9": "bad-weather",
+   "location-10": "police-security",
+   "offer-length": "mission-length",
+   "offer-1": "the-offer",
+   "offer-2": "the-offer",
+   "offer-3": "the-offer",
+   "offer-4": "hand-out",
+   "offer-5": "hand-out",
+   "offer-6": "hand-out",
+   "offer-7": "nobody-taking",
+   "pay-9": "bonuses",
+   "pay-12": "bonuses",
+   "pay-13": "tax-and-su",
+   "six-missions": "weekly-bonus",
+   "no-missions": "when-to-book",
+   "manual-check-in": "cant-check-in",
+   "check-in-steps": "how-to-check-in"
+  },
+  "old_titles": {
+   "Where's the best place to stand?": "Where should I stand, and should I keep moving?",
+   "Should I stay in one spot or keep moving?": "Where should I stand, and should I keep moving?",
+   "Someone said no. What should I do?": "How can I get more people to take a flyer?",
+   "What are the most common mistakes to avoid?": "What does proper distribution look like?",
+   "Nobody is taking flyers or scanning. What should I do?": "Nobody is taking flyers or using my code. What should I do?",
+   "What if nobody uses my code?": "Nobody is taking flyers or using my code. What should I do?",
+   "There is no one at my location. What should I do?": "My spot is empty. Can I move?",
+   "My spot is dead. Can you move my mission somewhere else?": "My spot is empty. Can I move?",
+   "Do I need to stay at the check-in pin the whole time?": "My spot is empty. Can I move?",
+   "Am I allowed to leave the red circle?": "My spot is empty. Can I move?",
+   "How far from the pin can I go?": "My spot is empty. Can I move?",
+   "How much do I get paid per mission?": "How much do I get paid?",
+   "Do I still get paid in full if I finish in under 3 hours?": "How much do I get paid?",
+   "Where can I find my invoices?": "When will I get paid?",
+   "I don't have a Danish bank account. Can I still get paid?": "What do I need to set up to get paid?",
+   "How am I paid, and how does tax work?": "How does tax work? Does Oppizi report my income to SKAT?",
+   "Does Oppizi register me or report my income to SKAT?": "How does tax work? Does Oppizi report my income to SKAT?",
+   "How long do people have to use my code?": "How do bonuses work?",
+   "Where can I see my scans, sign-ups and first-time eaters?": "How do bonuses work?",
+   "Can I choose my own hours and where I work?": "When can I book, and how many missions?",
+   "Can I choose the exact area I work in?": "When can I book, and how many missions?",
+   "When are new missions released?": "When can I book, and how many missions?",
+   "How many missions can I book?": "When can I book, and how many missions?",
+   "Can I book a mission for today or tomorrow?": "When can I book, and how many missions?",
+   "How far in advance can I book?": "When can I book, and how many missions?",
+   "Why can't I see any missions in the app?": "When can I book, and how many missions?",
+   "There's no mission at the time or place I want. Can you add one?": "When can I book, and how many missions?",
+   "I can't see any missions, or not the one I want. What should I do?": "When can I book, and how many missions?",
+   "I can't make a mission I've booked. What should I do?": "I can't make a mission I've booked, or I'm unwell. What should I do?",
+   "I'm unwell and can't work. What should I do?": "I can't make a mission I've booked, or I'm unwell. What should I do?",
+   "Do I need to book a pickup slot?": "When and where are the pickups in my city?",
+   "Where is the pickup, and how do I find it?": "When and where are the pickups in my city?",
+   "How long is the pickup window?": "When and where are the pickups in my city?",
+   "Can I go to any pickup?": "When and where are the pickups in my city?",
+   "What will I collect, and what should I bring?": "How do I look after my packs and jacket?",
+   "When and where do I get my uniform?": "How do I look after my packs and jacket?",
+   "Can I collect my packs over two pickups?": "None of the pickup times work for me. What should I do?",
+   "How many packs do I need per mission?": "How do I look after my packs and jacket?",
+   "What happens if I lose a pack?": "How do I look after my packs and jacket?",
+   "I'm leaving Oppizi. What do I need to return?": "How do I look after my packs and jacket?",
+   "What are the rules during a mission?": "What does every mission need, to count?",
+   "Will I be working on my own?": "What does every mission need, to count?",
+   "Can I take a break during a mission?": "What does every mission need, to count?",
+   "How early or late can I check in?": "When can I check in, and what if I'm running late?",
+   "Why does the app say “There are no flyer codes available”?": "I can't check in. What should I do?",
+   "Manual check-in: I can't check in and no one is answering. What now?": "I can't check in. What should I do?",
+   "How do I check in, step by step?": "How do I check in?",
+   "Weekend manual check-in: I can't check in and no one is answering. What now?": "I can't check in. What should I do?",
+   "When should I check out?": "When and how do I check out?",
+   "My flyers ran out early. Is that OK?": "When and how do I check out?",
+   "How do I check out?": "When and how do I check out?",
+   "What should I do with any leftover flyers?": "When and how do I check out?",
+   "I forgot to check out, or my phone died. What should I do?": "When and how do I check out?",
+   "How long is a mission supposed to last?": "How long is a mission?",
+   "What exactly is the offer?": "What's the offer, and what do I say?",
+   "How do I announce the offer?": "What's the offer, and what do I say?",
+   "How do I explain the offer and get people to scan?": "What's the offer, and what do I say?",
+   "What does proper distribution look like?": "How do I hand out flyers properly?",
+   "Where should I stand, and should I keep moving?": "How do I hand out flyers properly?",
+   "How can I get more people to take a flyer?": "How do I hand out flyers properly?",
+   "How much do I get paid?": "How much do I get paid, and what comes on each payday?",
+   "My invoice shows fewer bonuses than the app. Am I missing money?": "How do bonuses work?",
+   "What do I need to set up to get paid?": "What do I need to set up to get paid? Does it have to be a Danish bank?",
+   "How does tax work? Does Oppizi report my income to SKAT?": "How does tax work, and what about SU?",
+   "I need proof of my work for SU. Can Oppizi help?": "How does tax work, and what about SU?",
+   "How do referral bonuses work?": "How do referrals work?",
+   "Can I refer more than one person?": "How do referrals work?",
+   "Does my friend get 1,400 kr too?": "How do referrals work?",
+   "What do you track on every mission?": "What results count, and where do I see mine?",
+   "How do you know how my mission went?": "How are missions checked?",
+   "What gets a mission flagged?": "How are missions checked?",
+   "Why do you track all this?": "How are missions checked?",
+   "Is there a bonus for doing more missions?": "How does the 8-mission bonus work?"
+  }
+ }
+}
