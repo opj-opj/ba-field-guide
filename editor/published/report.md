@@ -1,6 +1,6 @@
 # Publish report
 
-2026-12-16T10:49:38+00:00
+2026-12-16T10:53:36+00:00
 
 - Denmark · Aalborg: 30 of 30 answers ready. Nothing is missing.
 - Denmark · Aarhus: 30 of 30 answers ready. Nothing is missing.

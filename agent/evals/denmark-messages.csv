@@ -1,0 +1,31 @@
+message,city,expected
+when do new missions come out,copenhagen,when-to-book
+how many missions can i book a week,copenhagen,when-to-book
+i cant make my mission tomorrow,copenhagen,change-a-mission
+im sick today and booked a shift,copenhagen,change-a-mission
+the app wont let me log in,copenhagen,cant-log-in
+i forgot my password,aarhus,cant-log-in
+where do i collect my flyers,aalborg,pickup-times
+what time is the pickup on friday,aalborg,pickup-times
+i cant make it to the pickup,copenhagen,cant-make-pickup
+how do i scan my packs,odense,scan-packs
+i cant check in,copenhagen,cant-check-in
+check in button is not working,aarhus,cant-check-in
+how early can i check in,copenhagen,check-in-times
+im going to be late for my mission,copenhagen,check-in-times
+how do i check out,aalborg,check-out
+how long is a mission,copenhagen,mission-length
+what is the offer i tell people,copenhagen,the-offer
+nobody is taking my flyers,copenhagen,nobody-taking
+can i move to a different spot,aarhus,move-spot
+its raining really hard,copenhagen,bad-weather
+a security guard told me to leave,copenhagen,police-security
+when will i get paid,copenhagen,when-paid
+how much do i earn per mission,odense,how-much
+how do bonuses work,copenhagen,bonuses
+what bank details do you need,copenhagen,bank-details
+do i pay tax on this,copenhagen,tax
+can i invite a friend to work,aalborg,referrals
+what counts as a good mission,copenhagen,good-mission
+how do you check my mission,copenhagen,how-checked
+what should i wear,copenhagen,packs-and-jacket

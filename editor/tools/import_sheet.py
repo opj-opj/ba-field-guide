@@ -68,11 +68,14 @@ def main():
         if not re.fullmatch(r'Q\d+', no) or not cell(r, 3):
             continue
         short, steps = cell(r, 5), lines(cell(r, 6))
+        prev = os.path.join(OUT, 'shared', f'{link}.json')   # keep fields that only exist in the editor
+        keep = json.load(open(prev)) if os.path.exists(prev) else {}
         write(f'shared/{link}.json', {
             'no': no, 'id': link, 'topic': topic_no.get(cell(r, 1), cell(r, 1)), 'question': cell(r, 3),
             'needed_everywhere': cell(r, 4).lower() != 'no', 'short': short, 'steps': steps,
             'note': cell(r, 7), 'picture': cell(r, 8), 'urgent': cell(r, 9).lower() == 'yes',
-            'type': kind(short, steps), 'ready_to_send': '', 'contact': '', 'search_words': ''})
+            'type': kind(short, steps), 'ready_to_send': keep.get('ready_to_send', ''), 'contact': keep.get('contact', ''),
+            'search_words': keep.get('search_words', '')})
         n += 1
     shared_ids = {json.load(open(os.path.join(OUT, 'shared', f)))['no']: f[:-5] for f in os.listdir(os.path.join(OUT, 'shared'))}
 

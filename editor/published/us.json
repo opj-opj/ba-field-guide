@@ -6,7 +6,7 @@
   "time_zone": "America/New_York",
   "clock": "12-hour"
  },
- "published_at": "2026-12-16T10:49:38+00:00",
+ "published_at": "2026-12-16T10:53:36+00:00",
  "topics": [
   {
    "no": "T1",
@@ -215,7 +215,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "qr code pickup tab pack",
      "link": "/us/new-york/scan-packs",
      "marks": []
     },
@@ -236,7 +236,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "start begin selfie photo steps how to check in photo pack code select code selfie jacket 100 meters pin",
      "link": "/us/new-york/how-to-check-in",
      "marks": []
     },
@@ -316,7 +316,7 @@
      "source": "city",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "empty quiet dead nobody no one no people busy move moving change location spot area leave red circle pin far distance notification everything ok alert walk away",
      "link": "/us/new-york/move-spot",
      "marks": []
     },
@@ -336,7 +336,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "alone solo by myself partner toilet bathroom pause rest",
      "link": "/us/new-york/what-counts",
      "marks": []
     },

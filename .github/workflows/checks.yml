@@ -1,0 +1,34 @@
+# Runs on every proposed change (each editor save is a pull request) and on every merge.
+# A red cross on a pull request means the change would break the guide; it can't be published until fixed.
+name: Guide checks
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - uses: actions/setup-node@v4
+        with: {node-version: '20'}
+      - name: Content checks (ids, amounts, contacts, links)
+        run: python3 editor/tools/publish.py --check
+      - name: The checks refuse bad changes
+        run: python3 editor/tools/test_publish.py
+      - name: Team leader pickup sheet reader
+        run: node editor/tools/test_pickups.js
+      - name: Answer finder against the test messages
+        run: python3 agent/run_evals.py
+      - name: Record what was published (main only)
+        if: github.event_name == 'push'
+        run: |
+          python3 editor/tools/publish.py
+          git config user.name "guide-bot"
+          git config user.email "guide-bot@users.noreply.github.com"
+          git add editor/published
+          git diff --cached --quiet || (git commit -m "Published: $(date -u +%Y-%m-%d)" && git push)

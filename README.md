@@ -5,6 +5,12 @@ The brand ambassador (BA) field guide: every answer a BA needs, from booking a m
 - **Live (Denmark):** https://old-hall-2170.opjtrash.workers.dev
 - **Showcase** (connected and per-country pages, sample data): https://square-mode-857c.opjtrash.workers.dev
 
+## New: a working starter editor and agent connection (16 December)
+- **[editor/](editor/README.md):** ops managers edit answers in simple forms; every change waits for approval; checks refuse anything that would break the guide; publishing updates the website and the agent together. Imported from the AI team's draft sheet, and its report matches the sheet's own counts (Copenhagen 30 of 30, New York 13 of 29 with the same 16 gaps). Team leader pickup sheets show live.
+- **[agent/](agent/README.md):** a no-AI answer finder with a 30-message test set (19 right, 2 wrong, 9 hand-offs), and a read-only MCP server so Claude, Slack or the ops platform's agent can use the guide.
+- **Docs:** [15 the starter editor](docs/15-starter-editor.md), [16 agent connections and tools](docs/16-agent-connections-and-tools.md), [17 learning guide](docs/17-learning-guide.md).
+- **Design:** [11-design-notes.md](docs/11-design-notes.md) holds Olivia's design thoughts (shared core plus local layer, building blocks, a block gallery, themes, setup as onboarding). They're open ideas to explore together.
+
 ## Start here
 | Doc | What's in it |
 |---|---|
@@ -23,6 +29,9 @@ The brand ambassador (BA) field guide: every answer a BA needs, from booking a m
 | [docs/12-open-questions-and-conflicts.md](docs/12-open-questions-and-conflicts.md) | Conflicts in the content and decisions still needed |
 | [docs/13-editing-options.md](docs/13-editing-options.md) | Where ops edit it: the sheet, an ops-platform editor, a headless CMS and more, compared |
 | [docs/14-ops-platform-editor.md](docs/14-ops-platform-editor.md) | The ops-platform editor: screens, how it decides what a BA reads, data model, roles, stages |
+| [docs/15-starter-editor.md](docs/15-starter-editor.md) | The starter editor: why this design, how it works, what was tested, sign-in choices, switching it on |
+| [docs/16-agent-connections-and-tools.md](docs/16-agent-connections-and-tools.md) | What's possible now: the MCP server, Slack, TalkJS, Sheets, AI Search, and the order to add them |
+| [docs/17-learning-guide.md](docs/17-learning-guide.md) | The ideas behind it in plain words, talking points, exercises and what could come next |
 
 ## Templates
 - `templates/new-country-checklist.md`: setting up a country, step by step
@@ -35,6 +44,9 @@ The brand ambassador (BA) field guide: every answer a BA needs, from booking a m
 - `templates/deploy-change-note.md`: a change note for each publish
 
 ## Code and data
+- `editor/`: the starter editor (Decap CMS config, content files, publish and preview scripts, tests). See [editor/README.md](editor/README.md).
+- `agent/`: the answer finder, its test messages and the MCP server. See [agent/README.md](agent/README.md).
+- `.github/workflows/checks.yml`: the checks that run on every proposed change.
 - `src/`: the Denmark guide's source (build with `PREVIEW=0 python3 build.py` inside `src/`). See docs/03.
 - `data/knowledge-denmark.json`: Denmark's content as one file for an agent or a sheet: 30 answers, 16 messages, routing and 67 search patterns. Remake it with `python3 tools/export_knowledge.py`.
 - `reference/`: Scott's draft sheet (one CSV per tab), his preview site and his diagram, as shared on 15 December; and the live Copenhagen and Aalborg pickup sheets (`reference/pickup-sheets/`).

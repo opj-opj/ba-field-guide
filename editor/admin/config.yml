@@ -27,7 +27,7 @@ collections:
     slug: "{{id}}"
     identifier_field: id
     summary: "{{no}} · {{question}}"
-    sortable_fields: [no, question, topic]
+    sortable_fields: {fields: [no, question, topic], default: {field: no, direction: ascending}}
     view_groups: [{label: Topic, field: topic}]
     fields:
       - {label: "Number", name: no, widget: string, hint: "Q1, Q2... Never reuse a number."}

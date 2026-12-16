@@ -1,5 +1,7 @@
 # Where ops edit the guide: options beyond a Google Sheet
 
+> **Built and tested:** a starter editor (a git-based CMS, option 3's approach at no cost) is in [editor/](../editor/README.md). See [15-starter-editor.md](15-starter-editor.md). It keeps the sheet's content model, so it can be swapped for the ops-platform editor later without rewriting anything.
+
 The goal: country and ops managers change answers, amounts, cities and campaigns with no coding, and their change goes live without anyone deploying by hand.
 
 ## The part that matters whatever the tool: Publish updates everything

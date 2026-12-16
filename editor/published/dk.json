@@ -6,7 +6,7 @@
   "time_zone": "Europe/Copenhagen",
   "clock": "12-hour"
  },
- "published_at": "2026-12-16T10:49:38+00:00",
+ "published_at": "2026-12-16T10:53:36+00:00",
  "topics": [
   {
    "no": "T1",
@@ -123,7 +123,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "no missions none nothing available empty list cant find missions tuesday friday new missions posted release released when week schedule deadline book by",
      "link": "/dk/aalborg/when-to-book",
      "marks": [
       "Tuesday"
@@ -165,7 +165,7 @@
      "source": "country",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "cancel move change reschedule swap cant go sick ill",
      "link": "/dk/aalborg/change-a-mission",
      "marks": []
     },
@@ -207,7 +207,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "times time schedule when pickup address storage unit directions find map",
      "link": "/dk/aalborg/pickup-times",
      "marks": []
     },
@@ -228,7 +228,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "qr code pickup tab pack",
      "link": "/dk/aalborg/scan-packs",
      "marks": []
     },
@@ -247,7 +247,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "cant make any pickup miss pickup cant attend times not work",
      "link": "/dk/aalborg/cant-make-pickup",
      "marks": [
       "team leader"
@@ -269,7 +269,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "quit stop working leave return jacket jacket clothes vest",
      "link": "/dk/aalborg/packs-and-jacket",
      "marks": [
       "500 DKK"
@@ -292,7 +292,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "start begin selfie photo steps how to check in photo pack code select code selfie jacket 100 meters pin",
      "link": "/dk/aalborg/how-to-check-in",
      "marks": []
     },
@@ -313,7 +313,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "weekend saturday sunday holiday manual check in checkin check-in nobody answering no answer cant reach anyone offline manual checkin checklist weekend saturday sunday evening out of hours photo selfie start time finish time flyers left no flyer codes available not working help",
      "link": "/dk/aalborg/cant-check-in",
      "marks": [
       "Monday to Friday, 9:00 AM to 5:30 PM"
@@ -335,7 +335,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": " late running late delay early window 20 minutes 30 minutes cancelled",
      "link": "/dk/aalborg/check-in-times",
      "marks": [
       "20 minutes",
@@ -378,7 +378,7 @@
      "source": "country",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "say what to say pitch line danish words sentence",
      "link": "/dk/aalborg/the-offer",
      "marks": []
     },
@@ -437,7 +437,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "how long mission last lasts duration length hours 3 hours time long finish end",
      "link": "/dk/aalborg/mission-length",
      "marks": [
       "3 hours"
@@ -460,7 +460,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "empty quiet dead nobody no one no people busy move moving change location spot area leave red circle pin far distance notification everything ok alert walk away",
      "link": "/dk/aalborg/move-spot",
      "marks": []
     },
@@ -480,7 +480,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "alone solo by myself partner toilet bathroom pause rest",
      "link": "/dk/aalborg/what-counts",
      "marks": []
     },
@@ -500,7 +500,7 @@
      "source": "country",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "rain raining snow wind cold storm",
      "link": "/dk/aalborg/bad-weather",
      "marks": []
     },
@@ -540,7 +540,7 @@
      "source": "country",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "payday pay day salary money paid payment payout pay out second friday two fridays when friday wednesday calculator date dates after each mission every mission straight away immediately how long until invoice invoices wednesday paid status receive arrive transfer sent",
      "link": "/dk/aalborg/when-paid",
      "marks": []
     },
@@ -559,7 +559,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "rate per mission earn earnings 450 money full pay paid in full finish early under 3 hours",
      "link": "/dk/aalborg/how-much",
      "marks": [
       "450 DKK",
@@ -581,7 +581,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "bonus bonuses first-time eater eaters 7.5 code window redemption two weeks expire expiry scans signups sign-ups where see numbers results",
      "link": "/dk/aalborg/bonuses",
      "marks": [
       "2 weeks",
@@ -603,7 +603,7 @@
      "source": "country",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "bank account danish account foreign account non-danish eu iban revolut lunar payout pay out bank account danish account foreign account non-danish eu iban revolut lunar payout pay out bank details profile setup set up eu bank account danish bank iban profile",
      "link": "/dk/aalborg/bank-details",
      "marks": []
     },
@@ -622,7 +622,7 @@
      "source": "country",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "su paperwork contract student documents skat tax taxes register registered registration report reporting income b-income b-indkomst forskudsopgorelse arsopgorelse skattestyrelsen danish authorities forskudsopgørelse årsopgørelse eindkomst skat tax taxes register registered registration report reporting income b-income b-indkomst forskudsopgorelse arsopgorelse skattestyrelsen danish authorities forskudsopgørelse årsopgørelse eindkomst cpr gross before tax how am i paid",
      "link": "/dk/aalborg/tax",
      "marks": []
     },
@@ -641,7 +641,7 @@
      "source": "country",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "8 eight missions extra 400 promotion weekly bonus 400 dkk eight missions 8 missions weekly bonus friday after",
      "link": "/dk/aalborg/weekly-bonus",
      "marks": []
     },
@@ -660,7 +660,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "friend also get 1400 kr both referral reward invited person invitee he she they invite friend refer 1400 kr referral",
      "link": "/dk/aalborg/referrals",
      "marks": [
       "1,400 kr",
@@ -758,7 +758,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "no missions none nothing available empty list cant find missions tuesday friday new missions posted release released when week schedule deadline book by",
      "link": "/dk/aarhus/when-to-book",
      "marks": [
       "Tuesday"
@@ -800,7 +800,7 @@
      "source": "country",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "cancel move change reschedule swap cant go sick ill",
      "link": "/dk/aarhus/change-a-mission",
      "marks": []
     },
@@ -842,7 +842,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "times time schedule when pickup address storage unit directions find map",
      "link": "/dk/aarhus/pickup-times",
      "marks": []
     },
@@ -863,7 +863,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "qr code pickup tab pack",
      "link": "/dk/aarhus/scan-packs",
      "marks": []
     },
@@ -882,7 +882,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "cant make any pickup miss pickup cant attend times not work",
      "link": "/dk/aarhus/cant-make-pickup",
      "marks": [
       "team leader"
@@ -904,7 +904,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "quit stop working leave return jacket jacket clothes vest",
      "link": "/dk/aarhus/packs-and-jacket",
      "marks": [
       "500 DKK"
@@ -927,7 +927,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "start begin selfie photo steps how to check in photo pack code select code selfie jacket 100 meters pin",
      "link": "/dk/aarhus/how-to-check-in",
      "marks": []
     },
@@ -948,7 +948,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "weekend saturday sunday holiday manual check in checkin check-in nobody answering no answer cant reach anyone offline manual checkin checklist weekend saturday sunday evening out of hours photo selfie start time finish time flyers left no flyer codes available not working help",
      "link": "/dk/aarhus/cant-check-in",
      "marks": [
       "Monday to Friday, 9:00 AM to 5:30 PM"
@@ -970,7 +970,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": " late running late delay early window 20 minutes 30 minutes cancelled",
      "link": "/dk/aarhus/check-in-times",
      "marks": [
       "20 minutes",
@@ -1013,7 +1013,7 @@
      "source": "country",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "say what to say pitch line danish words sentence",
      "link": "/dk/aarhus/the-offer",
      "marks": []
     },
@@ -1072,7 +1072,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "how long mission last lasts duration length hours 3 hours time long finish end",
      "link": "/dk/aarhus/mission-length",
      "marks": [
       "3 hours"
@@ -1095,7 +1095,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "empty quiet dead nobody no one no people busy move moving change location spot area leave red circle pin far distance notification everything ok alert walk away",
      "link": "/dk/aarhus/move-spot",
      "marks": []
     },
@@ -1115,7 +1115,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "alone solo by myself partner toilet bathroom pause rest",
      "link": "/dk/aarhus/what-counts",
      "marks": []
     },
@@ -1135,7 +1135,7 @@
      "source": "country",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "rain raining snow wind cold storm",
      "link": "/dk/aarhus/bad-weather",
      "marks": []
     },
@@ -1175,7 +1175,7 @@
      "source": "country",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "payday pay day salary money paid payment payout pay out second friday two fridays when friday wednesday calculator date dates after each mission every mission straight away immediately how long until invoice invoices wednesday paid status receive arrive transfer sent",
      "link": "/dk/aarhus/when-paid",
      "marks": []
     },
@@ -1194,7 +1194,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "rate per mission earn earnings 450 money full pay paid in full finish early under 3 hours",
      "link": "/dk/aarhus/how-much",
      "marks": [
       "450 DKK",
@@ -1216,7 +1216,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "bonus bonuses first-time eater eaters 7.5 code window redemption two weeks expire expiry scans signups sign-ups where see numbers results",
      "link": "/dk/aarhus/bonuses",
      "marks": [
       "2 weeks",
@@ -1238,7 +1238,7 @@
      "source": "country",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "bank account danish account foreign account non-danish eu iban revolut lunar payout pay out bank account danish account foreign account non-danish eu iban revolut lunar payout pay out bank details profile setup set up eu bank account danish bank iban profile",
      "link": "/dk/aarhus/bank-details",
      "marks": []
     },
@@ -1257,7 +1257,7 @@
      "source": "country",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "su paperwork contract student documents skat tax taxes register registered registration report reporting income b-income b-indkomst forskudsopgorelse arsopgorelse skattestyrelsen danish authorities forskudsopgørelse årsopgørelse eindkomst skat tax taxes register registered registration report reporting income b-income b-indkomst forskudsopgorelse arsopgorelse skattestyrelsen danish authorities forskudsopgørelse årsopgørelse eindkomst cpr gross before tax how am i paid",
      "link": "/dk/aarhus/tax",
      "marks": []
     },
@@ -1276,7 +1276,7 @@
      "source": "country",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "8 eight missions extra 400 promotion weekly bonus 400 dkk eight missions 8 missions weekly bonus friday after",
      "link": "/dk/aarhus/weekly-bonus",
      "marks": []
     },
@@ -1295,7 +1295,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "friend also get 1400 kr both referral reward invited person invitee he she they invite friend refer 1400 kr referral",
      "link": "/dk/aarhus/referrals",
      "marks": [
       "1,400 kr",
@@ -1399,7 +1399,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "no missions none nothing available empty list cant find missions tuesday friday new missions posted release released when week schedule deadline book by",
      "link": "/dk/copenhagen/when-to-book",
      "marks": [
       "Tuesday"
@@ -1441,7 +1441,7 @@
      "source": "country",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "cancel move change reschedule swap cant go sick ill",
      "link": "/dk/copenhagen/change-a-mission",
      "marks": []
     },
@@ -1483,7 +1483,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "times time schedule when pickup address storage unit directions find map",
      "link": "/dk/copenhagen/pickup-times",
      "marks": []
     },
@@ -1504,7 +1504,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "qr code pickup tab pack",
      "link": "/dk/copenhagen/scan-packs",
      "marks": []
     },
@@ -1523,7 +1523,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "cant make any pickup miss pickup cant attend times not work",
      "link": "/dk/copenhagen/cant-make-pickup",
      "marks": [
       "team leader"
@@ -1545,7 +1545,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "quit stop working leave return jacket jacket clothes vest",
      "link": "/dk/copenhagen/packs-and-jacket",
      "marks": [
       "500 DKK"
@@ -1568,7 +1568,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "start begin selfie photo steps how to check in photo pack code select code selfie jacket 100 meters pin",
      "link": "/dk/copenhagen/how-to-check-in",
      "marks": []
     },
@@ -1589,7 +1589,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "weekend saturday sunday holiday manual check in checkin check-in nobody answering no answer cant reach anyone offline manual checkin checklist weekend saturday sunday evening out of hours photo selfie start time finish time flyers left no flyer codes available not working help",
      "link": "/dk/copenhagen/cant-check-in",
      "marks": [
       "Monday to Friday, 9:00 AM to 5:30 PM"
@@ -1611,7 +1611,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": " late running late delay early window 20 minutes 30 minutes cancelled",
      "link": "/dk/copenhagen/check-in-times",
      "marks": [
       "20 minutes",
@@ -1654,7 +1654,7 @@
      "source": "country",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "say what to say pitch line danish words sentence",
      "link": "/dk/copenhagen/the-offer",
      "marks": []
     },
@@ -1713,7 +1713,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "how long mission last lasts duration length hours 3 hours time long finish end",
      "link": "/dk/copenhagen/mission-length",
      "marks": [
       "3 hours"
@@ -1736,7 +1736,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "empty quiet dead nobody no one no people busy move moving change location spot area leave red circle pin far distance notification everything ok alert walk away",
      "link": "/dk/copenhagen/move-spot",
      "marks": []
     },
@@ -1756,7 +1756,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "alone solo by myself partner toilet bathroom pause rest",
      "link": "/dk/copenhagen/what-counts",
      "marks": []
     },
@@ -1776,7 +1776,7 @@
      "source": "country",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "rain raining snow wind cold storm",
      "link": "/dk/copenhagen/bad-weather",
      "marks": []
     },
@@ -1816,7 +1816,7 @@
      "source": "country",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "payday pay day salary money paid payment payout pay out second friday two fridays when friday wednesday calculator date dates after each mission every mission straight away immediately how long until invoice invoices wednesday paid status receive arrive transfer sent",
      "link": "/dk/copenhagen/when-paid",
      "marks": []
     },
@@ -1835,7 +1835,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "rate per mission earn earnings 450 money full pay paid in full finish early under 3 hours",
      "link": "/dk/copenhagen/how-much",
      "marks": [
       "450 DKK",
@@ -1857,7 +1857,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "bonus bonuses first-time eater eaters 7.5 code window redemption two weeks expire expiry scans signups sign-ups where see numbers results",
      "link": "/dk/copenhagen/bonuses",
      "marks": [
       "2 weeks",
@@ -1879,7 +1879,7 @@
      "source": "country",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "bank account danish account foreign account non-danish eu iban revolut lunar payout pay out bank account danish account foreign account non-danish eu iban revolut lunar payout pay out bank details profile setup set up eu bank account danish bank iban profile",
      "link": "/dk/copenhagen/bank-details",
      "marks": []
     },
@@ -1898,7 +1898,7 @@
      "source": "country",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "su paperwork contract student documents skat tax taxes register registered registration report reporting income b-income b-indkomst forskudsopgorelse arsopgorelse skattestyrelsen danish authorities forskudsopgørelse årsopgørelse eindkomst skat tax taxes register registered registration report reporting income b-income b-indkomst forskudsopgorelse arsopgorelse skattestyrelsen danish authorities forskudsopgørelse årsopgørelse eindkomst cpr gross before tax how am i paid",
      "link": "/dk/copenhagen/tax",
      "marks": []
     },
@@ -1917,7 +1917,7 @@
      "source": "country",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "8 eight missions extra 400 promotion weekly bonus 400 dkk eight missions 8 missions weekly bonus friday after",
      "link": "/dk/copenhagen/weekly-bonus",
      "marks": []
     },
@@ -1936,7 +1936,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "friend also get 1400 kr both referral reward invited person invitee he she they invite friend refer 1400 kr referral",
      "link": "/dk/copenhagen/referrals",
      "marks": [
       "1,400 kr",
@@ -2033,7 +2033,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "no missions none nothing available empty list cant find missions tuesday friday new missions posted release released when week schedule deadline book by",
      "link": "/dk/odense/when-to-book",
      "marks": [
       "Tuesday"
@@ -2075,7 +2075,7 @@
      "source": "country",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "cancel move change reschedule swap cant go sick ill",
      "link": "/dk/odense/change-a-mission",
      "marks": []
     },
@@ -2118,7 +2118,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "qr code pickup tab pack",
      "link": "/dk/odense/scan-packs",
      "marks": []
     },
@@ -2137,7 +2137,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "cant make any pickup miss pickup cant attend times not work",
      "link": "/dk/odense/cant-make-pickup",
      "marks": [
       "team leader"
@@ -2159,7 +2159,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "quit stop working leave return jacket jacket clothes vest",
      "link": "/dk/odense/packs-and-jacket",
      "marks": [
       "500 DKK"
@@ -2182,7 +2182,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "start begin selfie photo steps how to check in photo pack code select code selfie jacket 100 meters pin",
      "link": "/dk/odense/how-to-check-in",
      "marks": []
     },
@@ -2203,7 +2203,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "weekend saturday sunday holiday manual check in checkin check-in nobody answering no answer cant reach anyone offline manual checkin checklist weekend saturday sunday evening out of hours photo selfie start time finish time flyers left no flyer codes available not working help",
      "link": "/dk/odense/cant-check-in",
      "marks": [
       "Monday to Friday, 9:00 AM to 5:30 PM"
@@ -2225,7 +2225,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": " late running late delay early window 20 minutes 30 minutes cancelled",
      "link": "/dk/odense/check-in-times",
      "marks": [
       "20 minutes",
@@ -2268,7 +2268,7 @@
      "source": "country",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "say what to say pitch line danish words sentence",
      "link": "/dk/odense/the-offer",
      "marks": []
     },
@@ -2327,7 +2327,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "how long mission last lasts duration length hours 3 hours time long finish end",
      "link": "/dk/odense/mission-length",
      "marks": [
       "3 hours"
@@ -2350,7 +2350,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "empty quiet dead nobody no one no people busy move moving change location spot area leave red circle pin far distance notification everything ok alert walk away",
      "link": "/dk/odense/move-spot",
      "marks": []
     },
@@ -2370,7 +2370,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "alone solo by myself partner toilet bathroom pause rest",
      "link": "/dk/odense/what-counts",
      "marks": []
     },
@@ -2390,7 +2390,7 @@
      "source": "country",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "rain raining snow wind cold storm",
      "link": "/dk/odense/bad-weather",
      "marks": []
     },
@@ -2430,7 +2430,7 @@
      "source": "country",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "payday pay day salary money paid payment payout pay out second friday two fridays when friday wednesday calculator date dates after each mission every mission straight away immediately how long until invoice invoices wednesday paid status receive arrive transfer sent",
      "link": "/dk/odense/when-paid",
      "marks": []
     },
@@ -2449,7 +2449,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "rate per mission earn earnings 450 money full pay paid in full finish early under 3 hours",
      "link": "/dk/odense/how-much",
      "marks": [
       "450 DKK",
@@ -2471,7 +2471,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "bonus bonuses first-time eater eaters 7.5 code window redemption two weeks expire expiry scans signups sign-ups where see numbers results",
      "link": "/dk/odense/bonuses",
      "marks": [
       "2 weeks",
@@ -2493,7 +2493,7 @@
      "source": "country",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "bank account danish account foreign account non-danish eu iban revolut lunar payout pay out bank account danish account foreign account non-danish eu iban revolut lunar payout pay out bank details profile setup set up eu bank account danish bank iban profile",
      "link": "/dk/odense/bank-details",
      "marks": []
     },
@@ -2512,7 +2512,7 @@
      "source": "country",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "su paperwork contract student documents skat tax taxes register registered registration report reporting income b-income b-indkomst forskudsopgorelse arsopgorelse skattestyrelsen danish authorities forskudsopgørelse årsopgørelse eindkomst skat tax taxes register registered registration report reporting income b-income b-indkomst forskudsopgorelse arsopgorelse skattestyrelsen danish authorities forskudsopgørelse årsopgørelse eindkomst cpr gross before tax how am i paid",
      "link": "/dk/odense/tax",
      "marks": []
     },
@@ -2531,7 +2531,7 @@
      "source": "country",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "8 eight missions extra 400 promotion weekly bonus 400 dkk eight missions 8 missions weekly bonus friday after",
      "link": "/dk/odense/weekly-bonus",
      "marks": []
     },
@@ -2550,7 +2550,7 @@
      "source": "shared",
      "ready_to_send": "",
      "contact": "",
-     "search_words": "",
+     "search_words": "friend also get 1400 kr both referral reward invited person invitee he she they invite friend refer 1400 kr referral",
      "link": "/dk/odense/referrals",
      "marks": [
       "1,400 kr",
