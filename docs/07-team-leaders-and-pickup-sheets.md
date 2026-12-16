@@ -72,13 +72,23 @@ Each city has its own Google Sheet, edited by its team leader. The guide reads i
 - It shows each pickup as "Next" or "Now", and adds "New time", "Extra" or "Cancelled" tags.
 - It flags rows it can't read, and team leader names it doesn't know.
 
+## How the Denmark sheets are actually used (16 December)
+- **Aalborg** uses the format as designed: weekly rows, Monday to Thursday 3:00 to 4:00 PM, Friday 6:00 to 7:00 PM.
+  - Link: https://docs.google.com/spreadsheets/d/15QWUHNdvsVFJ524wS2F-Bj127xmQGk9LRhwyyAHssxk/edit
+- **Copenhagen** has two team leaders and writes one dated row per pickup, with the team leader's name in Type.
+  - Link: https://docs.google.com/spreadsheets/d/1voqYBObakPX0c25Tdsor9Iip5ZZmi0ziNB7Ax4k1bVE/edit
+  - Its Note column also records what else happened at a pickup: offboardings, onsite trainings, extra pickups, cleaning. **The sheet doubles as the team leaders' activity log.** Any replacement has to keep that, because team leader activities are what they're paid for.
+  - Its last row is Monday 7 December, and it has no weekly rows. **The guide shows no upcoming Copenhagen pickups until the next ones are added.**
+- **Exports** (team leader names replaced) are in [reference/pickup-sheets/](../reference/pickup-sheets/).
+
 ## 4. Proposal for the new system
 The draft sheet's single Pickup times tab has weekly rows only, and would put every team leader inside the master sheet with every answer. Instead:
 1. **Keep one pickup sheet per city,** in the format above, edited by that city's team leaders and owned by the country owner. Denmark's four sheets are already live, and their team leaders are trained on them.
 2. **In the master sheet, replace the Pickup times tab with a "Pickup sheets" list:** city, sheet link, owner, last change.
 3. **The website and the agent read each city's sheet,** as the Denmark guide does today. The master can also pull the rows in read-only for the agent.
 4. **Add the pickup place, unit and address to the Countries and cities tab,** so they're kept with the city. Under the login proposal they show only inside the app.
-5. **For cities with lockers, not team leader pickups (NYC),** a "How you get your packs" setting per city switches the pickup answers and hides the schedule.
+5. **Keep the Note column, or add a column for team leader activities** (offboarding, onsite training, extras), so the sheet, and later the platform, also records what each team leader did.
+6. **For cities with lockers, not team leader pickups (NYC),** a "How you get your packs" setting per city switches the pickup answers and hides the schedule.
 
 ## 5. Later: pickups managed in the platform
 - **First step:** an "Edit my pickups" screen in the guide's team leader page. The team leader picks a date, sets a time, cancels or adds a notice, and it writes the row into their sheet. That needs a small script on the sheet and a personal link for each team leader. No platform work.

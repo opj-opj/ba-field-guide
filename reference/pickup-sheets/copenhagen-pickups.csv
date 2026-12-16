@@ -1,0 +1,60 @@
+Type,Day or date,Start,End,Note
+Team leader A,Saturday 10/10,10:00 AM,11:00 AM
+Team leader A,Tuesday 13/10,03:00 PM,04:00 PM
+Team leader A,Tuesday 13/10,10:00 AM,11:00 AM
+Team leader A,Thursday 15/10,03:00 PM,04:00 PM
+Team leader A,Sunday 18/10,10:00 AM,11:00 AM
+Team leader A,Sunday 18/10,03:00 PM,04:00 PM
+Team leader A,Monday 19/10,03:00 PM,04:00 PM,plus 1 offboarding
+Team leader A,Tuesday 20/10,03:00 PM,04:00 PM,plus 1 offboarding
+not executed,Friday 23/10,10:00 AM,11:00 AM,canceled
+Team leader A,Friday 23/10,03:00 PM,04:00 PM
+Team leader A,Sunday 25/10,10:00 AM,11:00 AM
+Team leader A,Sunday 25/10,03:00 PM,04:00 PM
+not executed,Monday 26/10,10:00 AM,11:00 AM,canceled
+not executed,Monday 26/10,03:00 PM,04:00 PM,canceled
+Team leader A,Tuesday 27/10,10:00 AM,11:00 AM
+Team leader A,Tuesday 27/10,03:00 PM,04:00 PM
+Team leader A,Wednesday 28/10,11:00 AM,12:00 PM
+Team leader A,Sunday 01/11,10:00 AM,11:00 AM
+not executed,Sunday 01/11,03:00 PM,04:00 PM
+Team leader A,Monday 02/11,10:00 AM,11:00 AM
+Team leader A,Monday 02/11,03:00 PM,04:00 PM,plus on site training
+Team leader B,Wednesday 04/11,03:00 PM,04:00 PM
+Team leader A,Thursday 05/11,10:00 AM,11:00 AM,plus 2 off boarding 
+not executed,Thursday 05/11,03:00 PM,04:00 PM
+Team leader B,Friday 06/11,03:00 PM,04:00 PM
+Team leader A,Sunday 08/11,10:00 AM,11:00 AM
+Team leader A,Sunday 08/11,03:00 PM,04:00 PM
+Team leader B,Monday 09/11,03:00 PM,04:00 PM
+not executed,Tuesday 10/11,10:00 AM,11:00 AM
+Team leader A,Tuesday 10/11,03:00 PM,04:00 PM
+Team leader B,Wednesday 11/11,03:00 PM,04:00 PM
+Team leader B,Friday 13/11,03:00 PM,04:00 PM,plus cleaning 200 kr each 
+not executed,Saturday 14/11,10:00 AM,11:00 AM
+not executed,Saturday 14/11,03:00 PM,04:00 PM
+Team leader A,Sunday 15/11,10:00 AM,11:00 AM
+not executed,Sunday 15/11,03:00 PM,04:00 PM
+Team leader B,Monday 16/11,03:00 PM,04:00 PM
+Team leader A,Wednesday 18/11,03:00 PM,04:00 PM
+Team leader A,Wednesday 18/11,05.30 PM,06.30 PM
+Team leader A,Thursday 19/11,10:00 AM,11:00 AM,plus 1 more pickup 
+Team leader A,Thursday 19/11,03:00 PM,04:00 PM,plus 1 more pickup
+Team leader B,Friday 20/11,03:00 PM,04:00 PM
+Team leader A,Sunday 22/11,10:00 AM,11:00 AM
+Team leader B,Monday 23/11,03:00 PM,04:00 PM
+Team leader A,Tuesday 24/11,10:00 AM,11:00 AM
+Team leader A,Tuesday 24/11,03:00 PM,04:00 PM,plus 1 off boarding 
+Team leader B,Wednesday 25/11,03:00 PM,04:00 PM
+Team leader B,Friday 27/11,03:00 PM,04:00 PM
+Team leader A,Saturday 28/11,10:00 AM,11:00 AM,plus 2 off boarding togheter 
+Team leader A,Saturday 28/11,03:00 PM,04:00 PM
+Team leader A,Sunday 29/11,10:00 AM,11:00 AM
+Team leader A,Sunday 29/11,03:00 PM,04:00 PM
+Team leader B,Monday 30/11,03:00 PM,04:00 PM
+Team leader B,Wednesday 02/12,03:00 PM,04:00 PM
+Team leader A,Thursday 03/12,10:00 AM,11:00 AM
+Team leader A,Thursday 03/12,03:00 PM,04:00 PM
+Team leader B,Friday 04/12,03:00 PM,04:00 PM
+Team leader A,Sunday 06/12,10:00 AM,11:00 AM
+Team leader B,Monday 07/12,03:00 PM,04:00 PM

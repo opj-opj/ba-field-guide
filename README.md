@@ -22,6 +22,7 @@ The brand ambassador (BA) field guide: every answer a BA needs, from booking a m
 | [docs/11-design-notes.md](docs/11-design-notes.md) | Olivia's design thoughts for later: open ideas, not conditions |
 | [docs/12-open-questions-and-conflicts.md](docs/12-open-questions-and-conflicts.md) | Conflicts in the content and decisions still needed |
 | [docs/13-editing-options.md](docs/13-editing-options.md) | Where ops edit it: the sheet, an ops-platform editor, a headless CMS and more, compared |
+| [docs/14-ops-platform-editor.md](docs/14-ops-platform-editor.md) | The ops-platform editor: screens, how it decides what a BA reads, data model, roles, stages |
 
 ## Templates
 - `templates/new-country-checklist.md`: setting up a country, step by step
@@ -36,7 +37,7 @@ The brand ambassador (BA) field guide: every answer a BA needs, from booking a m
 ## Code and data
 - `src/`: the Denmark guide's source (build with `PREVIEW=0 python3 build.py` inside `src/`). See docs/03.
 - `data/knowledge-denmark.json`: Denmark's content as one file for an agent or a sheet: 30 answers, 16 messages, routing and 67 search patterns. Remake it with `python3 tools/export_knowledge.py`.
-- `reference/`: Scott's draft sheet (one CSV per tab), his preview site and his diagram, as shared on 15 December.
+- `reference/`: Scott's draft sheet (one CSV per tab), his preview site and his diagram, as shared on 15 December; and the live Copenhagen and Aalborg pickup sheets (`reference/pickup-sheets/`).
 
 ## Privacy
-This repo holds no personal contact details. Team leader names and phone numbers, WhatsApp group invite links, storage addresses and pickup sheet ids are placeholders in `src/build.py`. The real values are only in Olivia's local copy.
+This repo holds no personal contact details. Team leader names and phone numbers, WhatsApp group invite links and storage addresses are placeholders in `src/build.py`. The real values are only in Olivia's local copy. The Copenhagen and Aalborg pickup sheet links are included on purpose. Anyone with access to this repo can open them, so each sheet should be view-only for anyone with the link and editable only by its team leaders.

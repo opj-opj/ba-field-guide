@@ -47,6 +47,7 @@ The agent always reads the same published content, so the website and the agent 
   - the agent and Notify messages read the same place.
 - **Limits:** tech has to build the forms, preview, approval and history.
 - **Best for:** the long-term global version, if tech has the capacity.
+- **How it could be built:** see [14-ops-platform-editor.md](14-ops-platform-editor.md).
 
 ### 3. A headless CMS
 - **What it is:** a content tool with forms, roles and an API. Examples to compare: Storyblok, Contentful and Sanity (hosted); Directus and Strapi (open source, can run on Oppizi's own servers).

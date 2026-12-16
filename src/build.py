@@ -620,8 +620,8 @@ import os
 PREVIEW=os.environ.get('PREVIEW','1')!='0'   # the preview build shows a "Preview" bar and a What's new page. Set to False for the live site.
 LIVE_URL="https://old-hall-2170.opjtrash.workers.dev/"
 SHEET_FOLDER="https://drive.google.com/drive/folders/REPLACE_WITH_FOLDER_ID"
-SHEET_IDS={'copenhagen':'REPLACE_WITH_SHEET_ID','aarhus':'REPLACE_WITH_SHEET_ID',
-           'odense':'REPLACE_WITH_SHEET_ID','aalborg':'REPLACE_WITH_SHEET_ID'}   # each city's team leader pickup sheet (real ids in the local copy)
+SHEET_IDS={'copenhagen':'1voqYBObakPX0c25Tdsor9Iip5ZZmi0ziNB7Ax4k1bVE','aarhus':'REPLACE_WITH_SHEET_ID',
+           'odense':'REPLACE_WITH_SHEET_ID','aalborg':'15QWUHNdvsVFJ524wS2F-Bj127xmQGk9LRhwyyAHssxk'}   # each city's team leader pickup sheet (Aarhus and Odense ids in the local copy)
 
 def qa(label,target):
     href=target if target.startswith('#') else qhref(target)[0]

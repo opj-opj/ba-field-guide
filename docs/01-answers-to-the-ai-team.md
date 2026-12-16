@@ -227,10 +227,10 @@ Details and the full list of 22 incoming and 14 outgoing message types: [09-agen
 **Yes please.** Use a stable path for each country and city (`/dk/copenhagen/<answer>`), as in the preview, and redirect the current Denmark link (old-hall-2170.opjtrash.workers.dev) to the new address, so every link already sent keeps working.
 
 ### 17. Skills for filling in and managing the sheet, so Claude can build the starting sheet
-**Yes.** The Denmark tab is already 30 of 30. What Olivia can add straight away:
+**Yes.** Denmark is done: 30 of 30, checked against the guide. Optional extras, ready if wanted:
 - **Proposed extra questions** that Denmark answers and the sheet doesn't have yet (the guide content is in the repo): [templates/sheet-additions/extra-questions-denmark.csv](../templates/sheet-additions/extra-questions-denmark.csv).
 - **Proposed extra amounts:** [templates/sheet-additions/extra-amounts.csv](../templates/sheet-additions/extra-amounts.csv).
-- **The real pickup times and addresses for each Denmark city,** from the team leader sheets. The draft uses three sample rows.
+- **The real pickup times for each Denmark city:** the draft's Pickup times tab uses three sample rows, while the live times are in each city's own sheet (Copenhagen and Aalborg are linked in [reference/pickup-sheets/](../reference/pickup-sheets/)). Proposal: the site reads those sheets directly (point 20).
 
 ---
 

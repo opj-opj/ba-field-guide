@@ -1,6 +1,6 @@
 # Review of the draft sheet ("BA field guide (draft)")
 
-Reviewed 16 December 2026 against the Denmark guide's source (`src/build.py`, `src/v89_content.py`). Every Denmark value was checked against the line it comes from.
+Reviewed 16 December 2026 against the Denmark guide's source (`src/build.py`, `src/v89_content.py`). Every Denmark value was checked against the line it comes from. **Denmark is done:** 30 of 30 answers, all correct. The additions below are optional extras taken from the guide, for the team to choose from.
 
 ## 1. What's strong
 - **"Start here"** works as a guided manual. It has a table of "I want to... / open this tab / then", a step-by-step for adding a country, and a progress line per country ("Copenhagen: 30 of 30 answers ready").

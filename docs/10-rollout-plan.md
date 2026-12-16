@@ -13,7 +13,7 @@ Each step works on its own, so nothing waits for the biggest build.
 | Step | What happens | Who | Needs from tech |
 |---|---|---|---|
 | 1. Agree the structure | Settle the sheet's columns, the extra questions and amounts, pickups per city, link names, what's public and what's in the app ([06-sheet-review.md](06-sheet-review.md), [12-open-questions-and-conflicts.md](12-open-questions-and-conflicts.md)) | Scott, Olivia, Royce | Decisions only |
-| 2. Denmark on the new site | Denmark's content in the sheet (verified), the real pickup sheets connected, published to field-guide.oppizi.com, the old Denmark link redirected | Olivia (content), Scott (site) | Domain approval, the Publish menu, hosting |
+| 2. Denmark on the new site | Denmark's content is done (30 of 30 in the sheet, checked against the guide). Remaining: connect the four city pickup sheets, add any of the optional extra questions, publish to field-guide.oppizi.com, and redirect the old Denmark link. | Scott (site), Olivia (sign-off) | Domain approval, the Publish menu, hosting |
 | 3. New York | Royce fills in the United States tab and New York's city changes using the New country steps, plus "how you get your packs" for lockers | Royce | None, if the structure is agreed |
 | 4. Agent in shadow mode | The agent drafts replies and logs cards in Denmark (and New York), and nothing is sent. Track drafts sent unchanged, by type. | Scott, Olivia | The agent reading the published content |
 | 5. The other markets | Each country manager sets up their country from the template; setting it up is their onboarding to it | Country managers | None |
