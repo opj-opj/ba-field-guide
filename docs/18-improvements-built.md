@@ -6,7 +6,7 @@ Every point from the review of what was missing, with where it now lives and how
 
 | Point | Built | Where | Tested |
 |---|---|---|---|
-| Old Denmark links keep working | 106 redirects: the 97 old anchors, the 8 section ids, `tax-and-su` to `tax`, and `#city` | `editor/content/redirects.json` | `#when-paid` and `#pay-7` open the right answer in the BA's last city |
+| Old Denmark links keep working | 107 redirects: the 97 old anchors, the 8 section ids, `tax-and-su` to `tax`, and `#city` | `editor/content/redirects.json` | `#when-paid` and `#pay-7` open the right answer in the BA's last city |
 | Ready-to-send messages and who to message | All 16 Denmark messages, plus the weekend manual check-in message, with who and when as the guide says them. The full who-to-message table. Conflict C1 is marked on the rows it affects, not decided | `content/messages/`, `countries/dk.json` | On the page, with Copy buttons |
 | Search | The Denmark guide's 67 search patterns, each pointed at one of the 30 answers, plus its search words and synonyms. Same rules on the site and in the agent | `content/search/en.json` | "what should I wear" finds the jacket answer. Agent test: 29 of 30 right, 0 wrong (was 19 right, 2 wrong) |
 | Stale pickup sheet alert | A daily check that every city has pickups posted for the next 7 days. It opens a GitHub issue, and posts to Slack when `SLACK_WEBHOOK_URL` is set | `editor/tools/check_sheets.js`, `.github/workflows/pickup-sheets.yml` | Flags Copenhagen (sheet stops at 7 December), Aalborg OK |

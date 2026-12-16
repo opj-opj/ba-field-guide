@@ -12,7 +12,7 @@ Ops managers change the guide in plain forms. Nothing goes live until someone ap
 | `content/` | Everything the editor edits: one small file per answer, country, city, message, notice, campaign and outgoing message, plus the settings files |
 | `site-src/` | The website: `app.js` (pages, blocks, search, pay-day calculator, check-in help), `pickups.js` (team leader sheets), `blocks.css`, `sw.js` (works offline), `template.html` |
 | `tools/import_sheet.py` | One-off: the AI team's draft sheet into `content/` |
-| `tools/port_denmark.py` | One-off: everything the Denmark guide has that the sheet didn't (messages, who to message, pictures, the video, 67 search patterns, 106 old links, Q31 to Q41, the Notify messages), each from its source |
+| `tools/port_denmark.py` | One-off: everything the Denmark guide has that the sheet didn't (messages, who to message, pictures, the video, 67 search patterns, 107 old links, Q31 to Q41, the Notify messages), each from its source |
 | `tools/publish.py` | Checks everything and resolves each answer for each city. Writes `published/` (public) and `build/private.json` (sheet links and Notify messages, never public) |
 | `tools/build_site.py` | Builds the website into `site/`, and the sheet list for the pickup proxy |
 | `tools/make_config.py` | Rewrites the editor's forms from the content (run after adding an amount, block or theme) |
