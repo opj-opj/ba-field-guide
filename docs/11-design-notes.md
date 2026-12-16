@@ -6,7 +6,7 @@ These are initial reactions from the design side. Design here means how the guid
 - **Fix first, then a person, in the moment it's needed.** "On a mission now" comes first. Every problem starts with the quick fix, and the right person comes after, with the message already written.
 - **Answer first.** Every answer leads with one bold line, and the steps come after.
 - **The whole mission as a route:** book, pick up, check in, hand out, check out, get paid. Every answer sits where it's needed.
-- **Character helps people use it.** The drawn check-in steps, the home page map, the handing-out animation and the pay-day calculator are part of why BAs open it and share it. Worth keeping that character as the guide goes global, rather than flattening it into a plain help centre.
+- **A bit of fun helps.** BAs have mentioned the visual bits (the drawn check-in steps, the home page map, the handing-out video, the pay-day calculator) as a small part of why they like the guide and share it. It could be nice to carry some of that warmth across as it goes global. The Denmark version is honestly overdesigned, so the core can be stripped back, with those pieces kept as optional add-ins each country can white-label if it wants them.
 
 ## Ideas to explore
 1. **One shared core, with a local layer.**
