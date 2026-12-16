@@ -1,0 +1,10 @@
+{
+  "country": "dk",
+  "type": "O10",
+  "alert": "Results nudge (several zeros)",
+  "text": "hey [name]! I've noticed that [n] of your missions have 0 scans, sign-ups and first-time eaters, so our system has flagged them for review. is anything going on at your spots? please read over this before your next mission: [handing-out link]. I really want you to succeed here!",
+  "opens": "Handing out",
+  "sent_by": "person",
+  "status": "draft",
+  "note": ""
+}

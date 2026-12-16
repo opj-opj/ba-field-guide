@@ -1,0 +1,14 @@
+{
+  "country": "dk",
+  "key": "pickup",
+  "order": 5,
+  "title": "None of the pickup times work for me",
+  "who": "Your team leader",
+  "when": "As early as you can",
+  "text": "Hi! I can't make any of this week's pickup times. My booked missions (as shown in the app): [day, time, location]. I could collect on [day] at [time].",
+  "answers": [
+    "cant-make-pickup"
+  ],
+  "status": "approved",
+  "note": ""
+}

@@ -1,0 +1,14 @@
+{
+  "country": "dk",
+  "key": "login",
+  "order": 7,
+  "title": "I still can't log in to the app",
+  "who": "Your team leader",
+  "when": "Message or call",
+  "text": "Hi! I can't log in to the Oppizi app. I've checked my email and password, tried another network, updated the app and restarted my phone. My login email is [email].",
+  "answers": [
+    "cant-log-in"
+  ],
+  "status": "approved",
+  "note": ""
+}

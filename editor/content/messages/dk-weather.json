@@ -1,0 +1,14 @@
+{
+  "country": "dk",
+  "key": "weather",
+  "order": 10,
+  "title": "The weather has turned bad",
+  "who": "Group chat",
+  "when": "Straight away",
+  "text": "Hi! The weather has turned bad at [location]. I'm [number] minutes into my mission.",
+  "answers": [
+    "bad-weather"
+  ],
+  "status": "approved",
+  "note": ""
+}

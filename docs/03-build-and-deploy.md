@@ -8,7 +8,7 @@
   - the media: `flyering-how.mp4`, `flyering-how.jpg`, `referral-part-1.jpg`, `referral-part-2.jpg`, and the `icons/` folder.
 - No other packages. `tools/export_knowledge.py` also needs `beautifulsoup4`.
 
-**Contacts in this repo are placeholders.** The real Denmark team leader numbers, WhatsApp group links, storage addresses and pickup sheet ids are only in Olivia's local copy of `build.py` (BA_FIELD_GUIDE/src). Copy the `CITIES` block, and the Aarhus and Odense sheet ids, in before building the live site. The Copenhagen and Aalborg pickup sheet ids are already in.
+**Contacts in this repo are placeholders.** The real Denmark team leader numbers, WhatsApp group links, storage addresses and pickup sheet ids are only in Olivia's local copy of `build.py` (BA_FIELD_GUIDE/src). Copy the `CITIES` block in before building the live site. All four pickup sheet ids (Copenhagen, Aarhus, Odense, Aalborg) are already in.
 
 ## Three builds
 

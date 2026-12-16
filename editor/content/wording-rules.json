@@ -1,0 +1,55 @@
+{
+  "note": "Checked on every publish, in answers, messages and notices (not in search words, which are how BAs write). Each rule says why. Only rules Olivia has stated are here; add more in the editor.",
+  "rules": [
+    {
+      "find": "employee|employment|employer",
+      "level": "error",
+      "why": "BAs are freelancers, not employees, and Oppizi does not want an employment relationship."
+    },
+    {
+      "find": "rating|ratings|rated",
+      "level": "error",
+      "why": "There are no ratings of BAs. Oppizi tracks mission results only."
+    },
+    {
+      "find": "we assign|assigned to you|assign you",
+      "level": "error",
+      "why": "BAs select and book their own missions. Oppizi posts them; it does not assign them."
+    },
+    {
+      "find": "10-minute break|one break|break rule",
+      "level": "error",
+      "why": "The break rule was removed as employment-like (19 November)."
+    },
+    {
+      "find": "cut from the team|removed from the team|dropped from the team",
+      "level": "error",
+      "why": "Say \"a zero is always reviewed\" instead; the consequence cannot be stated in BA materials."
+    },
+    {
+      "find": "olivia|opj",
+      "level": "error",
+      "why": "In BA materials her name is replaced with \"the Oppizi team\"."
+    },
+    {
+      "find": "whatsapp me|call me",
+      "level": "error",
+      "why": "BAs message the Oppizi app chat. No personal phone or WhatsApp in BA materials."
+    },
+    {
+      "find": "uniform",
+      "level": "warning",
+      "why": "Denmark says \"your campaign jacket\", not \"uniform\"."
+    },
+    {
+      "find": "is the job",
+      "level": "warning",
+      "why": "Denmark says \"is what makes a mission count\"."
+    },
+    {
+      "find": "must book by|have to book by",
+      "level": "warning",
+      "why": "Booking ahead is encouraged, not a rule Oppizi can enforce on freelancers."
+    }
+  ]
+}

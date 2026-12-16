@@ -19,5 +19,11 @@
       "note": "sample time"
     }
   ],
-  "country": "dk"
+  "country": "dk",
+  "aliases": [
+    "København",
+    "Kobenhavn",
+    "CPH"
+  ],
+  "campaign": "dk-uber-eats"
 }

@@ -71,6 +71,54 @@
       "label": "Missions a friend must complete",
       "name": "referral_missions",
       "example": "8 missions"
+    },
+    {
+      "no": "A13",
+      "label": "Day by which BAs ideally book the coming week",
+      "name": "book_by",
+      "example": "Friday"
+    },
+    {
+      "no": "A14",
+      "label": "How far ahead BAs can book",
+      "name": "booking_window",
+      "example": "2 weeks"
+    },
+    {
+      "no": "A15",
+      "label": "Most missions a BA can do in a day",
+      "name": "max_per_day",
+      "example": "3 missions"
+    },
+    {
+      "no": "A16",
+      "label": "How close to the pin BAs must be to check in",
+      "name": "check_in_distance",
+      "example": "100 meters"
+    },
+    {
+      "no": "A17",
+      "label": "Longest wait in a quiet spot before moving",
+      "name": "quiet_spot_wait",
+      "example": "20 minutes"
+    },
+    {
+      "no": "A18",
+      "label": "Who to tell when a mission is at risk right now",
+      "name": "urgent_contact",
+      "example": "your group chat or the app chat"
+    },
+    {
+      "no": "A19",
+      "label": "What to do out of hours or at weekends",
+      "name": "out_of_hours",
+      "example": "do your mission anyway, with a manual check-in in the app chat"
+    },
+    {
+      "no": "A20",
+      "label": "The results that are reviewed when they are zero",
+      "name": "zero_metrics",
+      "example": "0 scans, 0 sign-ups or 0 first-time eaters"
     }
   ]
 }

@@ -1,0 +1,10 @@
+{
+  "country": "dk",
+  "type": "O4",
+  "alert": "A second miss with no reply",
+  "text": "hey [name]! are you still interested in working with us? if so, when do you think you'll be able to book again? if you're taking a break, how many packs do you have and do you have a jacket?",
+  "opens": "—",
+  "sent_by": "agent",
+  "status": "draft",
+  "note": ""
+}

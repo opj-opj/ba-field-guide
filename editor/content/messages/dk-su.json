@@ -1,0 +1,14 @@
+{
+  "country": "dk",
+  "key": "su",
+  "order": 6,
+  "title": "I've done 4 missions and want to try applying for SU",
+  "who": "Oppizi app chat",
+  "when": "After 4 missions",
+  "text": "Hi! I've completed [number] missions with Oppizi in [city] and I'd like to try applying for SU. What are the next steps?",
+  "answers": [
+    "tax"
+  ],
+  "status": "approved",
+  "note": ""
+}

@@ -1,0 +1,10 @@
+{
+  "country": "dk",
+  "type": "O3",
+  "alert": "O2 unanswered after [wait]",
+  "text": "Today's message: \"Hey - I saw that you missed your mission - I have moved it for you to a different slot. Let me know if this works...\" (moved to the same time next week)",
+  "opens": "Move a mission",
+  "sent_by": "agent",
+  "status": "draft",
+  "note": ""
+}

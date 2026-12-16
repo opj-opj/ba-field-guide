@@ -1,0 +1,11 @@
+{
+  "country": "dk",
+  "answer": "move-spot",
+  "short": "",
+  "steps": [],
+  "note": "",
+  "picture": "/media/dk-location.svg",
+  "status": "approved",
+  "adds_only_media": true,
+  "caption": "The red circle is the area around the check-in point where we think it might be busy. The pin itself is just for checking in, and it isn’t always the perfect spot."
+}

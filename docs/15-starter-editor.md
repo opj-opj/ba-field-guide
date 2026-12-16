@@ -1,5 +1,7 @@
 # The starter editor: the easiest best-practice way to start
 
+> **Updated 16 December:** the editor now has 11 sections (messages, notices, campaigns, outgoing messages and questions to answer were added), and the website is built from it with each country's blocks. See [18-improvements-built.md](18-improvements-built.md) and [editor/README.md](../editor/README.md).
+
 **In one line:** ops managers edit answers in simple forms, every change waits for approval, checks block anything that would break the guide, and publishing updates the website and the agent together. It runs from this repo today and costs nothing to start.
 
 It sits between Scott's Google Sheet (option 1 in [13-editing-options.md](13-editing-options.md)) and an editor built into the ops platform (option 2, [14-ops-platform-editor.md](14-ops-platform-editor.md)). It keeps the sheet's content model and the same rules, so nothing written now is wasted if tech later builds the platform version.
@@ -63,7 +65,7 @@ Approval rights: GitHub's branch protection can require an approval from a named
 ## Switching it on (about an hour for tech)
 
 1. Move this repo to Oppizi's GitHub organisation (or keep it under Olivia's account for the pilot) and update `repo:` in `editor/admin/config.yml`.
-2. Cloudflare Pages: connect the repo. Build command `python3 editor/tools/publish.py && python3 editor/tools/preview.py`, output folder `editor/site`.
+2. Cloudflare Pages: connect the repo. Build command `python3 editor/tools/publish.py && python3 editor/tools/build_site.py`, output folder `editor/site`.
 3. Pick a sign-in (above).
 4. Turn on branch protection for `main`: require the "Guide checks" to pass and one approval.
 5. Point a subdomain at it (Scott suggested field-guide.oppizi.com).

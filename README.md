@@ -7,8 +7,9 @@ The brand ambassador (BA) field guide: every answer a BA needs, from booking a m
 
 ## New: a working starter editor and agent connection (16 December)
 - **[editor/](editor/README.md):** ops managers edit answers in simple forms; every change waits for approval; checks refuse anything that would break the guide; publishing updates the website and the agent together. Imported from the AI team's draft sheet, and its report matches the sheet's own counts (Copenhagen 30 of 30, New York 13 of 29 with the same 16 gaps). Team leader pickup sheets show live.
-- **[agent/](agent/README.md):** a no-AI answer finder with a 30-message test set (19 right, 2 wrong, 9 hand-offs), and a read-only MCP server so Claude, Slack or the ops platform's agent can use the guide.
-- **Docs:** [15 the starter editor](docs/15-starter-editor.md), [16 agent connections and tools](docs/16-agent-connections-and-tools.md), [17 learning guide](docs/17-learning-guide.md).
+- **[agent/](agent/README.md):** a no-AI answer finder (29 of 30 right, 0 wrong; 12 of 12 safety messages to a person), and a read-only MCP server with 8 tools so Claude, Slack or the ops platform's agent can use the guide.
+- **Docs:** [15 the starter editor](docs/15-starter-editor.md), [16 agent connections and tools](docs/16-agent-connections-and-tools.md), [17 learning guide](docs/17-learning-guide.md), [18 everything added, point by point](docs/18-improvements-built.md), and [decisions/](docs/decisions/README.md): one page per decision that blocks rollout.
+- **The website** is now built from the editor, with the Denmark guide's parts as blocks each country switches on: check-in help by time of day, the pay-day calculator, ready-to-send messages, who to message, live pickups, "a zero is always reviewed". Old Denmark links redirect. It installs on a phone and works offline.
 - **Design:** [11-design-notes.md](docs/11-design-notes.md) holds Olivia's design thoughts (shared core plus local layer, building blocks, a block gallery, themes, setup as onboarding). They're open ideas to explore together.
 
 ## Start here
@@ -32,6 +33,8 @@ The brand ambassador (BA) field guide: every answer a BA needs, from booking a m
 | [docs/15-starter-editor.md](docs/15-starter-editor.md) | The starter editor: why this design, how it works, what was tested, sign-in choices, switching it on |
 | [docs/16-agent-connections-and-tools.md](docs/16-agent-connections-and-tools.md) | What's possible now: the MCP server, Slack, TalkJS, Sheets, AI Search, and the order to add them |
 | [docs/17-learning-guide.md](docs/17-learning-guide.md) | The ideas behind it in plain words, talking points, exercises and what could come next |
+| [docs/18-improvements-built.md](docs/18-improvements-built.md) | Every improvement added on 16 December, where it lives, how it was tested, and what still needs a person |
+| [docs/decisions/](docs/decisions/README.md) | One page per decision that blocks rollout, with the evidence and the file that changes |
 
 ## Templates
 - `templates/new-country-checklist.md`: setting up a country, step by step
@@ -46,10 +49,12 @@ The brand ambassador (BA) field guide: every answer a BA needs, from booking a m
 ## Code and data
 - `editor/`: the starter editor (Decap CMS config, content files, publish and preview scripts, tests). See [editor/README.md](editor/README.md).
 - `agent/`: the answer finder, its test messages and the MCP server. See [agent/README.md](agent/README.md).
-- `.github/workflows/checks.yml`: the checks that run on every proposed change.
+- `functions/`: Cloudflare Pages Functions: the pickup proxy (keeps sheet links private) and the feedback store.
+- `metrics/`: the before-and-after measures, worked out from a chat export, and the weekly feedback report.
+- `.github/workflows/`: `checks.yml` on every proposed change; `pickup-sheets.yml` every morning. `.github/CODEOWNERS`: who approves what.
 - `src/`: the Denmark guide's source (build with `PREVIEW=0 python3 build.py` inside `src/`). See docs/03.
 - `data/knowledge-denmark.json`: Denmark's content as one file for an agent or a sheet: 30 answers, 16 messages, routing and 67 search patterns. Remake it with `python3 tools/export_knowledge.py`.
 - `reference/`: Scott's draft sheet (one CSV per tab), his preview site and his diagram, as shared on 15 December; and the live Copenhagen and Aalborg pickup sheets (`reference/pickup-sheets/`).
 
 ## Privacy
-This repo holds no personal contact details. Team leader names and phone numbers, WhatsApp group invite links and storage addresses are placeholders in `src/build.py`. The real values are only in Olivia's local copy. The Copenhagen and Aalborg pickup sheet links are included on purpose. Anyone with access to this repo can open them, so each sheet should be view-only for anyone with the link and editable only by its team leaders.
+This repo holds no personal contact details. Team leader names and phone numbers, WhatsApp group invite links and storage addresses are placeholders in `src/build.py`. The real values are only in Olivia's local copy. The four Denmark pickup sheet links (Copenhagen, Aarhus, Odense, Aalborg) are in the city files on purpose, so the guide can read them. Anyone with access to this repo can open them, so each sheet should be view-only for anyone with the link and editable only by its team leaders. On the website they're read through a server function and never reach the browser.

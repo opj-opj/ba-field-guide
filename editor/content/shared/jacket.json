@@ -1,0 +1,20 @@
+{
+  "no": "Q39",
+  "id": "jacket",
+  "topic": "pickups-and-packs",
+  "question": "When and where do I get my jacket?",
+  "needed_everywhere": true,
+  "short": "",
+  "steps": [],
+  "note": "",
+  "picture": "",
+  "urgent": false,
+  "type": "shared",
+  "contact": "",
+  "search_words": "",
+  "status": "draft",
+  "owner": "",
+  "last_checked": "",
+  "source": "Answer 2.4",
+  "proposal_note": "Countries using lockers will differ."
+}

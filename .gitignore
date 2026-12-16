@@ -8,3 +8,7 @@ src/ba-field-guide-preview.html
 .DS_Store
 editor/site/
 node_modules/
+editor/published/
+editor/build/
+functions/_sheets.js
+agent/logs/

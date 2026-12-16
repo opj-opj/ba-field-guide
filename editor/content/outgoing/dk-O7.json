@@ -1,0 +1,10 @@
+{
+  "country": "dk",
+  "type": "O7",
+  "alert": "Packs idle or at risk",
+  "text": "hey [name]! how many packs do you have please? our records show [n]. do you need help booking missions for them?",
+  "opens": "Your packs",
+  "sent_by": "agent",
+  "status": "draft",
+  "note": ""
+}

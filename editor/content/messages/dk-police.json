@@ -1,0 +1,14 @@
+{
+  "country": "dk",
+  "key": "police",
+  "order": 11,
+  "title": "Police or security came over and I'm not sure what to do",
+  "who": "Your team leader",
+  "when": "Right away",
+  "text": "",
+  "answers": [
+    "police-security"
+  ],
+  "status": "approved",
+  "note": ""
+}

@@ -4,7 +4,7 @@
   "owner": "Name here",
   "backup": "Name here",
   "pickup_method": "team-leader",
-  "pickup_sheet": "",
+  "pickup_sheet": "https://docs.google.com/spreadsheets/d/1wsy_QlIJ4tflECTLhYYDCjdcu-htAt0kG1C0ii14nWI/edit",
   "pickups": [
     {
       "day": "Wednesday",
@@ -13,5 +13,10 @@
       "note": "sample time"
     }
   ],
-  "country": "dk"
+  "country": "dk",
+  "aliases": [
+    "Århus",
+    "Arhus"
+  ],
+  "campaign": "dk-uber-eats"
 }

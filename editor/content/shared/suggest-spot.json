@@ -1,0 +1,22 @@
+{
+  "no": "Q37",
+  "id": "suggest-spot",
+  "topic": "booking-missions",
+  "question": "I know a great spot that isn't in the app",
+  "needed_everywhere": true,
+  "short": "Suggest it, and we can add it to the platform.",
+  "steps": [
+    "Tell us the place and address, and when it's busiest."
+  ],
+  "note": "",
+  "picture": "",
+  "urgent": false,
+  "type": "shared",
+  "contact": "",
+  "search_words": "",
+  "status": "draft",
+  "owner": "",
+  "last_checked": "",
+  "source": "Answer 1.1, and the ready-to-send message suggest",
+  "proposal_note": ""
+}

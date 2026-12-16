@@ -1,0 +1,14 @@
+{
+  "country": "dk",
+  "key": "mission",
+  "order": 4,
+  "title": "I want a mission that isn't in the app",
+  "who": "Your team leader, then the Oppizi app chat",
+  "when": "",
+  "text": "Hi! Could you add a mission on [date] at [time] at [location]?",
+  "answers": [
+    "when-to-book"
+  ],
+  "status": "approved",
+  "note": "Who to send it to is open: conflict C1 in doc 12."
+}

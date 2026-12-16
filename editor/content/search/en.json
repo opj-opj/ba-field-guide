@@ -1,0 +1,432 @@
+{
+  "note": "English search rules, from the Denmark guide. Patterns match the cleaned-up message (see canon in app.js).",
+  "patterns": [
+    {
+      "pattern": "\\b(when|what day|which day|how long|how soon|arriv\\w*|receiv\\w*|come through|go out|sent|transfer\\w*|havent been|not been|not paid|still not|hasnt|yet)\\b.*\\b(paid|pay|payment\\w*|money|salary|salaries|wage\\w*|payday|payout|transfer\\w*)\\b|\\b(paid|pay|payment\\w*|money|salary|salaries|wage\\w*|payday|payout|transfer\\w*)\\b.*\\b(when|arriv\\w*|receiv\\w*|come|sent|yet|late|date|day)\\b|\\bpay ?day\\b|\\bpay date\\b|\\bpayment date\\b",
+      "answer": "when-paid",
+      "weight": 11,
+      "not": "\\b(bonus\\w*|tax\\w*|skat|how much|bank|account|fewer|wrong|missing money|su)\\b"
+    },
+    {
+      "pattern": "\\binvoice\\w*\\b",
+      "answer": "when-paid",
+      "weight": 8,
+      "not": "\\b(wrong|fewer|less|lower|missing|short|incorrect|not right|not add|mistake|error|low)\\b"
+    },
+    {
+      "pattern": "\\b(invoice\\w*|bonus\\w*|payment\\w*|pay|paid|money)\\b.*\\b(wrong|fewer|less|lower|missing|short|incorrect|not right|not add|mistake|error|too low|not enough)\\b|\\b(wrong|fewer|missing|short|incorrect)\\b.*\\b(invoice\\w*|bonus\\w*|payment\\w*|money)\\b|\\bbonus\\w*\\b.*\\b(not paid|didnt get|not received|havent got|not there)\\b",
+      "answer": "bonuses",
+      "weight": 12,
+      "not": ""
+    },
+    {
+      "pattern": "\\b450\\b|\\bfull (amount|pay|450|mission amount)\\b|\\bpaid (the )?full\\b",
+      "answer": "how-much",
+      "weight": 12,
+      "not": "\\b(tax\\w*|skat)\\b"
+    },
+    {
+      "pattern": "\\bhow much\\b|\\bwhat (is|s) the pay\\b|\\bpay rate\\b|\\brate\\b|\\b(pay|paid|money|earn\\w*)\\b.*\\bper mission\\b|\\bper mission\\b.*\\b(pay|paid|money|earn\\w*)\\b|\\bfinish\\w* early\\b|\\bunder 3 hours\\b|\\bless than 3 hours\\b|\\bpaid in full\\b|\\bfull pay\\b",
+      "answer": "how-much",
+      "weight": 10,
+      "not": "\\b(tax\\w*|skat|bonus\\w*|packs?|flyers?)\\b"
+    },
+    {
+      "pattern": "\\b(see|check|view|find)\\b.*\\b(scan\\w*|signups?|results|numbers|stats|first ?time eaters?)\\b",
+      "answer": "bonuses",
+      "weight": 10,
+      "not": "\\b(not|cant|wont|fail\\w*|error)\\b"
+    },
+    {
+      "pattern": "\\bbonus\\w*\\b|\\bfirst ?time eater\\w*\\b|\\bfirsttime\\b|\\bcommission\\b|\\bper order\\b|\\bcode\\b.*\\b(last|expir\\w*|valid|window)\\b|\\bhow long\\b.*\\bcode\\b|\\bredemption\\b|\\bmy (scans|signups|results|numbers|stats)\\b",
+      "answer": "bonuses",
+      "weight": 10,
+      "not": "\\b(friend\\w*|refer\\w*|invite\\w*|8 missions|eight missions|6 missions|six missions|400|more missions|wrong|fewer|missing|less|not paid|didnt get|not received)\\b"
+    },
+    {
+      "pattern": "\\b(8|eight|6|six) missions\\b|\\b400\\b|\\bweekly bonus\\b|\\bbonus\\b.*\\bmore missions\\b|\\bmore missions\\b.*\\bbonus\\b",
+      "answer": "weekly-bonus",
+      "weight": 12,
+      "not": ""
+    },
+    {
+      "pattern": "\\b(bank\\w*|iban|revolut|lunar|wise|bank details|set ?up|profile)\\b|\\baccount\\b",
+      "answer": "bank-details",
+      "weight": 10,
+      "not": "\\b(login|log ?in|password|signin|uber ?eats account|sign ?up)\\b"
+    },
+    {
+      "pattern": "\\b(tax\\w*|skat|cpr|b ?income|b ?indkomst|forskud\\w*|arsopgorelse|report\\w* (my )?income|register\\w*|gross)\\b",
+      "answer": "tax",
+      "weight": 12,
+      "not": ""
+    },
+    {
+      "pattern": "\\bsu\\b|\\bstudent grant\\b|\\bproof of (work|income|employment)\\b|\\bpaperwork\\b",
+      "answer": "tax",
+      "weight": 11,
+      "not": ""
+    },
+    {
+      "pattern": "\\b(refer\\w*|invite\\w*|friend\\w*|1400|1 400)\\b",
+      "answer": "referrals",
+      "weight": 8,
+      "not": "\\bwork (together )?with\\b"
+    },
+    {
+      "pattern": "\\bfriend\\w*\\b.*\\b(get|also|too|receive|paid)\\b",
+      "answer": "referrals",
+      "weight": 10,
+      "not": "\\b(how|more than|several|many)\\b"
+    },
+    {
+      "pattern": "\\b(more than one|several|multiple|many) (friends?|people|person)\\b|\\bno limit\\b",
+      "answer": "referrals",
+      "weight": 11,
+      "not": ""
+    },
+    {
+      "pattern": "\\b(book|reserve)\\b.*\\bpickup\\b|\\bpickup\\b.*\\b(slot|book)\\b",
+      "answer": "pickup-times",
+      "weight": 10,
+      "not": ""
+    },
+    {
+      "pattern": "\\b(cant|not|unable|miss\\w*|none)\\b.*\\b(pickup\\w*|collect\\w*)\\b|\\bpickup\\w*\\b.*\\b(not work|cant)\\b",
+      "answer": "cant-make-pickup",
+      "weight": 10,
+      "not": "\\b(scan\\w*|qr)\\b"
+    },
+    {
+      "pattern": "\\bwhere\\b.*\\b(collect|get|pickup)\\b.*\\bpacks?\\b|\\b(where|address|location|find|how do i get|directions?|map)\\b.*\\bpickup\\w*\\b|\\bpickup\\w*\\b.*\\b(where|address|located|find)\\b|\\b(address|warehouse|storage unit)\\b",
+      "answer": "pickup-times",
+      "weight": 9,
+      "not": ""
+    },
+    {
+      "pattern": "\\b(when|what time|times?|schedule|hours|today|tomorrow|this week|next)\\b.*\\bpickup\\w*\\b|\\bpickup\\w*\\b.*\\b(when|time|times|schedule|today|tomorrow|this week|open)\\b",
+      "answer": "pickup-times",
+      "weight": 9,
+      "not": "\\b(cant|not|unable|miss\\w*|none|where|address|book|slot|two|window|long)\\b"
+    },
+    {
+      "pattern": "\\b(any|different|other|another) pickup\\b|\\bpickup\\b.*\\b(another|other|different) (day|time)\\b",
+      "answer": "pickup-times",
+      "weight": 10,
+      "not": ""
+    },
+    {
+      "pattern": "\\b(two|2|both|several) pickups\\b|\\bover two\\b",
+      "answer": "pickup-times",
+      "weight": 10,
+      "not": ""
+    },
+    {
+      "pattern": "\\bpickup\\b.*\\b(window|how long|long)\\b|\\bhow long\\b.*\\bpickup\\b",
+      "answer": "pickup-times",
+      "weight": 10,
+      "not": ""
+    },
+    {
+      "pattern": "\\b(late|running late|delay\\w*|behind schedule|not make it on time)\\b",
+      "answer": "check-in-times",
+      "weight": 8,
+      "not": "\\b(pay\\w*|paid|money|invoice\\w*)\\b"
+    },
+    {
+      "pattern": "\\b(early|before)\\b.*\\bcheckin\\b|\\bcheckin\\b.*\\b(early|before|window|time)\\b",
+      "answer": "check-in-times",
+      "weight": 9,
+      "not": ""
+    },
+    {
+      "pattern": "\\b(cancel\\w*|move|change|reschedule|swap)\\b.*\\b(mission|shift|booking)\\b|\\b(cant|unable to)\\b.*\\b(make|do|come|attend|go to)\\b.*\\b(mission|shift)\\b|\\bcant make it\\b",
+      "answer": "change-a-mission",
+      "weight": 10,
+      "not": "\\b(pin|spot|location|area|pickup|place)\\b"
+    },
+    {
+      "pattern": "\\b(sick|ill|unwell|fever|covid|flu|doctor|hospital)\\b",
+      "answer": "change-a-mission",
+      "weight": 11,
+      "not": ""
+    },
+    {
+      "pattern": "\\b(empty|quiet|nobody|noone|no people|dead|deserted|nothing happening|not busy)\\b|\\bmove\\b.*\\b(spot|location|place|area)\\b|\\b(spot|location|place)\\b.*\\bmove\\b|\\b(leave|outside)\\b.*\\bcircle\\b|\\beverything ok\\b|\\bred circle\\b",
+      "answer": "move-spot",
+      "weight": 9,
+      "not": "\\b(packs?|ran out|code|scans?|bank|invoice|taking|takes|using|uses|answer\\w*|reply|weekend)\\b"
+    },
+    {
+      "pattern": "\\bnobody (is )?(taking|takes|using|uses|scanning|scans)\\b|\\b(noone|no one) (is )?(taking|takes|using|uses|scanning)\\b|\\bno scans\\b|\\bzero scans\\b|\\bnobody wants\\b",
+      "answer": "nobody-taking",
+      "weight": 12,
+      "not": ""
+    },
+    {
+      "pattern": "\\b(rain\\w*|weather|wind\\w*|snow\\w*|storm\\w*|cold|wet|umbrella|hail)\\b",
+      "answer": "bad-weather",
+      "weight": 10,
+      "not": ""
+    },
+    {
+      "pattern": "\\b(jacket|uniform|vest|clothes|clothing|hoodie|coat|wear)\\b",
+      "answer": "packs-and-jacket",
+      "weight": 9,
+      "not": "\\b(return|leaving|quit\\w*)\\b"
+    },
+    {
+      "pattern": "\\bno flyer codes?\\b|\\bcodes? (not )?available\\b|\\bno codes?\\b",
+      "answer": "cant-check-in",
+      "weight": 12,
+      "not": ""
+    },
+    {
+      "pattern": "\\b(cant|not|unable|fail\\w*|error|problem|broken|stuck)\\b.*\\bcheckin\\b|\\bcheckin\\b.*\\b(not work\\w*|problem|error|fail\\w*|broken|cant)\\b",
+      "answer": "cant-check-in",
+      "weight": 10,
+      "not": "\\b(weekend|saturday|sunday|holiday|no ?one|nobody|answer\\w*)\\b"
+    },
+    {
+      "pattern": "\\bhow (do|can|to) i checkin\\b|\\bcheckin steps\\b|\\bhow (do|to) checkin\\b",
+      "answer": "how-to-check-in",
+      "weight": 10,
+      "not": ""
+    },
+    {
+      "pattern": "\\b(weekend|saturday|sunday|holiday|evening|night|out of hours|after hours)\\b.*\\b(noone|no one|nobody|answer\\w*|reply|respond\\w*|help|cant|checkin)\\b|\\bmanual checkin\\b|\\b(noone|no one|nobody) (is )?answer\\w*\\b",
+      "answer": "cant-check-in",
+      "weight": 12,
+      "not": ""
+    },
+    {
+      "pattern": "\\b(scan\\w*|qr)\\b.*\\b(not|cant|fail\\w*|error|broken|problem)\\b|\\b(not|cant)\\b.*\\bscan\\w*\\b",
+      "answer": "scan-packs",
+      "weight": 10,
+      "not": "\\b(people|nobody|noone|customers?)\\b"
+    },
+    {
+      "pattern": "\\bhow (do|to|can) i scan\\b|\\bscan (my )?packs?\\b|\\bpickup tab\\b",
+      "answer": "scan-packs",
+      "weight": 10,
+      "not": ""
+    },
+    {
+      "pattern": "\\b(login|signin|password|locked out|cant access)\\b",
+      "answer": "cant-log-in",
+      "weight": 10,
+      "not": ""
+    },
+    {
+      "pattern": "\\b(cant see|not see|not seeing|no|none|empty|any)\\b.*\\bmissions?\\b.*\\b(app|available|see|showing|show)\\b|\\bno missions\\b|\\bcant see\\b.*\\bmissions?\\b",
+      "answer": "when-to-book",
+      "weight": 10,
+      "not": "\\b(make|cancel\\w*|move|bonus\\w*|8|eight|6|six|more missions|how many|book)\\b"
+    },
+    {
+      "pattern": "\\b(add|create|open|extra)\\b.*\\bmission\\b|\\bno mission\\b.*\\b(time|place|location|area|want)\\b",
+      "answer": "when-to-book",
+      "weight": 9,
+      "not": ""
+    },
+    {
+      "pattern": "\\b(when|what day)\\b.*\\b(new missions?|missions? (released|posted|out|come out|available|go up))\\b|\\bnew missions\\b|\\bmissions? released\\b",
+      "answer": "when-to-book",
+      "weight": 10,
+      "not": ""
+    },
+    {
+      "pattern": "\\bhow many missions\\b|\\bmissions? (a|per) (day|week)\\b|\\bmax\\w* missions\\b",
+      "answer": "when-to-book",
+      "weight": 10,
+      "not": ""
+    },
+    {
+      "pattern": "\\b(book\\w*)\\b.*\\b(today|tomorrow|same day|last minute)\\b",
+      "answer": "when-to-book",
+      "weight": 10,
+      "not": ""
+    },
+    {
+      "pattern": "\\bhow far\\b|\\bin advance\\b|\\bbook ahead\\b|\\bbook early\\b|\\bweeks ahead\\b",
+      "answer": "when-to-book",
+      "weight": 9,
+      "not": ""
+    },
+    {
+      "pattern": "\\b(own hours|own schedule|choose (my )?hours|flexible|when (can|do) i work)\\b",
+      "answer": "when-to-book",
+      "weight": 9,
+      "not": ""
+    },
+    {
+      "pattern": "\\b(choose|pick)\\b.*\\b(area|neighbourhood|neighborhood|where i work)\\b",
+      "answer": "when-to-book",
+      "weight": 9,
+      "not": ""
+    },
+    {
+      "pattern": "\\b(leftover|left over|remaining|extra|unused) flyers?\\b|\\bflyers? left\\b|\\bflyers?\\b.*\\b(didnt|not) (hand|give)\\w* (them )?out\\b",
+      "answer": "packs-and-jacket",
+      "weight": 10,
+      "not": ""
+    },
+    {
+      "pattern": "\\b(ran out|run out|out of flyers|finished (my )?pack|pack (is )?empty|no flyers left)\\b",
+      "answer": "check-out",
+      "weight": 10,
+      "not": ""
+    },
+    {
+      "pattern": "\\b(lost|lose|missing|stolen)\\b.*\\b(pack\\w*|flyers?)\\b",
+      "answer": "packs-and-jacket",
+      "weight": 11,
+      "not": ""
+    },
+    {
+      "pattern": "\\b(leaving|quit\\w*|resign\\w*|stop working|leave oppizi)\\b",
+      "answer": "packs-and-jacket",
+      "weight": 10,
+      "not": ""
+    },
+    {
+      "pattern": "\\bhow long\\b.*\\bmission\\b|\\b(3|three) hours\\b|\\bmission (length|duration)\\b",
+      "answer": "mission-length",
+      "weight": 9,
+      "not": "\\b(under|less than|paid|pay|full)\\b"
+    },
+    {
+      "pattern": "\\bwhen\\b.*\\bcheckout\\b|\\bcheckout\\b.*\\bwhen\\b",
+      "answer": "check-out",
+      "weight": 10,
+      "not": ""
+    },
+    {
+      "pattern": "\\bhow (do|to|can) i checkout\\b",
+      "answer": "check-out",
+      "weight": 10,
+      "not": ""
+    },
+    {
+      "pattern": "\\b(forgot|forget|didnt|missed)\\b.*\\bcheckout\\b|\\bphone (died|dead|off)\\b|\\bbattery\\b",
+      "answer": "check-out",
+      "weight": 11,
+      "not": ""
+    },
+    {
+      "pattern": "\\b(police|security|guard|kicked out|asked to leave|told to leave|private property)\\b",
+      "answer": "police-security",
+      "weight": 11,
+      "not": ""
+    },
+    {
+      "pattern": "\\brules?\\b|\\b(allowed|not allowed)\\b|\\b(smoke|smoking|music|headphones)\\b",
+      "answer": "what-counts",
+      "weight": 8,
+      "not": "\\b(circle|leave|break)\\b"
+    },
+    {
+      "pattern": "\\b(with|together)\\b.*\\b(friend|partner|mate|someone|another ba)s?\\b|\\b(friend|partner|mate)s?\\b.*\\b(together|same (mission|time|place|location|shift|spot))\\b|\\bsame (mission|time|place|location|shift|spot)\\b.*\\b(friend|partner|mate)s?\\b",
+      "answer": "with-a-friend",
+      "weight": 13,
+      "not": "\\b(refer\\w*|invite\\w*|1400|1 400|bonus\\w*)\\b"
+    },
+    {
+      "pattern": "\\b(alone|on my own|by myself)\\b",
+      "answer": "with-a-friend",
+      "weight": 12,
+      "not": ""
+    },
+    {
+      "pattern": "\\bwhat (do|should) i say\\b|\\bpitch\\b|\\bwhat to say\\b|\\bdanish\\b|\\bannounce\\b|\\bhow (do|to) i say\\b",
+      "answer": "the-offer",
+      "weight": 10,
+      "not": ""
+    },
+    {
+      "pattern": "\\b(the offer|what is the offer|discount|promo\\w*|200 dkk|200 kr)\\b",
+      "answer": "the-offer",
+      "weight": 8,
+      "not": "\\b(announce|say|danish|explain)\\b"
+    },
+    {
+      "pattern": "\\bexplain\\b|\\bget (people|them) to scan\\b|\\bhow do (people|they) use\\b",
+      "answer": "the-offer",
+      "weight": 9,
+      "not": ""
+    },
+    {
+      "pattern": "\\bproper distribution\\b|\\bhow (do|to|should) i hand out\\b|\\bhand ?out (properly|flyers)\\b|\\btechnique\\b|\\bdistribut\\w*\\b",
+      "answer": "hand-out",
+      "weight": 9,
+      "not": ""
+    },
+    {
+      "pattern": "\\bwhere (do|should|can) i stand\\b|\\bbest (place|spot) to stand\\b|\\bkeep moving\\b|\\bstand\\b",
+      "answer": "hand-out",
+      "weight": 10,
+      "not": ""
+    },
+    {
+      "pattern": "\\b(more people|get people|take (a )?flyers?|people (not|dont) take|refus\\w*|said no|say no|rejected)\\b",
+      "answer": "nobody-taking",
+      "weight": 9,
+      "not": "\\b(nobody|noone|no one)\\b"
+    },
+    {
+      "pattern": "\\btrack\\w*\\b|\\bmetrics\\b|\\bwhat do you (measure|look at)\\b",
+      "answer": "how-checked",
+      "weight": 8,
+      "not": ""
+    },
+    {
+      "pattern": "\\bflag\\w*\\b|\\bzero\\b|\\blow numbers\\b|\\bwarning\\b",
+      "answer": "how-checked",
+      "weight": 10,
+      "not": "\\bno scans\\b"
+    },
+    {
+      "pattern": "\\bgood mission\\b|\\bwhat makes a good\\b|\\bdo (a )?(good|great) job\\b|\\bimprove\\b|\\bbetter numbers\\b",
+      "answer": "good-mission",
+      "weight": 9,
+      "not": ""
+    },
+    {
+      "pattern": "\\bgps\\b|\\bspot checks?\\b|\\bhow do you know\\b|\\bwatching\\b|\\bmonitor\\w*\\b",
+      "answer": "how-checked",
+      "weight": 9,
+      "not": ""
+    },
+    {
+      "pattern": "\\bwho (do i|to|should i) (message|contact|ask|call|text)\\b|\\bcontact\\b|\\bphone number\\b|\\bteam leader number\\b",
+      "answer": "block:who-to-message",
+      "weight": 8,
+      "not": ""
+    }
+  ],
+  "synonyms": {
+    "paid": "pay",
+    "payment": "pay",
+    "salary": "pay",
+    "money": "pay",
+    "wage": "pay",
+    "flyer": "pack",
+    "flyers": "pack",
+    "leaflet": "pack",
+    "sick": "cant",
+    "ill": "cant",
+    "unwell": "cant",
+    "cancel": "change",
+    "reschedule": "change",
+    "rain": "weather",
+    "snow": "weather",
+    "guard": "security",
+    "police": "security",
+    "referral": "refer",
+    "invite": "refer",
+    "uniform": "jacket",
+    "wear": "jacket",
+    "clothes": "jacket",
+    "vest": "jacket"
+  }
+}

@@ -1,0 +1,39 @@
+# Every morning: are pickups posted for the next 7 days in every city with a team leader sheet?
+# If not, it opens (or updates) one GitHub issue, and posts to Slack when the SLACK_WEBHOOK_URL secret is set.
+name: Pickup sheets check
+on:
+  schedule:
+    - cron: '17 6 * * *'      # 7:17 AM Copenhagen time in winter
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  sheets:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: '20'}
+      - name: Work out the sheet links
+        run: python3 editor/tools/publish.py
+      - name: Check each sheet
+        id: check
+        run: |
+          set +e
+          node editor/tools/check_sheets.js > report.txt; code=$?
+          cat report.txt
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+      - name: Raise the alert
+        if: steps.check.outputs.code == '2'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+        run: |
+          title="Pickup sheets need attention"
+          n=$(gh issue list --state open --search "$title in:title" --json number --jq '.[0].number')
+          if [ -n "$n" ]; then gh issue comment "$n" --body-file report.txt; else gh issue create --title "$title" --body-file report.txt; fi
+          if [ -n "$SLACK_WEBHOOK_URL" ]; then
+            python3 -c "import json,sys;print(json.dumps({'text':open('report.txt').read()}))" > slack.json
+            curl -sS -X POST -H 'content-type: application/json' --data @slack.json "$SLACK_WEBHOOK_URL"
+          fi

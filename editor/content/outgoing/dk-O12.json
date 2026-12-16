@@ -1,0 +1,10 @@
+{
+  "country": "dk",
+  "type": "O12",
+  "alert": "New missions live",
+  "text": "[Draft] A post in each city's channel when the coming week's missions are posted, with the guide's #city link",
+  "opens": "Booking",
+  "sent_by": "agent",
+  "status": "draft",
+  "note": ""
+}

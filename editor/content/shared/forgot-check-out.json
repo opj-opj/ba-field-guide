@@ -1,0 +1,23 @@
+{
+  "no": "Q33",
+  "id": "forgot-check-out",
+  "topic": "checking-in-and-out",
+  "question": "I forgot to check out, or my phone died",
+  "needed_everywhere": true,
+  "short": "Don't worry. Message your team leader as soon as you can with the time you actually finished.",
+  "steps": [
+    "If they can't help, message us in the app chat. We'll check you out manually.",
+    "Next time, check you've checked in and out, and charge your phone before every mission."
+  ],
+  "note": "",
+  "picture": "",
+  "urgent": false,
+  "type": "shared",
+  "contact": "",
+  "search_words": "",
+  "status": "draft",
+  "owner": "",
+  "last_checked": "",
+  "source": "Answer 3.4, and the ready-to-send message checkout",
+  "proposal_note": "Part of about 13 check-in or check-out chats"
+}

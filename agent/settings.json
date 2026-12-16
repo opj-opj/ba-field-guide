@@ -1,0 +1,6 @@
+{
+  "log_path": "agent/logs/handoffs.jsonl",
+  "retention_days": 30,
+  "retention_agreed": false,
+  "note": "BA messages are personal data. The hand-off log keeps only cleaned text (no phone numbers, emails, bank or ID numbers, or names it can spot), the city, and what the agent did. 30 days is a proposal: agree it with whoever owns data protection, then set retention_agreed to true. The log folder is never committed."
+}

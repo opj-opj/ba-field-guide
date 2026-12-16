@@ -1,0 +1,10 @@
+{
+  "country": "dk",
+  "type": "O11",
+  "alert": "Pay on hold (packs out, nothing booked)",
+  "text": "[Wording from the BA agreement, to be confirmed by its owner]",
+  "opens": "Your packs",
+  "sent_by": "person",
+  "status": "draft",
+  "note": "Wording to match the BA agreement, confirmed by its owner (decision 10)."
+}

@@ -1,0 +1,14 @@
+{
+  "country": "dk",
+  "key": "suggest",
+  "order": 15,
+  "title": "I know a great spot that isn't in the app",
+  "who": "Your team leader, then the Oppizi app chat",
+  "when": "",
+  "text": "Hi! I'd like to suggest a new location: [place and address]. It's busiest around [time].",
+  "answers": [
+    "when-to-book"
+  ],
+  "status": "approved",
+  "note": "Who to send it to is open: conflict C1 in doc 12."
+}

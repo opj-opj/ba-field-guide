@@ -1,0 +1,24 @@
+{
+  "no": "Q40",
+  "id": "zero-reviewed",
+  "topic": "your-results",
+  "question": "What happens if a mission gets a zero?",
+  "needed_everywhere": true,
+  "short": "A zero is always reviewed.",
+  "steps": [
+    "Every mission is checked automatically. 0 scans, 0 sign-ups or 0 first orders means we review that mission and follow up with you.",
+    "So does a whole pack handed out with low numbers.",
+    "Hand out your whole pack properly, saying the offer to every person, and a zero is virtually impossible."
+  ],
+  "note": "",
+  "picture": "",
+  "urgent": false,
+  "type": "shared",
+  "contact": "",
+  "search_words": "",
+  "status": "draft",
+  "owner": "",
+  "last_checked": "",
+  "source": "Your results page, \"A zero is always reviewed\" (shown on Home too)",
+  "proposal_note": "Agreed wording for BA materials (19 November). Each country checks it before use."
+}

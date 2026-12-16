@@ -1,0 +1,10 @@
+{
+  "country": "dk",
+  "type": "O13",
+  "alert": "Campaign break",
+  "text": "[When missions pause and restart; keep or return packs]",
+  "opens": "—",
+  "sent_by": "agent",
+  "status": "draft",
+  "note": ""
+}

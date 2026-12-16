@@ -1,0 +1,10 @@
+{
+  "country": "dk",
+  "type": "O1",
+  "alert": "New BA approved",
+  "text": "The welcome (see onboarding-welcome.md)",
+  "opens": "#welcome",
+  "sent_by": "agent",
+  "status": "draft",
+  "note": ""
+}

@@ -1,0 +1,10 @@
+{
+  "country": "dk",
+  "type": "O6",
+  "alert": "No packs, or not enough",
+  "text": "Today's messages, plus the city's pickup times: \"You have missions this week but haven't collected your material yet. Stop by the pickup point before you start.\" / \"You have less material than you need this week. Come pick up more before you run out.\" Next pickup in [city]: [day, time, place].",
+  "opens": "Pickups",
+  "sent_by": "agent",
+  "status": "draft",
+  "note": ""
+}

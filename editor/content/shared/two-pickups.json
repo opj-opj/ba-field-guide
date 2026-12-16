@@ -1,0 +1,22 @@
+{
+  "no": "Q38",
+  "id": "two-pickups",
+  "topic": "pickups-and-packs",
+  "question": "Can I collect my packs over two pickups?",
+  "needed_everywhere": true,
+  "short": "Yes, if you need to.",
+  "steps": [
+    "Ideally, collect them all at one pickup, with a small trolley or wheelie bag."
+  ],
+  "note": "",
+  "picture": "",
+  "urgent": false,
+  "type": "shared",
+  "contact": "",
+  "search_words": "",
+  "status": "draft",
+  "owner": "",
+  "last_checked": "",
+  "source": "Answer 2.3",
+  "proposal_note": "Does not apply where packs are collected from lockers."
+}

@@ -1,0 +1,20 @@
+{
+  "no": "Q32",
+  "id": "manual-check-in",
+  "topic": "checking-in-and-out",
+  "question": "I can't check in, and it's the weekend or out of hours",
+  "needed_everywhere": true,
+  "short": "",
+  "steps": [],
+  "note": "",
+  "picture": "",
+  "urgent": true,
+  "type": "shared",
+  "contact": "",
+  "search_words": "",
+  "status": "draft",
+  "owner": "",
+  "last_checked": "",
+  "source": "Answer 3.2 (still stuck, weekends and out of hours) and the manual check-in checklist",
+  "proposal_note": "Without this, Q10 leaves weekend BAs waiting for Monday. Each country sets its own out-of-hours route."
+}

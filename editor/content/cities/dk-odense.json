@@ -4,7 +4,9 @@
   "owner": "Name here",
   "backup": "Name here",
   "pickup_method": "team-leader",
-  "pickup_sheet": "",
+  "pickup_sheet": "https://docs.google.com/spreadsheets/d/1fFSNP_sr1fI-WYFLI1fwYsnhpLVDfAScaXLhVsTyVsI/edit",
   "pickups": [],
-  "country": "dk"
+  "country": "dk",
+  "aliases": [],
+  "campaign": "dk-uber-eats"
 }

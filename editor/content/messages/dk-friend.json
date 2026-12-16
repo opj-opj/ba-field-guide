@@ -1,0 +1,14 @@
+{
+  "country": "dk",
+  "key": "friend",
+  "order": 3,
+  "title": "I want to do missions with a friend",
+  "who": "Oppizi app chat",
+  "when": "",
+  "text": "Hi! I'd like to do missions with a friend. Date: [date]. Time: [time]. Location: [location]. My friend: [name].",
+  "answers": [
+    "with-a-friend"
+  ],
+  "status": "approved",
+  "note": ""
+}

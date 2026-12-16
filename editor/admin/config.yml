@@ -1,207 +1,1028 @@
-# The BA Field Guide editor (Decap CMS). Ops managers edit here; nothing goes live without approval.
-# How it works: every save is a proposed change (a pull request). Draft > In review > Ready. Publishing a
-# "Ready" change runs the checks (editor/tools/publish.py) and rebuilds the site.
-# Run it on your laptop with no login:  npx decap-server  (in the repo), then open /admin on the preview.
-
+# The BA Field Guide editor (Decap CMS). Written by editor/tools/make_config.py: change that, not this file.
+# Every save is a proposed change (a pull request): Draft > In review > Ready. Publishing a Ready change runs the checks.
+# Sign-in: for GitHub sign-in through Cloudflare, add base_url under backend (docs/15). For Decap Turbo, use name: turbo-github.
 backend:
   name: github
-  repo: opj-opj/ba-field-guide        # change when the repo moves to Oppizi's GitHub
+  repo: opj-opj/ba-field-guide
   branch: main
-  # base_url: https://<your-auth-worker>.workers.dev   # sign-in helper for Cloudflare (see docs/15)
 local_backend: true
-publish_mode: editorial_workflow       # Draft > In review > Ready: the approval step
+publish_mode: editorial_workflow
 media_folder: editor/content/media
 public_folder: /media
-slug: {encoding: ascii, clean_accents: true, sanitize_replacement: "-"}
-
+slug:
+  encoding: ascii
+  clean_accents: true
+  sanitize_replacement: '-'
 collections:
-  - name: shared
-    label: "1. Shared wording (every country)"
-    label_singular: "answer"
-    description: "The answer every country starts from. Use {posting_day}, {pickup_contact}, {lost_pack}, {office_hours}, {check_in_opens}, {check_in_closes}, {mission_length}, {pay_per_mission}, {bonus}, {bonus_window}, {referral}, {referral_missions} where a country's own amount goes. Only the global owner approves changes here."
-    folder: editor/content/shared
-    extension: json
-    format: json
-    create: true
-    delete: false
-    slug: "{{id}}"
-    identifier_field: id
-    summary: "{{no}} · {{question}}"
-    sortable_fields: {fields: [no, question, topic], default: {field: no, direction: ascending}}
-    view_groups: [{label: Topic, field: topic}]
+- name: shared
+  label: 1. Shared wording (every country)
+  label_singular: answer
+  folder: editor/content/shared
+  extension: json
+  format: json
+  create: true
+  slug: '{{id}}'
+  summary: '{{no}} · {{question}} ({{status}})'
+  fields:
+  - label: Number
+    name: 'no'
+    widget: string
+    hint: Q1, Q2... Never reuse a number.
+  - label: Link name
+    name: id
+    widget: string
+    pattern:
+    - ^[a-z0-9]+(-[a-z0-9]+)*$
+    - small letters, numbers and dashes
+    hint: Part of the web link. Never change it once published; add a redirect instead.
+  - label: Topic
+    name: topic
+    widget: select
+    options:
+    - label: Booking missions
+      value: booking-missions
+    - label: Pickups and packs
+      value: pickups-and-packs
+    - label: Checking in and out
+      value: checking-in-and-out
+    - label: How to do a mission
+      value: how-to-do-a-mission
+    - label: Help on the spot
+      value: help-on-the-spot
+    - label: Pay and bonuses
+      value: pay-and-bonuses
+    - label: Promotions and referrals
+      value: promotions-and-referrals
+    - label: Your results
+      value: your-results
+  - label: Question (how a BA would ask it)
+    name: question
+    widget: string
+  - label: Every country needs this
+    name: needed_everywhere
+    widget: boolean
+    default: true
+  - label: Short answer (first line, one sentence)
+    name: short
+    widget: text
+    required: false
+  - &id001
+    label: Steps
+    name: steps
+    widget: list
+    required: false
+    field:
+      label: Step
+      name: step
+      widget: string
+  - label: Good to know
+    name: note
+    widget: text
+    required: false
+  - &id002
+    label: Picture
+    name: picture
+    widget: image
+    required: false
+    hint: A screenshot or drawing. Crop it to the part that matters.
+  - &id003
+    label: Picture caption
+    name: caption
+    widget: string
+    required: false
+  - &id004
+    label: Video
+    name: video
+    widget: file
+    required: false
+    hint: Short, under 5 MB
+  - label: Show under 'On a mission now'
+    name: urgent
+    widget: boolean
+    default: false
+  - label: Other words BAs use
+    name: search_words
+    widget: string
+    required: false
+    hint: Helps search and the agent find this answer
+  - label: Status
+    name: status
+    widget: select
+    options: &id005
+    - approved
+    - draft
+    default: approved
+    hint: Drafts are kept but never shown to BAs or the agent.
+  - &id006
+    label: Owner
+    name: owner
+    widget: string
+    required: false
+    hint: Who keeps this answer right
+  - &id007
+    label: Last checked
+    name: last_checked
+    widget: datetime
+    required: false
+    format: YYYY-MM-DD
+    date_format: D MMMM YYYY
+    time_format: false
+    hint: The report lists answers not checked for 90 days.
+  - label: Kind
+    name: type
+    widget: hidden
+    required: false
+  identifier_field: id
+  delete: false
+  description: The answer every country starts from. Use {curly} names where a country's own amount goes. Only the global owner approves changes here.
+  sortable_fields:
+  - 'no'
+  - question
+  - topic
+  view_groups:
+  - label: Topic
+    field: topic
+  - label: Status
+    field: status
+- name: country-answers
+  label: 2. Country versions
+  label_singular: country version
+  folder: editor/content/country-answers
+  extension: json
+  format: json
+  create: true
+  slug: '{{country}}-{{answer}}'
+  summary: '{{country}} · {{answer}} ({{status}})'
+  fields:
+  - &id010
+    label: Country
+    name: country
+    widget: relation
+    collection: countries
+    search_fields:
+    - name
+    - code
+    value_field: code
+    display_fields:
+    - name
+  - &id008
+    label: Which answer
+    name: answer
+    widget: relation
+    collection: shared
+    search_fields:
+    - question
+    - id
+    - 'no'
+    value_field: id
+    display_fields:
+    - '{{no}} {{question}}'
+  - label: Short answer
+    name: short
+    widget: text
+    required: false
+  - *id001
+  - label: Good to know
+    name: note
+    widget: text
+    required: false
+  - *id002
+  - *id003
+  - *id004
+  - label: Only adds the picture or video (text stays shared)
+    name: adds_only_media
+    widget: boolean
+    default: false
+  - &id009
+    label: Status
+    name: status
+    widget: select
+    options: *id005
+    default: draft
+    hint: Drafts are kept but never shown to BAs or the agent.
+  - *id006
+  - *id007
+  identifier_field: answer
+  description: Only where a country is genuinely different, or writes in its own language.
+  view_groups:
+  - label: Country
+    field: country
+- name: city-changes
+  label: 3. City changes
+  label_singular: city change
+  folder: editor/content/city-changes
+  extension: json
+  format: json
+  create: true
+  slug: '{{city}}-{{answer}}'
+  summary: '{{city}} · {{answer}}'
+  fields:
+  - label: City
+    name: city
+    widget: relation
+    collection: cities
+    search_fields:
+    - name
+    - code
+    value_field: code
+    display_fields:
+    - name
+  - *id008
+  - label: Short answer
+    name: short
+    widget: text
+  - *id001
+  - label: Good to know
+    name: note
+    widget: text
+    required: false
+  - *id002
+  - *id003
+  - *id004
+  - *id009
+  - *id006
+  - *id007
+  identifier_field: answer
+  description: Only for something different in one city, such as a pickup place.
+- name: messages
+  label: 4. Ready-to-send messages
+  label_singular: message
+  folder: editor/content/messages
+  extension: json
+  format: json
+  create: true
+  slug: '{{country}}-{{key}}'
+  summary: '{{country}} · {{title}}'
+  fields:
+  - *id010
+  - label: Short key
+    name: key
+    widget: string
+    hint: For example cantmake. Never change once published.
+  - label: Order
+    name: order
+    widget: number
+    value_type: int
+    required: false
+  - label: When a BA would send it
+    name: title
+    widget: string
+  - label: Who to send it to
+    name: who
+    widget: string
+  - label: When
+    name: when
+    widget: string
+    required: false
+  - label: The message (brackets for what the BA fills in)
+    name: text
+    widget: text
+  - label: Shown on these answers
+    name: answers
+    widget: relation
+    collection: shared
+    search_fields:
+    - question
+    - id
+    value_field: id
+    display_fields:
+    - '{{no}} {{question}}'
+    multiple: true
+    required: false
+  - label: Open point
+    name: note
+    widget: string
+    required: false
+  - label: Status
+    name: status
+    widget: select
+    options: *id005
+    default: approved
+    hint: Drafts are kept but never shown to BAs or the agent.
+  identifier_field: key
+  view_groups:
+  - label: Country
+    field: country
+- name: notices
+  label: 5. Notices
+  label_singular: notice
+  folder: editor/content/notices
+  extension: json
+  format: json
+  create: true
+  slug: '{{country}}-{{year}}{{month}}{{day}}-{{slug}}'
+  summary: '{{country}} · {{until}} · {{text}}'
+  fields:
+  - *id010
+  - label: City (empty = whole country)
+    name: city
+    widget: relation
+    collection: cities
+    search_fields:
+    - name
+    value_field: code
+    display_fields:
+    - name
+    required: false
+  - label: Notice
+    name: text
+    widget: text
+  - label: Show from
+    name: from
+    widget: datetime
+    format: YYYY-MM-DD
+    time_format: false
+    required: false
+  - label: Show until (it disappears after)
+    name: until
+    widget: datetime
+    format: YYYY-MM-DD
+    time_format: false
+  - label: Status
+    name: status
+    widget: select
+    options: *id005
+    default: approved
+    hint: Drafts are kept but never shown to BAs or the agent.
+  identifier_field: text
+  description: Short-lived messages, such as holiday pickups. They disappear on their end date.
+- name: campaigns
+  label: 6. Campaigns
+  label_singular: campaign
+  folder: editor/content/campaigns
+  extension: json
+  format: json
+  create: true
+  slug: '{{code}}'
+  summary: '{{name}}'
+  fields:
+  - label: Code
+    name: code
+    widget: string
+    hint: For example dk-uber-eats
+  - label: Name
+    name: name
+    widget: string
+  - label: Client
+    name: client
+    widget: string
+  - *id010
+  - label: Cities
+    name: cities
+    widget: relation
+    collection: cities
+    search_fields:
+    - name
+    value_field: code
+    display_fields:
+    - name
+    multiple: true
+  - label: Starts
+    name: start
+    widget: datetime
+    format: YYYY-MM-DD
+    time_format: false
+    required: false
+  - label: Ends
+    name: end
+    widget: datetime
+    format: YYYY-MM-DD
+    time_format: false
+    required: false
+  - label: Amounts for this campaign (empty = the country's)
+    name: amounts
+    widget: object
+    collapsed: true
     fields:
-      - {label: "Number", name: no, widget: string, hint: "Q1, Q2... Never reuse a number."}
-      - {label: "Link name", name: id, widget: string, pattern: ['^[a-z0-9]+(-[a-z0-9]+)*$', "small letters, numbers and dashes"], hint: "Part of the web link. Never change it once published; old links would break."}
-      - label: "Topic"
-        name: topic
+    - label: 'Day new missions are posted (for example: Tuesday)'
+      name: posting_day
+      widget: string
+      required: false
+    - label: 'Who to tell about a pickup problem (for example: team leader)'
+      name: pickup_contact
+      widget: string
+      required: false
+    - label: 'Charge for a lost pack (for example: 500 DKK)'
+      name: lost_pack
+      widget: string
+      required: false
+    - label: 'Hours we answer the app chat (for example: Monday to Friday, 9:00 AM to 5:30 PM)'
+      name: office_hours
+      widget: string
+      required: false
+    - label: 'How early BAs can check in (for example: 20 minutes)'
+      name: check_in_opens
+      widget: string
+      required: false
+    - label: 'How late BAs can check in (for example: 30 minutes)'
+      name: check_in_closes
+      widget: string
+      required: false
+    - label: 'Length of one mission (for example: 3 hours)'
+      name: mission_length
+      widget: string
+      required: false
+    - label: 'Pay for one mission (for example: 450 DKK)'
+      name: pay_per_mission
+      widget: string
+      required: false
+    - label: 'Bonus for new customers (for example: 7.5 DKK for every first-time customer who orders with your code)'
+      name: bonus
+      widget: string
+      required: false
+    - label: 'How long orders count for the bonus (for example: 2 weeks)'
+      name: bonus_window
+      widget: string
+      required: false
+    - label: 'Referral reward for each person (for example: 1,400 kr)'
+      name: referral
+      widget: string
+      required: false
+    - label: 'Missions a friend must complete (for example: 8 missions)'
+      name: referral_missions
+      widget: string
+      required: false
+    - label: 'Day by which BAs ideally book the coming week (for example: Friday)'
+      name: book_by
+      widget: string
+      required: false
+    - label: 'How far ahead BAs can book (for example: 2 weeks)'
+      name: booking_window
+      widget: string
+      required: false
+    - label: 'Most missions a BA can do in a day (for example: 3 missions)'
+      name: max_per_day
+      widget: string
+      required: false
+    - label: 'How close to the pin BAs must be to check in (for example: 100 meters)'
+      name: check_in_distance
+      widget: string
+      required: false
+    - label: 'Longest wait in a quiet spot before moving (for example: 20 minutes)'
+      name: quiet_spot_wait
+      widget: string
+      required: false
+    - label: 'Who to tell when a mission is at risk right now (for example: your group chat or the app chat)'
+      name: urgent_contact
+      widget: string
+      required: false
+    - label: 'What to do out of hours or at weekends (for example: do your mission anyway, with a manual check-in in the app chat)'
+      name: out_of_hours
+      widget: string
+      required: false
+    - label: 'The results that are reviewed when they are zero (for example: 0 scans, 0 sign-ups or 0 first-time eaters)'
+      name: zero_metrics
+      widget: string
+      required: false
+  - label: Status
+    name: status
+    widget: select
+    options: *id005
+    default: approved
+    hint: Drafts are kept but never shown to BAs or the agent.
+  - label: Note
+    name: note
+    widget: text
+    required: false
+  identifier_field: name
+  description: The offer, bonus and code wording can differ by campaign. A campaign's amounts win over the country's.
+- name: countries
+  label: 7. Countries and their amounts
+  label_singular: country
+  folder: editor/content/countries
+  extension: json
+  format: json
+  create: true
+  slug: '{{code}}'
+  summary: '{{name}}'
+  fields:
+  - label: Country code (two letters)
+    name: code
+    widget: string
+    pattern:
+    - ^[a-z]{2}$
+    - two small letters, for example dk
+  - label: Name
+    name: name
+    widget: string
+  - label: Owner
+    name: owner
+    widget: string
+  - label: Backup
+    name: backup
+    widget: string
+  - label: Language
+    name: language
+    widget: string
+    default: English
+  - label: Time zone
+    name: time_zone
+    widget: string
+    hint: For example Europe/Copenhagen
+  - label: Clock
+    name: clock
+    widget: select
+    options:
+    - 12-hour
+    - 24-hour
+    default: 12-hour
+  - label: Theme
+    name: theme
+    widget: select
+    options:
+    - label: Oppizi (default)
+      value: oppizi
+    default: oppizi
+  - label: Blocks, in order
+    name: blocks
+    widget: list
+    hint: Urgent help, who to message and the answers are always shown.
+    field:
+      label: Block
+      name: block
+      widget: select
+      options:
+      - label: Notices
+        value: notices
+      - label: On a mission now
+        value: urgent
+      - label: Check-in help by time of day
+        value: check-in-help
+      - label: Pickup calendar
+        value: pickups
+      - label: Pay-day calculator
+        value: pay-day
+      - label: A zero is always reviewed
+        value: zero-reviewed
+      - label: Ready-to-send messages
+        value: ready-to-send
+      - label: Who to message
+        value: who-to-message
+      - label: All answers by topic
+        value: topics
+  - label: Campaign
+    name: campaign
+    widget: string
+    required: false
+  - label: Amounts and names
+    name: amounts
+    widget: object
+    collapsed: false
+    fields:
+    - label: 'Day new missions are posted (for example: Tuesday)'
+      name: posting_day
+      widget: string
+      required: false
+    - label: 'Who to tell about a pickup problem (for example: team leader)'
+      name: pickup_contact
+      widget: string
+      required: false
+    - label: 'Charge for a lost pack (for example: 500 DKK)'
+      name: lost_pack
+      widget: string
+      required: false
+    - label: 'Hours we answer the app chat (for example: Monday to Friday, 9:00 AM to 5:30 PM)'
+      name: office_hours
+      widget: string
+      required: false
+    - label: 'How early BAs can check in (for example: 20 minutes)'
+      name: check_in_opens
+      widget: string
+      required: false
+    - label: 'How late BAs can check in (for example: 30 minutes)'
+      name: check_in_closes
+      widget: string
+      required: false
+    - label: 'Length of one mission (for example: 3 hours)'
+      name: mission_length
+      widget: string
+      required: false
+    - label: 'Pay for one mission (for example: 450 DKK)'
+      name: pay_per_mission
+      widget: string
+      required: false
+    - label: 'Bonus for new customers (for example: 7.5 DKK for every first-time customer who orders with your code)'
+      name: bonus
+      widget: string
+      required: false
+    - label: 'How long orders count for the bonus (for example: 2 weeks)'
+      name: bonus_window
+      widget: string
+      required: false
+    - label: 'Referral reward for each person (for example: 1,400 kr)'
+      name: referral
+      widget: string
+      required: false
+    - label: 'Missions a friend must complete (for example: 8 missions)'
+      name: referral_missions
+      widget: string
+      required: false
+    - label: 'Day by which BAs ideally book the coming week (for example: Friday)'
+      name: book_by
+      widget: string
+      required: false
+    - label: 'How far ahead BAs can book (for example: 2 weeks)'
+      name: booking_window
+      widget: string
+      required: false
+    - label: 'Most missions a BA can do in a day (for example: 3 missions)'
+      name: max_per_day
+      widget: string
+      required: false
+    - label: 'How close to the pin BAs must be to check in (for example: 100 meters)'
+      name: check_in_distance
+      widget: string
+      required: false
+    - label: 'Longest wait in a quiet spot before moving (for example: 20 minutes)'
+      name: quiet_spot_wait
+      widget: string
+      required: false
+    - label: 'Who to tell when a mission is at risk right now (for example: your group chat or the app chat)'
+      name: urgent_contact
+      widget: string
+      required: false
+    - label: 'What to do out of hours or at weekends (for example: do your mission anyway, with a manual check-in in the app chat)'
+      name: out_of_hours
+      widget: string
+      required: false
+    - label: 'The results that are reviewed when they are zero (for example: 0 scans, 0 sign-ups or 0 first-time eaters)'
+      name: zero_metrics
+      widget: string
+      required: false
+  - label: App chat hours (for check-in help)
+    name: hours
+    widget: object
+    required: false
+    fields:
+    - label: Days
+      name: days
+      widget: select
+      multiple: true
+      options:
+      - Monday
+      - Tuesday
+      - Wednesday
+      - Thursday
+      - Friday
+      - Saturday
+      - Sunday
+    - label: From (12-hour)
+      name: start
+      widget: string
+    - label: To (12-hour)
+      name: end
+      widget: string
+    - label: What these are
+      name: what
+      widget: string
+      default: Oppizi app chat hours
+  - label: Pay rule (for the pay-day calculator)
+    name: pay
+    widget: object
+    required: false
+    fields:
+    - label: Mission week
+      name: week
+      widget: string
+      default: Monday to Sunday
+    - label: Pay day
+      name: pay_day
+      widget: select
+      options:
+      - Monday
+      - Tuesday
+      - Wednesday
+      - Thursday
+      - Friday
+    - label: Paid on the Nth pay day after the week
+      name: paid_after_weeks
+      widget: number
+      value_type: int
+    - label: Invoice day (before the pay day)
+      name: invoice_day
+      widget: string
+      required: false
+    - label: How to say it
+      name: how_to_say
+      widget: text
+  - label: Channels
+    name: channels
+    widget: object
+    required: false
+    fields:
+    - label: g
+      name: g
+      widget: string
+      default: city group chat
+    - label: tl
+      name: tl
+      widget: string
+      default: team leader
+    - label: app
+      name: app
+      widget: string
+      default: Oppizi app chat
+  - label: Who to message
+    name: contacts
+    widget: list
+    required: false
+    summary: '{{fields.group}}: {{fields.label}}'
+    fields:
+    - label: Group
+      name: group
+      widget: string
+    - label: Situation
+      name: label
+      widget: string
+    - label: Key
+      name: key
+      widget: string
+    - label: First
+      name: first
+      widget: select
+      multiple: true
+      options:
+      - g
+      - tl
+      - app
+    - label: Also
+      name: also
+      widget: select
+      multiple: true
+      options:
+      - g
+      - tl
+      - app
+      required: false
+    - label: Open point
+      name: note
+      widget: string
+      required: false
+  identifier_field: name
+  delete: false
+- name: cities
+  label: 8. Cities and pickups
+  label_singular: city
+  folder: editor/content/cities
+  extension: json
+  format: json
+  create: true
+  slug: '{{country}}-{{code}}'
+  summary: '{{name}}'
+  fields:
+  - *id010
+  - label: City link name
+    name: code
+    widget: string
+    pattern:
+    - ^[a-z0-9]+(-[a-z0-9]+)*$
+    - small letters and dashes
+  - label: Name
+    name: name
+    widget: string
+  - label: Other names (for the agent and search)
+    name: aliases
+    widget: list
+    required: false
+  - label: Owner
+    name: owner
+    widget: string
+    required: false
+  - label: Backup
+    name: backup
+    widget: string
+    required: false
+  - label: Campaign
+    name: campaign
+    widget: relation
+    collection: campaigns
+    search_fields:
+    - name
+    value_field: code
+    display_fields:
+    - name
+    required: false
+  - label: How pickups work
+    name: pickup_method
+    widget: select
+    options:
+    - label: Team leaders post times in their sheet
+      value: team-leader
+    - label: Fixed weekly times (below)
+      value: fixed
+    - label: To confirm
+      value: to-confirm
+  - label: Team leader pickup sheet (link)
+    name: pickup_sheet
+    widget: string
+    required: false
+    hint: The guide reads it on the server; the link isn't shown to BAs. The sheet must be viewable by anyone with the link.
+  - label: Fixed pickup times
+    name: pickups
+    widget: list
+    required: false
+    summary: '{{fields.day}}, {{fields.time}}'
+    fields:
+    - label: Day
+      name: day
+      widget: select
+      options:
+      - Monday
+      - Tuesday
+      - Wednesday
+      - Thursday
+      - Friday
+      - Saturday
+      - Sunday
+    - label: Time (12-hour, for example 3:00 to 4:00 PM)
+      name: time
+      widget: string
+    - label: Place
+      name: address
+      widget: string
+      required: false
+    - label: Note
+      name: note
+      widget: string
+      required: false
+  identifier_field: name
+  view_groups:
+  - label: Country
+    field: country
+- name: outgoing
+  label: 9. Outgoing messages (Notify)
+  label_singular: outgoing message
+  folder: editor/content/outgoing
+  extension: json
+  format: json
+  create: true
+  slug: '{{country}}-{{type}}'
+  summary: '{{country}} {{type}} · {{alert}} ({{status}})'
+  fields:
+  - *id010
+  - label: Type
+    name: type
+    widget: string
+    hint: O1 to O14, doc 09
+  - label: Alert
+    name: alert
+    widget: string
+  - label: Message
+    name: text
+    widget: text
+  - label: Opens in the guide
+    name: opens
+    widget: string
+    required: false
+  - label: Who sends it
+    name: sent_by
+    widget: select
+    options:
+    - label: The agent
+      value: agent
+    - label: A person
+      value: person
+  - *id009
+  - label: Open point
+    name: note
+    widget: string
+    required: false
+  identifier_field: type
+  description: Never shown on the website. The agent only sends approved messages marked "the agent".
+- name: questions
+  label: 10. Questions to answer
+  label_singular: question
+  folder: editor/content/questions
+  extension: json
+  format: json
+  create: false
+  slug: '{{country}}-{{slug}}'
+  summary: '{{country}} · {{count}} · {{nearest}}'
+  fields:
+  - *id010
+  - label: What BAs asked (cleaned of names and numbers)
+    name: examples
+    widget: list
+  - label: Times asked
+    name: count
+    widget: number
+    value_type: int
+  - label: Nearest answer
+    name: nearest
+    widget: string
+    required: false
+  - label: What to do
+    name: action
+    widget: select
+    options:
+    - new answer
+    - add words to an answer
+    - improve an answer
+    - not for the guide
+    required: false
+  - label: Done
+    name: done
+    widget: boolean
+    default: false
+  identifier_field: nearest
+  description: From the agent's hand-offs and searches with no answer, grouped weekly.
+- name: settings
+  label: 11. Settings
+  files:
+  - name: site
+    label: Website text and topics
+    file: editor/content/site.json
+    format: json
+    fields:
+    - label: Website text
+      name: text
+      widget: object
+      fields:
+      - label: Home title
+        name: home_title
+        widget: string
+      - label: Home intro
+        name: home_intro
+        widget: string
+      - label: Search hint
+        name: search_hint
+        widget: string
+      - label: Urgent title
+        name: urgent_title
+        widget: string
+      - label: Note title
+        name: note_title
+        widget: string
+      - label: Missing answer
+        name: missing_answer
+        widget: string
+      - label: No result
+        name: no_result
+        widget: string
+    - label: Topics
+      name: topics
+      widget: list
+      summary: '{{fields.no}} {{fields.name}}'
+      fields:
+      - label: Number
+        name: 'no'
+        widget: string
+      - label: Name
+        name: name
+        widget: string
+      - label: Under the name
+        name: sub
+        widget: string
+      - label: Link name
+        name: link
+        widget: string
+  - name: amounts
+    label: Amount names (the {curly} names)
+    file: editor/content/amounts.json
+    format: json
+    fields:
+    - label: Amounts
+      name: amounts
+      widget: list
+      summary: '{{fields.no}} {{fields.name}}'
+      fields:
+      - label: Number
+        name: 'no'
+        widget: string
+      - label: What it is
+        name: label
+        widget: string
+      - label: Name in curly brackets
+        name: name
+        widget: string
+        pattern:
+        - ^[a-z_0-9]+$
+        - small letters and underscores
+      - label: Example
+        name: example
+        widget: string
+  - name: wording
+    label: Wording rules
+    file: editor/content/wording-rules.json
+    format: json
+    fields:
+    - label: Note
+      name: note
+      widget: text
+    - label: Rules
+      name: rules
+      widget: list
+      summary: '{{fields.find}} ({{fields.level}})'
+      fields:
+      - label: Words to catch (separate with |)
+        name: find
+        widget: string
+      - label: Level
+        name: level
         widget: select
         options:
-          - {label: "Booking missions", value: "booking-missions"}
-          - {label: "Pickups and packs", value: "pickups-and-packs"}
-          - {label: "Checking in and out", value: "checking-in-and-out"}
-          - {label: "How to do a mission", value: "how-to-do-a-mission"}
-          - {label: "Help on the spot", value: "help-on-the-spot"}
-          - {label: "Pay and bonuses", value: "pay-and-bonuses"}
-          - {label: "Promotions and referrals", value: "promotions-and-referrals"}
-          - {label: "Your results", value: "your-results"}
-      - {label: "Question (how a BA would ask it)", name: question, widget: string}
-      - {label: "Every country needs this", name: needed_everywhere, widget: boolean, default: true, hint: "Off = optional. It only shows where a country writes its own version."}
-      - {label: "Short answer (first line, one sentence)", name: short, widget: text, required: false}
-      - {label: "Steps", name: steps, widget: list, required: false, field: {label: Step, name: step, widget: string}}
-      - {label: "Good to know", name: note, widget: text, required: false}
-      - {label: "Picture", name: picture, widget: image, required: false, hint: "A screenshot of the app step. Crop it to the part that matters."}
-      - {label: "Show under 'On a mission now'", name: urgent, widget: boolean, default: false}
-      - {label: "Ready-to-send message", name: ready_to_send, widget: text, required: false, hint: "Optional. What a BA can copy and send, for example to tell the team they are running late."}
-      - {label: "Who to contact", name: contact, widget: select, required: false, options: ["", "team leader", "app chat", "ops manager", "payroll"]}
-      - {label: "Other words BAs use", name: search_words, widget: string, required: false, hint: "Comma separated. Helps search and the chat agent find this answer."}
-      - {label: "Kind", name: type, widget: hidden, required: false}
-
-  - name: country-answers
-    label: "2. Country versions"
-    label_singular: "country version"
-    description: "Only where a country is genuinely different. Everything else uses the shared wording with your amounts."
-    folder: editor/content/country-answers
-    extension: json
-    format: json
-    create: true
-    slug: "{{country}}-{{answer}}"
-    identifier_field: answer
-    summary: "{{country}} · {{answer}}"
-    view_groups: [{label: Country, field: country}]
-    fields:
-      - {label: "Country", name: country, widget: relation, collection: countries, search_fields: [name, code], value_field: code, display_fields: [name]}
-      - {label: "Which answer", name: answer, widget: relation, collection: shared, search_fields: [question, id, no], value_field: id, display_fields: ["{{no}} {{question}}"]}
-      - {label: "Short answer", name: short, widget: text}
-      - {label: "Steps", name: steps, widget: list, required: false, field: {label: Step, name: step, widget: string}}
-      - {label: "Good to know", name: note, widget: text, required: false}
-      - {label: "Picture", name: picture, widget: image, required: false}
-      - {label: "Status", name: status, widget: select, options: [approved, draft], default: approved, hint: "Draft versions are kept but not shown."}
-
-  - name: city-changes
-    label: "3. City changes"
-    label_singular: "city change"
-    description: "Only for something that is different in one city, such as a pickup place or a local rule."
-    folder: editor/content/city-changes
-    extension: json
-    format: json
-    create: true
-    slug: "{{city}}-{{answer}}"
-    identifier_field: answer
-    summary: "{{city}} · {{answer}}"
-    fields:
-      - {label: "City", name: city, widget: relation, collection: cities, search_fields: [name, code], value_field: code, display_fields: [name]}
-      - {label: "Which answer", name: answer, widget: relation, collection: shared, search_fields: [question, id, no], value_field: id, display_fields: ["{{no}} {{question}}"]}
-      - {label: "Short answer", name: short, widget: text}
-      - {label: "Steps", name: steps, widget: list, required: false, field: {label: Step, name: step, widget: string}}
-      - {label: "Good to know", name: note, widget: text, required: false}
-      - {label: "Picture", name: picture, widget: image, required: false}
-      - {label: "Status", name: status, widget: select, options: [approved, draft], default: approved}
-
-  - name: countries
-    label: "4. Countries and their amounts"
-    label_singular: "country"
-    description: "New country? Add it here, fill in the amounts, and the report shows what is still missing."
-    folder: editor/content/countries
-    extension: json
-    format: json
-    create: true
-    delete: false
-    slug: "{{code}}"
-    identifier_field: name
-    fields:
-      - {label: "Country code (two letters)", name: code, widget: string, pattern: ['^[a-z]{2}$', "two small letters, for example dk"]}
-      - {label: "Name", name: name, widget: string}
-      - {label: "Owner", name: owner, widget: string}
-      - {label: "Backup", name: backup, widget: string}
-      - {label: "Language", name: language, widget: string, default: English}
-      - {label: "Time zone", name: time_zone, widget: string, hint: "For example Europe/Copenhagen"}
-      - {label: "Clock", name: clock, widget: select, options: ["12-hour", "24-hour"], default: "12-hour"}
-      - label: "Amounts and names"
-        name: amounts
-        widget: object
-        collapsed: false
-        fields:
-          - {label: "Day new missions are posted (for example: Tuesday)", name: "posting_day", widget: string, required: false}
-          - {label: "Who to tell about a pickup problem (for example: team leader)", name: "pickup_contact", widget: string, required: false}
-          - {label: "Charge for a lost pack (for example: 500 DKK)", name: "lost_pack", widget: string, required: false}
-          - {label: "Hours we answer the app chat (for example: Monday to Friday, 9:00 AM to 5:30 PM)", name: "office_hours", widget: string, required: false}
-          - {label: "How early BAs can check in (for example: 20 minutes)", name: "check_in_opens", widget: string, required: false}
-          - {label: "How late BAs can check in (for example: 30 minutes)", name: "check_in_closes", widget: string, required: false}
-          - {label: "Length of one mission (for example: 3 hours)", name: "mission_length", widget: string, required: false}
-          - {label: "Pay for one mission (for example: 450 DKK)", name: "pay_per_mission", widget: string, required: false}
-          - {label: "Bonus for new customers (for example: 7.5 DKK for every first-time customer who orders with your code)", name: "bonus", widget: string, required: false}
-          - {label: "How long orders count for the bonus (for example: 2 weeks)", name: "bonus_window", widget: string, required: false}
-          - {label: "Referral reward for each person (for example: 1,400 kr)", name: "referral", widget: string, required: false}
-          - {label: "Missions a friend must complete (for example: 8 missions)", name: "referral_missions", widget: string, required: false}
-
-  - name: cities
-    label: "5. Cities and pickups"
-    label_singular: "city"
-    folder: editor/content/cities
-    extension: json
-    format: json
-    create: true
-    slug: "{{country}}-{{code}}"
-    identifier_field: name
-    view_groups: [{label: Country, field: country}]
-    fields:
-      - {label: "Country", name: country, widget: relation, collection: countries, search_fields: [name], value_field: code, display_fields: [name]}
-      - {label: "City link name", name: code, widget: string, pattern: ['^[a-z0-9]+(-[a-z0-9]+)*$', "small letters and dashes, for example new-york"]}
-      - {label: "Name", name: name, widget: string}
-      - {label: "Owner", name: owner, widget: string, required: false}
-      - {label: "Backup", name: backup, widget: string, required: false}
-      - {label: "How pickups work", name: pickup_method, widget: select, options: [{label: "Team leaders post times in their sheet", value: team-leader}, {label: "Fixed weekly times (below)", value: fixed}, {label: "To confirm", value: to-confirm}]}
-      - {label: "Team leader pickup sheet (link)", name: pickup_sheet, widget: string, required: false, hint: "If set, the guide shows this week's pickups live from the sheet. The sheet must be viewable by anyone with the link."}
-      - label: "Fixed pickup times"
-        name: pickups
-        widget: list
-        required: false
-        summary: "{{fields.day}}, {{fields.time}}"
-        fields:
-          - {label: Day, name: day, widget: select, options: [Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday]}
-          - {label: "Time (12-hour, for example 3:00 to 4:00 PM)", name: time, widget: string}
-          - {label: Place, name: address, widget: string, required: false}
-          - {label: Note, name: note, widget: string, required: false}
-
-  - name: settings
-    label: "6. Website text and topics"
-    files:
-      - name: site
-        label: "Website text and topics"
-        file: editor/content/site.json
-        format: json
-        fields:
-          - label: "Website text"
-            name: text
-            widget: object
-            fields:
-              - {label: "Page title", name: home_title, widget: string}
-              - {label: "Intro line", name: home_intro, widget: string}
-              - {label: "Search hint", name: search_hint, widget: string}
-              - {label: "'On a mission now' heading", name: urgent_title, widget: string}
-              - {label: "'Good to know' heading", name: note_title, widget: string}
-              - {label: "When a city has no answer yet", name: missing_answer, widget: string}
-              - {label: "When search finds nothing", name: no_result, widget: string}
-          - label: "Topics"
-            name: topics
-            widget: list
-            summary: "{{fields.no}} {{fields.name}}"
-            fields:
-              - {label: Number, name: no, widget: string}
-              - {label: Name, name: name, widget: string}
-              - {label: "Under the name", name: sub, widget: string}
-              - {label: "Link name", name: link, widget: string}
-      - name: amounts
-        label: "Amount names (the {curly} names)"
-        file: editor/content/amounts.json
-        format: json
-        fields:
-          - label: "Amounts"
-            name: amounts
-            widget: list
-            summary: "{{fields.no}} {{fields.name}} ({{fields.label}})"
-            fields:
-              - {label: Number, name: no, widget: string}
-              - {label: "What it is", name: label, widget: string}
-              - {label: "Name in curly brackets", name: name, widget: string, pattern: ['^[a-z_0-9]+$', "small letters and underscores"]}
-              - {label: Example, name: example, widget: string}
+        - error
+        - warning
+      - label: Why
+        name: why
+        widget: string

@@ -1,0 +1,23 @@
+{
+  "no": "Q31",
+  "id": "no-missions",
+  "topic": "booking-missions",
+  "question": "I can't see any missions, or not the one I want",
+  "needed_everywhere": true,
+  "short": "Check your Availability in the app. You only see missions in the times you've marked as free.",
+  "steps": [
+    "All the missions may already be booked. New ones are posted every {posting_day}, for the coming week.",
+    "Want a time or place that isn't there? Ask your team leader or the app chat for the date, time and location, and we'll get it booked."
+  ],
+  "note": "",
+  "picture": "",
+  "urgent": false,
+  "type": "fill",
+  "contact": "",
+  "search_words": "",
+  "status": "draft",
+  "owner": "",
+  "last_checked": "",
+  "source": "Answer 1.1 and its older version \"Why can't I see any missions in the app?\"; ready-to-send message 'mission'",
+  "proposal_note": "About 11 of 122 Denmark chats"
+}

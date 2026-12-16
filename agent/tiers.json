@@ -1,0 +1,15 @@
+{
+  "note": "How far the agent goes on its own for each answer. From doc 09 (the 22 message types and the Send / Collect / Escalate tiers). Send: replies with the answer. Collect: replies with the answer, then asks for the missing details and logs a card for ops. Escalate: a holding reply only, a person handles it.",
+  "answers": {
+    "change-a-mission": ["I1", "Collect"], "check-in-times": ["I2", "Collect"], "cant-check-in": ["I3", "Collect"],
+    "how-to-check-in": ["I3", "Collect"], "check-out": ["I4", "Collect"], "move-spot": ["I5", "Send"],
+    "bad-weather": ["I6", "Collect"], "when-paid": ["I7", "Send"], "how-much": ["I8", "Collect"],
+    "bonuses": ["I9", "Collect"], "weekly-bonus": ["I9", "Collect"], "referrals": ["I10", "Send"],
+    "when-to-book": ["I11", "Send"], "with-a-friend": ["I12", "Collect"], "pickup-times": ["I13", "Send"],
+    "cant-make-pickup": ["I13", "Send"], "scan-packs": ["I14", "Collect"], "packs-and-jacket": ["I15", "Collect"],
+    "tax": ["I16", "Send"], "your-results": ["I19", "Send"], "what-counts": ["I19", "Send"], "how-checked": ["I19", "Send"],
+    "good-mission": ["I19", "Send"], "cant-log-in": ["I20", "Collect"], "the-offer": ["", "Send"], "hand-out": ["", "Send"],
+    "nobody-taking": ["", "Send"], "mission-length": ["", "Send"], "bank-details": ["I8", "Send"], "police-security": ["", "Collect"]
+  },
+  "default": "Send"
+}

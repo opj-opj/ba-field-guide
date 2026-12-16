@@ -1,0 +1,14 @@
+{
+  "country": "dk",
+  "key": "leaving",
+  "order": 14,
+  "title": "I'm leaving Oppizi",
+  "who": "Team leader",
+  "when": "",
+  "text": "Hi! I'm leaving Oppizi. When can I return my [number] packs and my jacket?",
+  "answers": [
+    "packs-and-jacket"
+  ],
+  "status": "approved",
+  "note": ""
+}

@@ -1,0 +1,15 @@
+# Who must approve a change before it can be published (with branch protection: "Require review from Code Owners").
+# Replace each owner with the real GitHub username or team when they are agreed (doc 12, decision 4).
+*                                   @opj-opj
+# Shared wording changes every country, so its global owner approves it
+/editor/content/shared/             @opj-opj
+# Each country's own files: its country owner
+/editor/content/countries/dk.json   @opj-opj
+/editor/content/country-answers/dk-* @opj-opj
+/editor/content/messages/dk-*       @opj-opj
+/editor/content/outgoing/dk-*       @opj-opj
+# The code, the checks and the agent: the tech team
+/editor/tools/                      @opj-opj
+/agent/                             @opj-opj
+/functions/                         @opj-opj
+/.github/                           @opj-opj

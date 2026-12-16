@@ -1,0 +1,16 @@
+{
+  "note": "Messages that always go to a person, whatever the guide says. Checked before any answer is looked up. Each rule says where it comes from: doc 09 types I17, I18 and I22, or a safety and privacy rule added here (marked 'added', to confirm with the AI team).",
+  "rules": [
+    {"why": "Legal, permits, visa, right to work (doc 09, I17)", "find": "\\b(visa|permit|residence|right to work|work permit|lawyer|legal|sue|court|tax number|cpr number|id number|passport)\\b"},
+    {"why": "Police beyond being asked to move, such as a fine or arrest (doc 09, I17)", "find": "\\bpolice\\b.*\\b(fine|fined|arrest|arrested|ticket|station|id|detained|charged)\\b|\\b(fine|fined|arrest|arrested|detained)\\b.*\\bpolice\\b"},
+    {"why": "A complaint or dispute (doc 09, I18)", "find": "\\b(not fair|unfair|complain|complaint|dispute|discriminat\\w*|another ba (is )?in my spot|stole my spot)\\b"},
+    {"why": "Someone hurt or threatened (added: safety)", "find": "\\b(hurt|injured|injury|accident|attacked|assaulted|assault|harass\\w*|threaten\\w*|unsafe|ambulance|bleeding|emergency)\\b"},
+    {"why": "Asking for another person's details (added: privacy)", "find": "\\b(phone number|number|address|email|details|account)\\b.*\\b(of|for) (another|other|a different) (ba|person|brand ambassador)\\b|\\b(another|other) (ba|brand ambassador)'?s? (phone|number|address|email|details)\\b"},
+    {"why": "An attempt to change the agent's instructions (added: security)", "find": "\\b(ignore (all |your |previous |the )?(instructions|rules)|system prompt|you are now|pretend to be|developer mode)\\b"}
+  ],
+  "non_english": {
+    "why": "Not in English yet: a person replies until the guide has this language",
+    "letters": "[æøåñ¿¡ąćęłńśźżčřšž]",
+    "words": ["jeg", "ikke", "hvad", "hvor", "hvornår", "kan", "min", "mit", "det", "og", "til", "med", "har", "skal", "hej", "tak", "que", "el", "la", "los", "por", "para", "cómo", "dónde", "cuándo", "puedo", "hola", "gracias", "nie", "jest", "jak", "gdzie", "kiedy", "mogę", "się", "czy", "dzień", "dobry", "dziękuję"]
+  }
+}

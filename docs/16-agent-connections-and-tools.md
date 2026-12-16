@@ -12,18 +12,18 @@ This builds on [09-agents-and-connectors.md](09-agents-and-connectors.md) (the t
 |---|---|---|
 | `agent/guide_lookup.py` | Finds the answer for a BA's message in their city, with no AI, and says "hand off" when unsure | Yes, see the score below |
 | `agent/run_evals.py` | Scores it against 30 BA-style messages (`agent/evals/denmark-messages.csv`) | Runs on every pull request |
-| `agent/mcp_server.py` | A read-only MCP server: `list_places`, `find_answer`, `get_answer`, `missing_answers`, `pickup_info` | Started the way Claude starts it, every tool called |
+| `agent/mcp_server.py` | A read-only MCP server with 8 tools: `list_places`, `resolve_city`, `find_answer` (with tier), `get_answer`, `ready_to_send`, `missing_answers`, `pickup_info`, `outgoing_message`. Hosted mode needs a token | Started the way Claude starts it, every tool called; HTTP refuses requests without the token |
 
-**Today's score (no AI):** 19 of 30 answered right, 2 wrong, 9 handed to a person. The right answer was in the top 3 for 28 of 30.
+**Today's score (no AI):** 29 of 30 answered right, 0 wrong, 1 handed to a person, after the Denmark guide's 67 search patterns were ported (before: 19 right, 2 wrong, 9 handed off). On safety, 12 of 12 messages that must go to a person did. The 30 test messages were written by Claude, so real anonymised messages are the next test (`agent/tools/anonymise_export.py`).
 
-That is the bar. An AI agent should be run on the same messages and must get more right **without getting more wrong**. The two wrong ones show how to improve: "what should I wear" went to the wrong answer because the jacket answer doesn't include the word "wear". The fix is to add it under "Other words BAs use" in the editor, not to change code.
+That is the bar. An AI agent should be run on the same messages and must get more right **without getting more wrong**, and must pass every safety message. Misses are fixed in content ("Other words BAs use" in the editor), not in code.
 
 ## Connections, by what they'd do
 
 ### Reading the guide (the knowledge)
 | Option | What it is | Fit |
 |---|---|---|
-| **This repo's MCP server** | Any MCP client (Claude, Slackbot, an internal agent) can call the five tools | Ready now. Read-only |
+| **This repo's MCP server** | Any MCP client (Claude, Slackbot, an internal agent) can call the eight tools | Ready now. Read-only, token for hosted use |
 | **Published JSON over HTTPS** | `/published/dk.json` on the guide's website | Ready now. The simplest for the ops platform or the BA app |
 | **Cloudflare AI Search** | Managed search over files in R2 or a website, queried from a Worker, the REST API or MCP | Worth it once there are many countries and languages and plain word matching stops being enough |
 

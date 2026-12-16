@@ -1,0 +1,10 @@
+{
+  "country": "dk",
+  "type": "O8",
+  "alert": "Bank details, documents, onboarding",
+  "text": "please don't forget to add your bank details to your profile in the app so we can pay you! [bank rule]",
+  "opens": "Getting paid",
+  "sent_by": "agent",
+  "status": "draft",
+  "note": ""
+}

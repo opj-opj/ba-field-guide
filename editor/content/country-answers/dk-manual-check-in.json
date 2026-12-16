@@ -1,0 +1,16 @@
+{
+  "country": "dk",
+  "answer": "manual-check-in",
+  "short": "Do your mission anyway, with a manual check-in. Send it in the Oppizi app chat, using the checklist.",
+  "steps": [
+    "Send a clear photo of your pack code and QR code, plus a short note on what went wrong.",
+    "Send your check-in selfie, wearing the jacket at your location.",
+    "Send the time you start: this is your check in.",
+    "Do your mission as normal, moving to the busiest spots.",
+    "Send the time you finish: this is your check out.",
+    "Send how many flyers you have left."
+  ],
+  "note": "",
+  "picture": "",
+  "status": "draft"
+}

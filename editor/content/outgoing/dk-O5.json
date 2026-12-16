@@ -1,0 +1,10 @@
+{
+  "country": "dk",
+  "type": "O5",
+  "alert": "Nothing booked this week or next",
+  "text": "hey [name]! do you need help booking your missions for [this / next] week? I see you haven't booked anything yet",
+  "opens": "Booking",
+  "sent_by": "agent",
+  "status": "draft",
+  "note": ""
+}

@@ -1,0 +1,13 @@
+{
+  "country": "dk",
+  "answer": "who-to-message",
+  "short": "First, search the guide. Most answers are already here.",
+  "steps": [
+    "Your city's group chat: pickups, check-in problems, questions during a mission, and heads-ups like a quiet spot or bad weather.",
+    "Your team leader: anything just about you, like changing a mission, running late or jackets.",
+    "Failing that, the Oppizi app chat. Manual check-ins and pay questions always go here."
+  ],
+  "note": "",
+  "picture": "",
+  "status": "draft"
+}

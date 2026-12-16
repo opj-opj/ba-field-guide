@@ -1,0 +1,14 @@
+{
+  "country": "dk",
+  "key": "cantmake",
+  "order": 1,
+  "title": "I need to move a mission",
+  "who": "Your team leader, then the Oppizi app chat",
+  "when": "As early as possible",
+  "text": "Hi! Change request: I can't make my mission on [day] at [time] at [location]. Could we move it to [new day] at [new time]? Thanks!",
+  "answers": [
+    "change-a-mission"
+  ],
+  "status": "approved",
+  "note": "Who to send it to is open: conflict C1 in doc 12."
+}

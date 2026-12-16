@@ -37,5 +37,10 @@
       "note": ""
     }
   ],
-  "country": "dk"
+  "country": "dk",
+  "aliases": [
+    "Ålborg",
+    "Alborg"
+  ],
+  "campaign": "dk-uber-eats"
 }

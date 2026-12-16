@@ -1,0 +1,14 @@
+{
+  "country": "dk",
+  "key": "checkin",
+  "order": 9,
+  "title": "I still can't check in",
+  "who": "Group chat or the Oppizi app chat",
+  "when": "Monday to Friday, in app chat hours",
+  "text": "Hi! I can't check in to my mission at [location]. I've scanned my pack in the Pickup tab and restarted the app. My pack code is [code].",
+  "answers": [
+    "cant-check-in"
+  ],
+  "status": "approved",
+  "note": ""
+}

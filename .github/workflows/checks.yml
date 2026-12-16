@@ -1,34 +1,45 @@
 # Runs on every proposed change (each editor save is a pull request) and on every merge.
-# A red cross on a pull request means the change would break the guide; it can't be published until fixed.
+# A red cross on a pull request means the change would break the guide: it can't be published until fixed.
+# Nothing here writes to main, so it works with branch protection turned on.
 name: Guide checks
 on:
   pull_request:
   push:
     branches: [main]
 permissions:
-  contents: write
+  contents: read
 jobs:
-  check:
+  content:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 0}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - uses: actions/setup-node@v4
+        with: {node-version: '20'}
+      - name: Content checks (links, amounts, contacts, wording, 12-hour times, blocks)
+        run: python3 editor/tools/publish.py --check --base origin/${{ github.base_ref || 'main' }}
+      - name: The checks refuse bad changes
+        run: python3 editor/tools/test_publish.py
+      - name: Team leader pickup sheet reader
+        run: node editor/tools/test_pickups.js
+      - name: Pickup proxy and feedback functions
+        run: python3 editor/tools/publish.py && python3 editor/tools/build_site.py && node editor/tools/test_functions.mjs
+      - name: Agent, safety hand-offs and the MCP server
+        run: |
+          pip install mcp uvicorn
+          python3 agent/run_evals.py
+          python3 agent/test_agent.py
+          python3 agent/test_mcp.py
+  website:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
-      - uses: actions/setup-node@v4
-        with: {node-version: '20'}
-      - name: Content checks (ids, amounts, contacts, links)
-        run: python3 editor/tools/publish.py --check
-      - name: The checks refuse bad changes
-        run: python3 editor/tools/test_publish.py
-      - name: Team leader pickup sheet reader
-        run: node editor/tools/test_pickups.js
-      - name: Answer finder against the test messages
-        run: python3 agent/run_evals.py
-      - name: Record what was published (main only)
-        if: github.event_name == 'push'
+      - name: Build the site and check it in a browser
         run: |
-          python3 editor/tools/publish.py
-          git config user.name "guide-bot"
-          git config user.email "guide-bot@users.noreply.github.com"
-          git add editor/published
-          git diff --cached --quiet || (git commit -m "Published: $(date -u +%Y-%m-%d)" && git push)
+          pip install playwright pyyaml && python3 -m playwright install --with-deps chromium
+          python3 editor/tools/publish.py && python3 editor/tools/build_site.py
+          python3 editor/tools/test_site.py

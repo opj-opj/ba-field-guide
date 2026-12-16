@@ -1,0 +1,14 @@
+{
+  "country": "dk",
+  "key": "manual-checkin",
+  "order": 17,
+  "title": "Weekend or out of hours: I can't check in and no one is answering",
+  "who": "Oppizi app chat",
+  "when": "Weekends and outside app chat hours",
+  "text": "Manual check-in: I couldn't check in to my mission at [location] on [date], outside app chat hours. What went wrong: [short note]. I started at [time]. Photos of my pack code, QR code and my check-in selfie are below. I'll send my finish time and flyers left when I'm done.",
+  "answers": [
+    "cant-check-in"
+  ],
+  "status": "approved",
+  "note": ""
+}

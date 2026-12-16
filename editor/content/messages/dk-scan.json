@@ -1,0 +1,14 @@
+{
+  "country": "dk",
+  "key": "scan",
+  "order": 8,
+  "title": "My packs still won't scan",
+  "who": "Oppizi app chat",
+  "when": "After trying with your team leader",
+  "text": "Hi! My packs won't scan, even with my team leader's help. Here's a photo of each pack I collected.",
+  "answers": [
+    "scan-packs"
+  ],
+  "status": "approved",
+  "note": ""
+}

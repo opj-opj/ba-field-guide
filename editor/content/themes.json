@@ -1,0 +1,20 @@
+{
+  "themes": [
+    {
+      "id": "oppizi",
+      "name": "Oppizi (default)",
+      "colours": {
+        "brand": "#EF2B55",
+        "brand_dark": "#C9203F",
+        "ink": "#121527",
+        "heading": "#172E58",
+        "muted": "#5C647A",
+        "background": "#F6F8FB",
+        "soft": "#F0F0FF",
+        "soft_border": "#E2E2FC",
+        "divider": "#DAE6FF"
+      }
+    }
+  ],
+  "note": "Approved themes only. Taken from the AI team preview. Add a theme here, and it goes through the same approval as content."
+}

@@ -1,0 +1,23 @@
+{
+  "no": "Q35",
+  "id": "invoice-bonuses",
+  "topic": "pay-and-bonuses",
+  "question": "My invoice shows fewer bonuses than the app. Am I missing money?",
+  "needed_everywhere": true,
+  "short": "You're not missing money. Each payment only covers what's inside its pay window, and the rest comes with a later payment.",
+  "steps": [
+    "Orders count for {bonus_window} after a mission, so one mission's bonus can come over more than one pay day.",
+    "Still doesn't add up? Message us in the app chat with the week, and we'll check it for you."
+  ],
+  "note": "",
+  "picture": "",
+  "urgent": false,
+  "type": "fill",
+  "contact": "",
+  "search_words": "",
+  "status": "draft",
+  "owner": "",
+  "last_checked": "",
+  "source": "Answer 6.3, and the ready-to-send message invoice",
+  "proposal_note": "About 15 Denmark chats"
+}

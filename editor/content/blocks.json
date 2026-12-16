@@ -1,0 +1,67 @@
+{
+  "blocks": [
+    {
+      "id": "notices",
+      "name": "Notices",
+      "does": "Time-limited messages at the top, such as holiday pickups. They disappear on their end date.",
+      "needs": "Notices",
+      "locked": false
+    },
+    {
+      "id": "urgent",
+      "name": "On a mission now",
+      "does": "The answers BAs need in the moment, first on every page.",
+      "needs": "Answers marked urgent",
+      "locked": true
+    },
+    {
+      "id": "check-in-help",
+      "name": "Check-in help by time of day",
+      "does": "Shows what to do if you can't check in right now: the app chat in its hours, the manual check-in steps outside them.",
+      "needs": "Hours, time zone, the check-in messages",
+      "locked": false
+    },
+    {
+      "id": "pickups",
+      "name": "Pickup calendar",
+      "does": "This week's pickups, live from the team leader's sheet, or the fixed weekly times.",
+      "needs": "A pickup sheet or fixed times per city",
+      "locked": false
+    },
+    {
+      "id": "pay-day",
+      "name": "Pay-day calculator",
+      "does": "Pick the day of a mission and see the invoice day and the pay day.",
+      "needs": "The pay rule",
+      "locked": false
+    },
+    {
+      "id": "zero-reviewed",
+      "name": "A zero is always reviewed",
+      "does": "A clear strip that every mission is checked, and a zero is reviewed.",
+      "needs": "The results that count ({zero_metrics})",
+      "locked": false
+    },
+    {
+      "id": "ready-to-send",
+      "name": "Ready-to-send messages",
+      "does": "Messages a BA can copy and send, each with who to send it to and when.",
+      "needs": "Messages",
+      "locked": false
+    },
+    {
+      "id": "who-to-message",
+      "name": "Who to message",
+      "does": "For each situation, who to contact first.",
+      "needs": "Contacts",
+      "locked": true
+    },
+    {
+      "id": "topics",
+      "name": "All answers by topic",
+      "does": "Every answer, grouped by topic.",
+      "needs": "Answers",
+      "locked": true
+    }
+  ]
+}

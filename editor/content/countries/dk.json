@@ -18,6 +18,257 @@
     "bonus": "7.5 DKK for every first-time customer who orders with your code",
     "bonus_window": "2 weeks",
     "referral": "1,400 kr",
-    "referral_missions": "8 missions"
-  }
+    "referral_missions": "8 missions",
+    "book_by": "Friday",
+    "booking_window": "2 weeks",
+    "max_per_day": "3 missions",
+    "check_in_distance": "100 meters",
+    "quiet_spot_wait": "20 minutes",
+    "urgent_contact": "your group chat or the app chat",
+    "out_of_hours": "do your mission anyway, with a manual check-in in the app chat",
+    "zero_metrics": "0 scans, 0 sign-ups or 0 first-time eaters"
+  },
+  "channels": {
+    "g": "city group chat",
+    "tl": "team leader",
+    "app": "Oppizi app chat"
+  },
+  "contacts": [
+    {
+      "group": "Before your mission",
+      "label": "Any question: search the guide first, then",
+      "key": "_any",
+      "first": [
+        "app"
+      ],
+      "also": [],
+      "note": ""
+    },
+    {
+      "group": "Before your mission",
+      "label": "None of the pickup times work",
+      "key": "pickup",
+      "first": [
+        "tl"
+      ],
+      "also": [],
+      "note": ""
+    },
+    {
+      "group": "Before your mission",
+      "label": "Jackets",
+      "key": "_jacket",
+      "first": [
+        "tl"
+      ],
+      "also": [],
+      "note": ""
+    },
+    {
+      "group": "Before your mission",
+      "label": "Moving a mission",
+      "key": "cantmake",
+      "first": [
+        "app"
+      ],
+      "also": [],
+      "note": "Open: conflict C1 in doc 12."
+    },
+    {
+      "group": "Before your mission",
+      "label": "Unwell and can't do a mission",
+      "key": "sick",
+      "first": [
+        "app"
+      ],
+      "also": [],
+      "note": "Open: conflict C1 in doc 12."
+    },
+    {
+      "group": "Before your mission",
+      "label": "Can't log in to the app",
+      "key": "login",
+      "first": [
+        "tl"
+      ],
+      "also": [],
+      "note": ""
+    },
+    {
+      "group": "Before your mission",
+      "label": "Packs won't scan",
+      "key": "scan",
+      "first": [
+        "app"
+      ],
+      "also": [
+        "tl"
+      ],
+      "note": ""
+    },
+    {
+      "group": "On your mission",
+      "label": "Running late today",
+      "key": "_late",
+      "first": [
+        "app"
+      ],
+      "also": [],
+      "note": ""
+    },
+    {
+      "group": "On your mission",
+      "label": "Can't check in",
+      "key": "checkin",
+      "first": [
+        "app"
+      ],
+      "also": [
+        "tl"
+      ],
+      "note": ""
+    },
+    {
+      "group": "On your mission",
+      "label": "Weekend: can't check in, no one answering",
+      "key": "_manual",
+      "first": [
+        "app"
+      ],
+      "also": [],
+      "note": ""
+    },
+    {
+      "group": "On your mission",
+      "label": "No one at your spot: moving",
+      "key": "moving",
+      "first": [
+        "g"
+      ],
+      "also": [],
+      "note": ""
+    },
+    {
+      "group": "On your mission",
+      "label": "The weather has turned bad",
+      "key": "weather",
+      "first": [
+        "g"
+      ],
+      "also": [],
+      "note": ""
+    },
+    {
+      "group": "On your mission",
+      "label": "Police or security came over",
+      "key": "police",
+      "first": [
+        "tl"
+      ],
+      "also": [],
+      "note": ""
+    },
+    {
+      "group": "After, or any time",
+      "label": "Forgot to check out, or phone died",
+      "key": "checkout",
+      "first": [
+        "app"
+      ],
+      "also": [],
+      "note": "Open: conflict C1 in doc 12."
+    },
+    {
+      "group": "After, or any time",
+      "label": "Payment or invoice question",
+      "key": "invoice",
+      "first": [
+        "app"
+      ],
+      "also": [],
+      "note": ""
+    },
+    {
+      "group": "After, or any time",
+      "label": "Feedback about a mission",
+      "key": "_feedback",
+      "first": [
+        "app"
+      ],
+      "also": [],
+      "note": ""
+    },
+    {
+      "group": "After, or any time",
+      "label": "SU paperwork",
+      "key": "su",
+      "first": [
+        "app"
+      ],
+      "also": [],
+      "note": ""
+    },
+    {
+      "group": "After, or any time",
+      "label": "Leaving Oppizi",
+      "key": "leaving",
+      "first": [
+        "tl"
+      ],
+      "also": [],
+      "note": ""
+    },
+    {
+      "group": "After, or any time",
+      "label": "A great spot to suggest",
+      "key": "suggest",
+      "first": [
+        "app"
+      ],
+      "also": [],
+      "note": "Open: conflict C1 in doc 12."
+    },
+    {
+      "group": "After, or any time",
+      "label": "Something for the whole city team",
+      "key": "_city",
+      "first": [
+        "g"
+      ],
+      "also": [],
+      "note": ""
+    }
+  ],
+  "hours": {
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "start": "9:00 AM",
+    "end": "5:30 PM",
+    "what": "Oppizi app chat hours"
+  },
+  "pay": {
+    "week": "Monday to Sunday",
+    "pay_day": "Friday",
+    "paid_after_weeks": 2,
+    "invoice_day": "Wednesday",
+    "how_to_say": "On a Friday, two weeks after the week of your missions. Your invoice is in the app the Wednesday before."
+  },
+  "blocks": [
+    "notices",
+    "urgent",
+    "check-in-help",
+    "pickups",
+    "pay-day",
+    "zero-reviewed",
+    "ready-to-send",
+    "who-to-message",
+    "topics"
+  ],
+  "theme": "oppizi",
+  "campaign": ""
 }

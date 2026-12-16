@@ -1,0 +1,10 @@
+{
+  "country": "dk",
+  "type": "O14",
+  "alert": "One mission flagged",
+  "text": "hey [name]! I was looking at your mission on [day] at [location]: [what was flagged]. was everything okay?",
+  "opens": "Handing out",
+  "sent_by": "person",
+  "status": "draft",
+  "note": ""
+}

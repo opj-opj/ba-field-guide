@@ -1,0 +1,14 @@
+{
+  "country": "dk",
+  "key": "checkout",
+  "order": 12,
+  "title": "I forgot to check out, or my phone died",
+  "who": "Your team leader, then the Oppizi app chat",
+  "when": "As soon as possible",
+  "text": "Hi! I couldn't check out of my mission on [day] at [location]. I finished at [time].",
+  "answers": [
+    "check-out"
+  ],
+  "status": "approved",
+  "note": "Who to send it to is open: conflict C1 in doc 12."
+}

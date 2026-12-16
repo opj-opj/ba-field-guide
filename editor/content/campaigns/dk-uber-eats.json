@@ -1,0 +1,17 @@
+{
+  "code": "dk-uber-eats",
+  "name": "Uber Eats, Denmark",
+  "client": "Uber Eats",
+  "country": "dk",
+  "cities": [
+    "copenhagen",
+    "aarhus",
+    "odense",
+    "aalborg"
+  ],
+  "start": "",
+  "end": "",
+  "amounts": {},
+  "status": "approved",
+  "note": "Amounts set here override the country's for every city in the campaign. Empty for now, so nothing changes: Denmark's offer and bonus amounts stay on the country until a second campaign needs different ones."
+}

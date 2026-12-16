@@ -1,0 +1,14 @@
+{
+  "country": "dk",
+  "key": "moving",
+  "order": 16,
+  "title": "I'm moving from a quiet spot",
+  "who": "Group chat",
+  "when": "No need to wait for a reply",
+  "text": "It's quiet here, moving to [place].",
+  "answers": [
+    "move-spot"
+  ],
+  "status": "approved",
+  "note": ""
+}

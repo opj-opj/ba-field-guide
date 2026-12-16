@@ -1,0 +1,10 @@
+{
+  "country": "dk",
+  "type": "O2",
+  "alert": "Missed mission, nothing heard from the BA",
+  "text": "hey [name]! I saw you missed your mission on [day] at [time] at [location]. all good? when can I move it to?",
+  "opens": "Move a mission",
+  "sent_by": "agent",
+  "status": "draft",
+  "note": ""
+}

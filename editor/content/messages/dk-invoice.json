@@ -1,0 +1,15 @@
+{
+  "country": "dk",
+  "key": "invoice",
+  "order": 13,
+  "title": "My invoice still doesn't add up",
+  "who": "Oppizi app chat",
+  "when": "",
+  "text": "Hi! Could you check my invoice for the week of [date]? [What looks wrong].",
+  "answers": [
+    "bonuses",
+    "when-paid"
+  ],
+  "status": "approved",
+  "note": ""
+}
