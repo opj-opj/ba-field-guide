@@ -136,13 +136,21 @@ def main(check_only=False):
     if check_only:
         print('\nChecks passed.'); return 0
     os.makedirs(OUT, exist_ok=True)
+    changed = []
     for cc, data in published.items():
-        json.dump(data, open(os.path.join(OUT, f'{cc}.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-    json.dump({'published_at': now, 'countries': {cc: {'name': d['country']['name'], 'cities': list(d['cities'])} for cc, d in published.items()}},
-              open(os.path.join(OUT, 'index.json'), 'w'), indent=1)
+        path = os.path.join(OUT, f'{cc}.json')
+        if os.path.exists(path):   # only rewrite when the content really changed, so the date means something
+            old = json.load(open(path, encoding='utf-8'))
+            if dict(old, published_at=None) == dict(json.loads(json.dumps(data)), published_at=None):
+                continue
+        json.dump(data, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        changed.append(cc)
+    if changed or not os.path.exists(os.path.join(OUT, 'index.json')):
+        json.dump({'published_at': now, 'countries': {cc: {'name': d['country']['name'], 'cities': list(d['cities'])} for cc, d in published.items()}},
+                  open(os.path.join(OUT, 'index.json'), 'w'), indent=1)
+        open(os.path.join(OUT, 'report.md'), 'w').write('# Publish report\n\n' + now + '\n\n' + '\n'.join('- ' + l for l in report) + '\n')
     json.dump(sorted(set(ids) | set(json.load(open(lock_p)) if os.path.exists(lock_p) else [])), open(lock_p, 'w'), indent=1)
-    open(os.path.join(OUT, 'report.md'), 'w').write('# Publish report\n\n' + now + '\n\n' + '\n'.join('- ' + l for l in report) + '\n')
-    print(f'\nPublished {len(published)} countries to {OUT}')
+    print(f'\nPublished. Changed: {", ".join(changed) if changed else "nothing (already up to date)"}')
     return 0
 
 if __name__ == '__main__':

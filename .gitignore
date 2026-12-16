@@ -6,3 +6,5 @@ src/site-poc/
 src/ba-field-guide.html
 src/ba-field-guide-preview.html
 .DS_Store
+editor/site/
+node_modules/
