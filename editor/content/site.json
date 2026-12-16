@@ -1,0 +1,61 @@
+{
+  "text": {
+    "home_title": "How can we help?",
+    "home_intro": "Answers for your city, from booking a mission to getting paid.",
+    "search_hint": "Search, for example: late",
+    "urgent_title": "On a mission now",
+    "note_title": "Good to know",
+    "missing_answer": "We don't have this answer for your city yet. Ask in the app chat and the team will help.",
+    "no_result": "No answer for that yet. Try another word, or ask in the app chat."
+  },
+  "topics": [
+    {
+      "no": "T1",
+      "name": "Booking missions",
+      "sub": "When to book, changing a mission",
+      "link": "booking-missions"
+    },
+    {
+      "no": "T2",
+      "name": "Pickups and packs",
+      "sub": "Where to collect, scanning packs",
+      "link": "pickups-and-packs"
+    },
+    {
+      "no": "T3",
+      "name": "Checking in and out",
+      "sub": "Steps, times, problems",
+      "link": "checking-in-and-out"
+    },
+    {
+      "no": "T4",
+      "name": "How to do a mission",
+      "sub": "The offer and handing out",
+      "link": "how-to-do-a-mission"
+    },
+    {
+      "no": "T5",
+      "name": "Help on the spot",
+      "sub": "Quiet spot, weather, security",
+      "link": "help-on-the-spot"
+    },
+    {
+      "no": "T6",
+      "name": "Pay and bonuses",
+      "sub": "Pay days, bank, tax",
+      "link": "pay-and-bonuses"
+    },
+    {
+      "no": "T7",
+      "name": "Promotions and referrals",
+      "sub": "Extra ways to earn",
+      "link": "promotions-and-referrals"
+    },
+    {
+      "no": "T8",
+      "name": "Your results",
+      "sub": "What counts, how it's checked",
+      "link": "your-results"
+    }
+  ]
+}

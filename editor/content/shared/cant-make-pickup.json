@@ -1,0 +1,18 @@
+{
+  "no": "Q7",
+  "id": "cant-make-pickup",
+  "topic": "pickups-and-packs",
+  "question": "None of the pickup times work for me",
+  "needed_everywhere": true,
+  "short": "Check every pickup on your city's schedule first, and plan your week around one.",
+  "steps": [
+    "Still can't make any? Tell your {pickup_contact} as early as you can, before your missions."
+  ],
+  "note": "",
+  "picture": "",
+  "urgent": false,
+  "type": "fill",
+  "ready_to_send": "",
+  "contact": "",
+  "search_words": ""
+}

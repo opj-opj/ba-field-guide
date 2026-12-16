@@ -1,0 +1,76 @@
+{
+  "amounts": [
+    {
+      "no": "A1",
+      "label": "Day new missions are posted",
+      "name": "posting_day",
+      "example": "Tuesday"
+    },
+    {
+      "no": "A2",
+      "label": "Who to tell about a pickup problem",
+      "name": "pickup_contact",
+      "example": "team leader"
+    },
+    {
+      "no": "A3",
+      "label": "Charge for a lost pack",
+      "name": "lost_pack",
+      "example": "500 DKK"
+    },
+    {
+      "no": "A4",
+      "label": "Hours we answer the app chat",
+      "name": "office_hours",
+      "example": "Monday to Friday, 9:00 AM to 5:30 PM"
+    },
+    {
+      "no": "A5",
+      "label": "How early BAs can check in",
+      "name": "check_in_opens",
+      "example": "20 minutes"
+    },
+    {
+      "no": "A6",
+      "label": "How late BAs can check in",
+      "name": "check_in_closes",
+      "example": "30 minutes"
+    },
+    {
+      "no": "A7",
+      "label": "Length of one mission",
+      "name": "mission_length",
+      "example": "3 hours"
+    },
+    {
+      "no": "A8",
+      "label": "Pay for one mission",
+      "name": "pay_per_mission",
+      "example": "450 DKK"
+    },
+    {
+      "no": "A9",
+      "label": "Bonus for new customers",
+      "name": "bonus",
+      "example": "7.5 DKK for every first-time customer who orders with your code"
+    },
+    {
+      "no": "A10",
+      "label": "How long orders count for the bonus",
+      "name": "bonus_window",
+      "example": "2 weeks"
+    },
+    {
+      "no": "A11",
+      "label": "Referral reward for each person",
+      "name": "referral",
+      "example": "1,400 kr"
+    },
+    {
+      "no": "A12",
+      "label": "Missions a friend must complete",
+      "name": "referral_missions",
+      "example": "8 missions"
+    }
+  ]
+}

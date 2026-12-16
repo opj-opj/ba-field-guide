@@ -1,0 +1,11 @@
+{
+  "country": "dk",
+  "answer": "bank-details",
+  "short": "Add your bank details in My Profile before your first pay day.",
+  "steps": [
+    "Any EU bank account works. It doesn't have to be Danish."
+  ],
+  "note": "",
+  "picture": "",
+  "status": "approved"
+}

@@ -1,0 +1,19 @@
+{
+  "no": "Q12",
+  "id": "check-out",
+  "topic": "checking-in-and-out",
+  "question": "When and how do I check out?",
+  "needed_everywhere": true,
+  "short": "When your pack is empty, or at the end of your mission time, whichever comes first.",
+  "steps": [
+    "Tap Check out and enter how many flyers you have left.",
+    "Give any leftovers to your team leader at your next pickup."
+  ],
+  "note": "",
+  "picture": "",
+  "urgent": false,
+  "type": "shared",
+  "ready_to_send": "",
+  "contact": "",
+  "search_words": ""
+}

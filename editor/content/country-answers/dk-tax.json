@@ -1,0 +1,11 @@
+{
+  "country": "dk",
+  "answer": "tax",
+  "short": "You report your income to SKAT yourself.",
+  "steps": [
+    "You're freelance, and you're paid the gross amount."
+  ],
+  "note": "",
+  "picture": "",
+  "status": "approved"
+}

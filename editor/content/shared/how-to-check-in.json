@@ -1,0 +1,20 @@
+{
+  "no": "Q9",
+  "id": "how-to-check-in",
+  "topic": "checking-in-and-out",
+  "question": "How do I check in?",
+  "needed_everywhere": true,
+  "short": "Be at your pin, then tap Check in and follow the steps.",
+  "steps": [
+    "Take a photo of the whole, unopened pack.",
+    "Take a clear photo of the code, then pick the matching code.",
+    "Take a selfie in your campaign jacket."
+  ],
+  "note": "",
+  "picture": "",
+  "urgent": false,
+  "type": "shared",
+  "ready_to_send": "",
+  "contact": "",
+  "search_words": ""
+}

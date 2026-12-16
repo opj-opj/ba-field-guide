@@ -1,0 +1,18 @@
+{
+  "no": "Q2",
+  "id": "with-a-friend",
+  "topic": "booking-missions",
+  "question": "Can I do missions with a friend?",
+  "needed_everywhere": true,
+  "short": "Yes. Message us in the app chat with the date, time, location and your friend's name.",
+  "steps": [
+    "You each do your own mission, so your results count for you and theirs for them."
+  ],
+  "note": "",
+  "picture": "",
+  "urgent": false,
+  "type": "shared",
+  "ready_to_send": "",
+  "contact": "",
+  "search_words": ""
+}

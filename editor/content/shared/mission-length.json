@@ -1,0 +1,18 @@
+{
+  "no": "Q16",
+  "id": "mission-length",
+  "topic": "how-to-do-a-mission",
+  "question": "How long is a mission?",
+  "needed_everywhere": true,
+  "short": "{mission_length}, or until your whole pack is handed out, whichever comes first.",
+  "steps": [
+    "Your time starts when you check in."
+  ],
+  "note": "",
+  "picture": "",
+  "urgent": false,
+  "type": "fill",
+  "ready_to_send": "",
+  "contact": "",
+  "search_words": ""
+}

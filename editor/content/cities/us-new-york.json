@@ -1,0 +1,10 @@
+{
+  "code": "new-york",
+  "name": "New York",
+  "owner": "Name here",
+  "backup": "Name here",
+  "pickup_method": "to-confirm",
+  "pickup_sheet": "",
+  "pickups": [],
+  "country": "us"
+}

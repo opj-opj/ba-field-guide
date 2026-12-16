@@ -1,0 +1,19 @@
+{
+  "no": "Q1",
+  "id": "when-to-book",
+  "topic": "booking-missions",
+  "question": "When can I book, and how many missions?",
+  "needed_everywhere": true,
+  "short": "Missions are posted every {posting_day}, for the coming week.",
+  "steps": [
+    "Book as far ahead as you can. The more you book, the more you earn.",
+    "Booking for today or tomorrow is fine if you already have enough packs."
+  ],
+  "note": "",
+  "picture": "",
+  "urgent": false,
+  "type": "fill",
+  "ready_to_send": "",
+  "contact": "",
+  "search_words": ""
+}

@@ -1,0 +1,13 @@
+{
+  "country": "dk",
+  "answer": "change-a-mission",
+  "short": "Send a change request as early as you can, with the new day and time you'd like.",
+  "steps": [
+    "Before the day: ask to move it, not cancel it. You're paid per completed mission.",
+    "On the day: message us before your start time.",
+    "More than 30 minutes late and the mission is cancelled."
+  ],
+  "note": "",
+  "picture": "",
+  "status": "approved"
+}

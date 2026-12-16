@@ -1,0 +1,19 @@
+{
+  "no": "Q18",
+  "id": "what-counts",
+  "topic": "help-on-the-spot",
+  "question": "What does every mission need, to count?",
+  "needed_everywhere": true,
+  "short": "Hand out for the whole mission, moving with the flow of people.",
+  "steps": [
+    "Keep your jacket on, and the app open with location on.",
+    "Stay on public ground. At a station, stand outside."
+  ],
+  "note": "",
+  "picture": "",
+  "urgent": false,
+  "type": "shared",
+  "ready_to_send": "",
+  "contact": "",
+  "search_words": ""
+}

@@ -1,0 +1,41 @@
+{
+  "code": "aalborg",
+  "name": "Aalborg",
+  "owner": "Name here",
+  "backup": "Name here",
+  "pickup_method": "team-leader",
+  "pickup_sheet": "https://docs.google.com/spreadsheets/d/15QWUHNdvsVFJ524wS2F-Bj127xmQGk9LRhwyyAHssxk/edit",
+  "pickups": [
+    {
+      "day": "Monday",
+      "time": "3:00 to 4:00 PM",
+      "address": "",
+      "note": ""
+    },
+    {
+      "day": "Tuesday",
+      "time": "3:00 to 4:00 PM",
+      "address": "",
+      "note": ""
+    },
+    {
+      "day": "Wednesday",
+      "time": "3:00 to 4:00 PM",
+      "address": "",
+      "note": ""
+    },
+    {
+      "day": "Thursday",
+      "time": "3:00 to 4:00 PM",
+      "address": "",
+      "note": ""
+    },
+    {
+      "day": "Friday",
+      "time": "6:00 to 7:00 PM",
+      "address": "",
+      "note": ""
+    }
+  ],
+  "country": "dk"
+}

@@ -1,0 +1,20 @@
+{
+  "no": "Q17",
+  "id": "move-spot",
+  "topic": "help-on-the-spot",
+  "question": "My spot is empty. Can I move?",
+  "needed_everywhere": true,
+  "short": "Yes, move.",
+  "steps": [
+    "Never wait more than 20 minutes.",
+    "Post “It's quiet here, moving to ___” in the group chat and go. No need to wait for a reply.",
+    "Stay nearby, somewhere you know is busy."
+  ],
+  "note": "",
+  "picture": "",
+  "urgent": true,
+  "type": "shared",
+  "ready_to_send": "",
+  "contact": "",
+  "search_words": ""
+}

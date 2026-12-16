@@ -1,0 +1,18 @@
+{
+  "no": "Q23",
+  "id": "bonuses",
+  "topic": "pay-and-bonuses",
+  "question": "How do bonuses work?",
+  "needed_everywhere": true,
+  "short": "{bonus}.",
+  "steps": [
+    "Orders count for {bonus_window} after your mission."
+  ],
+  "note": "",
+  "picture": "",
+  "urgent": false,
+  "type": "fill",
+  "ready_to_send": "",
+  "contact": "",
+  "search_words": ""
+}

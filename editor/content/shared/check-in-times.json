@@ -1,0 +1,19 @@
+{
+  "no": "Q11",
+  "id": "check-in-times",
+  "topic": "checking-in-and-out",
+  "question": "When can I check in, and what if I'm running late?",
+  "needed_everywhere": true,
+  "short": "From {check_in_opens} before your start time to {check_in_closes} after.",
+  "steps": [
+    "Any later and the mission is cancelled.",
+    "Running late? Tell your team leader straight away and ask to move your start time."
+  ],
+  "note": "",
+  "picture": "",
+  "urgent": true,
+  "type": "fill",
+  "ready_to_send": "",
+  "contact": "",
+  "search_words": ""
+}

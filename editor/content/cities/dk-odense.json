@@ -1,0 +1,10 @@
+{
+  "code": "odense",
+  "name": "Odense",
+  "owner": "Name here",
+  "backup": "Name here",
+  "pickup_method": "team-leader",
+  "pickup_sheet": "",
+  "pickups": [],
+  "country": "dk"
+}

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>BA Field Guide editor</title>
+</head>
+<body>
+  <!-- Decap CMS: the editor for ops managers. The fields and sections are set in config.yml next to this file. -->
+  <script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
+  <script>
+    // Preview pane: show an answer the way a BA reads it (short line first, then steps, then "Good to know").
+    CMS.registerPreviewStyle('/admin/preview.css');
+    var h = window.h || React.createElement;
+    var Answer = createClass({
+      render: function () {
+        var e = this.props.entry, steps = (e.getIn(['data', 'steps']) || []).toJS ? e.getIn(['data', 'steps']).toJS() : [];
+        var q = e.getIn(['data', 'question']) || ('Version of: ' + (e.getIn(['data', 'answer']) || ''));
+        var note = e.getIn(['data', 'note']);
+        return h('div', {className: 'card'},
+          h('p', {className: 'q'}, q),
+          h('p', {className: 'one'}, e.getIn(['data', 'short']) || 'No short answer yet'),
+          steps.length ? h('ul', {}, steps.map(function (s, i) { return h('li', {key: i}, s); })) : null,
+          note ? h('div', {className: 'good'}, h('strong', {}, 'Good to know'), note) : null,
+          h('p', {className: 'hint'}, 'Curly-bracket names like {posting_day} are filled in per country when published.'));
+      }
+    });
+    ['shared', 'country-answers', 'city-changes'].forEach(function (c) { CMS.registerPreviewTemplate(c, Answer); });
+  </script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "city": "new-york",
+  "answer": "move-spot",
+  "short": "Ask your team lead before you move. (Example wording, for New York to confirm)",
+  "steps": [
+    "They'll approve a new spot inside the same area.",
+    "Stay where you are until they reply."
+  ],
+  "note": "",
+  "picture": "",
+  "status": "approved"
+}

@@ -1,0 +1,12 @@
+{
+  "country": "dk",
+  "answer": "when-paid",
+  "short": "On a Friday, two weeks after the week of your missions.",
+  "steps": [
+    "Missions from Monday to Sunday are paid together.",
+    "Your invoice shows in the app on the Wednesday before."
+  ],
+  "note": "",
+  "picture": "",
+  "status": "approved"
+}

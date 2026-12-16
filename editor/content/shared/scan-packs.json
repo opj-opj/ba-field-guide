@@ -1,0 +1,20 @@
+{
+  "no": "Q6",
+  "id": "scan-packs",
+  "topic": "pickups-and-packs",
+  "question": "How do I scan my packs into the app?",
+  "needed_everywhere": true,
+  "short": "Scan each pack as soon as you get it.",
+  "steps": [
+    "Open the menu and tap Pickup.",
+    "Scan the QR code on the pack, with your phone right up close.",
+    "Do it once for every pack. If a pack isn't scanned, you can't check in with it."
+  ],
+  "note": "",
+  "picture": "",
+  "urgent": false,
+  "type": "shared",
+  "ready_to_send": "",
+  "contact": "",
+  "search_words": ""
+}

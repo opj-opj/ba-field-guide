@@ -1,0 +1,23 @@
+{
+  "code": "dk",
+  "name": "Denmark",
+  "owner": "Name here",
+  "backup": "Name here",
+  "language": "English",
+  "time_zone": "Europe/Copenhagen",
+  "clock": "12-hour",
+  "amounts": {
+    "posting_day": "Tuesday",
+    "pickup_contact": "team leader",
+    "lost_pack": "500 DKK",
+    "office_hours": "Monday to Friday, 9:00 AM to 5:30 PM",
+    "check_in_opens": "20 minutes",
+    "check_in_closes": "30 minutes",
+    "mission_length": "3 hours",
+    "pay_per_mission": "450 DKK",
+    "bonus": "7.5 DKK for every first-time customer who orders with your code",
+    "bonus_window": "2 weeks",
+    "referral": "1,400 kr",
+    "referral_missions": "8 missions"
+  }
+}

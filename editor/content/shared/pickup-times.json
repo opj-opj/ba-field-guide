@@ -1,0 +1,19 @@
+{
+  "no": "Q5",
+  "id": "pickup-times",
+  "topic": "pickups-and-packs",
+  "question": "When and where are the pickups in my city?",
+  "needed_everywhere": true,
+  "short": "{pickup_times}.",
+  "steps": [
+    "Book your missions first, then come any time in the hour.",
+    "Give the pickup notice in the group chat a thumbs up if you're coming."
+  ],
+  "note": "",
+  "picture": "",
+  "urgent": false,
+  "type": "fill",
+  "ready_to_send": "",
+  "contact": "",
+  "search_words": ""
+}

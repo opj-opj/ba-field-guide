@@ -1,0 +1,23 @@
+{
+  "code": "copenhagen",
+  "name": "Copenhagen",
+  "owner": "Name here",
+  "backup": "Name here",
+  "pickup_method": "team-leader",
+  "pickup_sheet": "https://docs.google.com/spreadsheets/d/1voqYBObakPX0c25Tdsor9Iip5ZZmi0ziNB7Ax4k1bVE/edit",
+  "pickups": [
+    {
+      "day": "Tuesday",
+      "time": "3:00 to 4:00 PM",
+      "address": "",
+      "note": "sample time"
+    },
+    {
+      "day": "Thursday",
+      "time": "3:00 to 4:00 PM",
+      "address": "",
+      "note": "sample time"
+    }
+  ],
+  "country": "dk"
+}

@@ -1,0 +1,19 @@
+{
+  "no": "Q20",
+  "id": "police-security",
+  "topic": "help-on-the-spot",
+  "question": "The police or a security guard came over",
+  "needed_everywhere": true,
+  "short": "Stay calm, be respectful, and move.",
+  "steps": [
+    "It usually means you've walked onto private land by mistake.",
+    "Never argue. Not sure what to do? Call your team leader."
+  ],
+  "note": "",
+  "picture": "",
+  "urgent": false,
+  "type": "shared",
+  "ready_to_send": "",
+  "contact": "",
+  "search_words": ""
+}

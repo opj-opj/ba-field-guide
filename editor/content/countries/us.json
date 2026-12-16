@@ -1,0 +1,10 @@
+{
+  "code": "us",
+  "name": "United States",
+  "owner": "Name here",
+  "backup": "Name here",
+  "language": "English",
+  "time_zone": "America/New_York",
+  "clock": "12-hour",
+  "amounts": {}
+}

@@ -1,0 +1,423 @@
+{
+ "country": {
+  "code": "us",
+  "name": "United States",
+  "language": "English",
+  "time_zone": "America/New_York",
+  "clock": "12-hour"
+ },
+ "published_at": "2026-12-16T10:48:14+00:00",
+ "topics": [
+  {
+   "no": "T1",
+   "name": "Booking missions",
+   "sub": "When to book, changing a mission",
+   "link": "booking-missions"
+  },
+  {
+   "no": "T2",
+   "name": "Pickups and packs",
+   "sub": "Where to collect, scanning packs",
+   "link": "pickups-and-packs"
+  },
+  {
+   "no": "T3",
+   "name": "Checking in and out",
+   "sub": "Steps, times, problems",
+   "link": "checking-in-and-out"
+  },
+  {
+   "no": "T4",
+   "name": "How to do a mission",
+   "sub": "The offer and handing out",
+   "link": "how-to-do-a-mission"
+  },
+  {
+   "no": "T5",
+   "name": "Help on the spot",
+   "sub": "Quiet spot, weather, security",
+   "link": "help-on-the-spot"
+  },
+  {
+   "no": "T6",
+   "name": "Pay and bonuses",
+   "sub": "Pay days, bank, tax",
+   "link": "pay-and-bonuses"
+  },
+  {
+   "no": "T7",
+   "name": "Promotions and referrals",
+   "sub": "Extra ways to earn",
+   "link": "promotions-and-referrals"
+  },
+  {
+   "no": "T8",
+   "name": "Your results",
+   "sub": "What counts, how it's checked",
+   "link": "your-results"
+  }
+ ],
+ "text": {
+  "home_title": "How can we help?",
+  "home_intro": "Answers for your city, from booking a mission to getting paid.",
+  "search_hint": "Search, for example: late",
+  "urgent_title": "On a mission now",
+  "note_title": "Good to know",
+  "missing_answer": "We don't have this answer for your city yet. Ask in the app chat and the team will help.",
+  "no_result": "No answer for that yet. Try another word, or ask in the app chat."
+ },
+ "cities": {
+  "new-york": {
+   "name": "New York",
+   "pickup_method": "to-confirm",
+   "pickup_sheet": "",
+   "pickups": [],
+   "ready": 13,
+   "total": 29,
+   "missing": [
+    {
+     "no": "Q1",
+     "id": "when-to-book",
+     "why": "amounts to fill in: posting_day"
+    },
+    {
+     "no": "Q3",
+     "id": "change-a-mission",
+     "why": "not written yet for this country"
+    },
+    {
+     "no": "Q5",
+     "id": "pickup-times",
+     "why": "amounts to fill in: pickup_times"
+    },
+    {
+     "no": "Q7",
+     "id": "cant-make-pickup",
+     "why": "amounts to fill in: pickup_contact"
+    },
+    {
+     "no": "Q8",
+     "id": "packs-and-jacket",
+     "why": "amounts to fill in: lost_pack"
+    },
+    {
+     "no": "Q10",
+     "id": "cant-check-in",
+     "why": "amounts to fill in: office_hours"
+    },
+    {
+     "no": "Q11",
+     "id": "check-in-times",
+     "why": "amounts to fill in: check_in_closes, check_in_opens"
+    },
+    {
+     "no": "Q13",
+     "id": "the-offer",
+     "why": "not written yet for this country"
+    },
+    {
+     "no": "Q16",
+     "id": "mission-length",
+     "why": "amounts to fill in: mission_length"
+    },
+    {
+     "no": "Q19",
+     "id": "bad-weather",
+     "why": "not written yet for this country"
+    },
+    {
+     "no": "Q21",
+     "id": "when-paid",
+     "why": "not written yet for this country"
+    },
+    {
+     "no": "Q22",
+     "id": "how-much",
+     "why": "amounts to fill in: bonus, pay_per_mission"
+    },
+    {
+     "no": "Q23",
+     "id": "bonuses",
+     "why": "amounts to fill in: bonus, bonus_window"
+    },
+    {
+     "no": "Q24",
+     "id": "bank-details",
+     "why": "not written yet for this country"
+    },
+    {
+     "no": "Q25",
+     "id": "tax",
+     "why": "not written yet for this country"
+    },
+    {
+     "no": "Q27",
+     "id": "referrals",
+     "why": "amounts to fill in: referral, referral_missions"
+    }
+   ],
+   "answers": [
+    {
+     "id": "with-a-friend",
+     "no": "Q2",
+     "topic": "booking-missions",
+     "question": "Can I do missions with a friend?",
+     "short": "Yes. Message us in the app chat with the date, time, location and your friend's name.",
+     "steps": [
+      "You each do your own mission, so your results count for you and theirs for them."
+     ],
+     "note": "",
+     "picture": "",
+     "urgent": false,
+     "source": "shared",
+     "ready_to_send": "",
+     "contact": "",
+     "search_words": "",
+     "link": "/us/new-york/with-a-friend",
+     "marks": []
+    },
+    {
+     "id": "cant-log-in",
+     "no": "Q4",
+     "topic": "booking-missions",
+     "question": "I can't log in to the app",
+     "short": "Try these in order, logging in again after each one.",
+     "steps": [
+      "Check your email and password, or tap Forgot Password.",
+      "Switch to a different network.",
+      "Update the app, then restart your phone.",
+      "Still stuck? Message your team leader."
+     ],
+     "note": "",
+     "picture": "",
+     "urgent": false,
+     "source": "shared",
+     "ready_to_send": "",
+     "contact": "",
+     "search_words": "",
+     "link": "/us/new-york/cant-log-in",
+     "marks": []
+    },
+    {
+     "id": "scan-packs",
+     "no": "Q6",
+     "topic": "pickups-and-packs",
+     "question": "How do I scan my packs into the app?",
+     "short": "Scan each pack as soon as you get it.",
+     "steps": [
+      "Open the menu and tap Pickup.",
+      "Scan the QR code on the pack, with your phone right up close.",
+      "Do it once for every pack. If a pack isn't scanned, you can't check in with it."
+     ],
+     "note": "",
+     "picture": "",
+     "urgent": false,
+     "source": "shared",
+     "ready_to_send": "",
+     "contact": "",
+     "search_words": "",
+     "link": "/us/new-york/scan-packs",
+     "marks": []
+    },
+    {
+     "id": "how-to-check-in",
+     "no": "Q9",
+     "topic": "checking-in-and-out",
+     "question": "How do I check in?",
+     "short": "Be at your pin, then tap Check in and follow the steps.",
+     "steps": [
+      "Take a photo of the whole, unopened pack.",
+      "Take a clear photo of the code, then pick the matching code.",
+      "Take a selfie in your campaign jacket."
+     ],
+     "note": "",
+     "picture": "",
+     "urgent": false,
+     "source": "shared",
+     "ready_to_send": "",
+     "contact": "",
+     "search_words": "",
+     "link": "/us/new-york/how-to-check-in",
+     "marks": []
+    },
+    {
+     "id": "check-out",
+     "no": "Q12",
+     "topic": "checking-in-and-out",
+     "question": "When and how do I check out?",
+     "short": "When your pack is empty, or at the end of your mission time, whichever comes first.",
+     "steps": [
+      "Tap Check out and enter how many flyers you have left.",
+      "Give any leftovers to your team leader at your next pickup."
+     ],
+     "note": "",
+     "picture": "",
+     "urgent": false,
+     "source": "shared",
+     "ready_to_send": "",
+     "contact": "",
+     "search_words": "",
+     "link": "/us/new-york/check-out",
+     "marks": []
+    },
+    {
+     "id": "hand-out",
+     "no": "Q14",
+     "topic": "how-to-do-a-mission",
+     "question": "How do I hand out flyers properly?",
+     "short": "Every person gets eye contact, the offer, and a flyer in their hand.",
+     "steps": [
+      "Smile first, then say the offer before they reach you.",
+      "Extend your arm fully, flyer face up.",
+      "Be persistent, never pushy."
+     ],
+     "note": "",
+     "picture": "",
+     "urgent": false,
+     "source": "shared",
+     "ready_to_send": "",
+     "contact": "",
+     "search_words": "",
+     "link": "/us/new-york/hand-out",
+     "marks": []
+    },
+    {
+     "id": "nobody-taking",
+     "no": "Q15",
+     "topic": "how-to-do-a-mission",
+     "question": "Nobody is taking flyers",
+     "short": "Stay positive and keep going. Numbers often dip while you look for a better spot.",
+     "steps": [
+      "Move to where the people are, then carry on as normal."
+     ],
+     "note": "",
+     "picture": "",
+     "urgent": false,
+     "source": "shared",
+     "ready_to_send": "",
+     "contact": "",
+     "search_words": "",
+     "link": "/us/new-york/nobody-taking",
+     "marks": []
+    },
+    {
+     "id": "move-spot",
+     "no": "Q17",
+     "topic": "help-on-the-spot",
+     "question": "My spot is empty. Can I move?",
+     "short": "Ask your team lead before you move. (Example wording, for New York to confirm)",
+     "steps": [
+      "They'll approve a new spot inside the same area.",
+      "Stay where you are until they reply."
+     ],
+     "note": "",
+     "picture": "",
+     "urgent": true,
+     "source": "city",
+     "ready_to_send": "",
+     "contact": "",
+     "search_words": "",
+     "link": "/us/new-york/move-spot",
+     "marks": []
+    },
+    {
+     "id": "what-counts",
+     "no": "Q18",
+     "topic": "help-on-the-spot",
+     "question": "What does every mission need, to count?",
+     "short": "Hand out for the whole mission, moving with the flow of people.",
+     "steps": [
+      "Keep your jacket on, and the app open with location on.",
+      "Stay on public ground. At a station, stand outside."
+     ],
+     "note": "",
+     "picture": "",
+     "urgent": false,
+     "source": "shared",
+     "ready_to_send": "",
+     "contact": "",
+     "search_words": "",
+     "link": "/us/new-york/what-counts",
+     "marks": []
+    },
+    {
+     "id": "police-security",
+     "no": "Q20",
+     "topic": "help-on-the-spot",
+     "question": "The police or a security guard came over",
+     "short": "Stay calm, be respectful, and move.",
+     "steps": [
+      "It usually means you've walked onto private land by mistake.",
+      "Never argue. Not sure what to do? Call your team leader."
+     ],
+     "note": "",
+     "picture": "",
+     "urgent": false,
+     "source": "shared",
+     "ready_to_send": "",
+     "contact": "",
+     "search_words": "",
+     "link": "/us/new-york/police-security",
+     "marks": []
+    },
+    {
+     "id": "your-results",
+     "no": "Q28",
+     "topic": "your-results",
+     "question": "What results count, and where do I see mine?",
+     "short": "Three results count on every mission: scans, sign-ups and first orders.",
+     "steps": [
+      "You can see scans and sign-ups in the app during your mission."
+     ],
+     "note": "",
+     "picture": "",
+     "urgent": false,
+     "source": "shared",
+     "ready_to_send": "",
+     "contact": "",
+     "search_words": "",
+     "link": "/us/new-york/your-results",
+     "marks": []
+    },
+    {
+     "id": "good-mission",
+     "no": "Q29",
+     "topic": "your-results",
+     "question": "What does a good mission look like?",
+     "short": "Your whole pack handed out, person to person, with the offer every time.",
+     "steps": [
+      "You keep moving with the flow of people."
+     ],
+     "note": "",
+     "picture": "",
+     "urgent": false,
+     "source": "shared",
+     "ready_to_send": "",
+     "contact": "",
+     "search_words": "",
+     "link": "/us/new-york/good-mission",
+     "marks": []
+    },
+    {
+     "id": "how-checked",
+     "no": "Q30",
+     "topic": "your-results",
+     "question": "How are missions checked?",
+     "short": "Every mission is recorded in the app and compared with other missions automatically.",
+     "steps": [
+      "That's why location stays on the whole time."
+     ],
+     "note": "",
+     "picture": "",
+     "urgent": false,
+     "source": "shared",
+     "ready_to_send": "",
+     "contact": "",
+     "search_words": "",
+     "link": "/us/new-york/how-checked",
+     "marks": []
+    }
+   ]
+  }
+ }
+}

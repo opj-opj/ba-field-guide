@@ -1,0 +1,19 @@
+{
+  "no": "Q8",
+  "id": "packs-and-jacket",
+  "topic": "pickups-and-packs",
+  "question": "How do I look after my packs and jacket?",
+  "needed_everywhere": true,
+  "short": "One new, unopened pack per mission. Keep them somewhere safe until then.",
+  "steps": [
+    "Never reuse leftover flyers on another mission.",
+    "A lost pack costs {lost_pack}."
+  ],
+  "note": "",
+  "picture": "",
+  "urgent": false,
+  "type": "fill",
+  "ready_to_send": "",
+  "contact": "",
+  "search_words": ""
+}

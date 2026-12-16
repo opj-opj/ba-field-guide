@@ -1,0 +1,207 @@
+# The BA Field Guide editor (Decap CMS). Ops managers edit here; nothing goes live without approval.
+# How it works: every save is a proposed change (a pull request). Draft > In review > Ready. Publishing a
+# "Ready" change runs the checks (editor/tools/publish.py) and rebuilds the site.
+# Run it on your laptop with no login:  npx decap-server  (in the repo), then open /admin on the preview.
+
+backend:
+  name: github
+  repo: opj-opj/ba-field-guide        # change when the repo moves to Oppizi's GitHub
+  branch: main
+  # base_url: https://<your-auth-worker>.workers.dev   # sign-in helper for Cloudflare (see docs/15)
+local_backend: true
+publish_mode: editorial_workflow       # Draft > In review > Ready: the approval step
+media_folder: editor/content/media
+public_folder: /media
+slug: {encoding: ascii, clean_accents: true, sanitize_replacement: "-"}
+
+collections:
+  - name: shared
+    label: "1. Shared wording (every country)"
+    label_singular: "answer"
+    description: "The answer every country starts from. Use {posting_day}, {pickup_contact}, {lost_pack}, {office_hours}, {check_in_opens}, {check_in_closes}, {mission_length}, {pay_per_mission}, {bonus}, {bonus_window}, {referral}, {referral_missions} where a country's own amount goes. Only the global owner approves changes here."
+    folder: editor/content/shared
+    extension: json
+    format: json
+    create: true
+    delete: false
+    slug: "{{id}}"
+    identifier_field: id
+    summary: "{{no}} · {{question}}"
+    sortable_fields: [no, question, topic]
+    view_groups: [{label: Topic, field: topic}]
+    fields:
+      - {label: "Number", name: no, widget: string, hint: "Q1, Q2... Never reuse a number."}
+      - {label: "Link name", name: id, widget: string, pattern: ['^[a-z0-9]+(-[a-z0-9]+)*$', "small letters, numbers and dashes"], hint: "Part of the web link. Never change it once published; old links would break."}
+      - label: "Topic"
+        name: topic
+        widget: select
+        options:
+          - {label: "Booking missions", value: "booking-missions"}
+          - {label: "Pickups and packs", value: "pickups-and-packs"}
+          - {label: "Checking in and out", value: "checking-in-and-out"}
+          - {label: "How to do a mission", value: "how-to-do-a-mission"}
+          - {label: "Help on the spot", value: "help-on-the-spot"}
+          - {label: "Pay and bonuses", value: "pay-and-bonuses"}
+          - {label: "Promotions and referrals", value: "promotions-and-referrals"}
+          - {label: "Your results", value: "your-results"}
+      - {label: "Question (how a BA would ask it)", name: question, widget: string}
+      - {label: "Every country needs this", name: needed_everywhere, widget: boolean, default: true, hint: "Off = optional. It only shows where a country writes its own version."}
+      - {label: "Short answer (first line, one sentence)", name: short, widget: text, required: false}
+      - {label: "Steps", name: steps, widget: list, required: false, field: {label: Step, name: step, widget: string}}
+      - {label: "Good to know", name: note, widget: text, required: false}
+      - {label: "Picture", name: picture, widget: image, required: false, hint: "A screenshot of the app step. Crop it to the part that matters."}
+      - {label: "Show under 'On a mission now'", name: urgent, widget: boolean, default: false}
+      - {label: "Ready-to-send message", name: ready_to_send, widget: text, required: false, hint: "Optional. What a BA can copy and send, for example to tell the team they are running late."}
+      - {label: "Who to contact", name: contact, widget: select, required: false, options: ["", "team leader", "app chat", "ops manager", "payroll"]}
+      - {label: "Other words BAs use", name: search_words, widget: string, required: false, hint: "Comma separated. Helps search and the chat agent find this answer."}
+      - {label: "Kind", name: type, widget: hidden, required: false}
+
+  - name: country-answers
+    label: "2. Country versions"
+    label_singular: "country version"
+    description: "Only where a country is genuinely different. Everything else uses the shared wording with your amounts."
+    folder: editor/content/country-answers
+    extension: json
+    format: json
+    create: true
+    slug: "{{country}}-{{answer}}"
+    identifier_field: answer
+    summary: "{{country}} · {{answer}}"
+    view_groups: [{label: Country, field: country}]
+    fields:
+      - {label: "Country", name: country, widget: relation, collection: countries, search_fields: [name, code], value_field: code, display_fields: [name]}
+      - {label: "Which answer", name: answer, widget: relation, collection: shared, search_fields: [question, id, no], value_field: id, display_fields: ["{{no}} {{question}}"]}
+      - {label: "Short answer", name: short, widget: text}
+      - {label: "Steps", name: steps, widget: list, required: false, field: {label: Step, name: step, widget: string}}
+      - {label: "Good to know", name: note, widget: text, required: false}
+      - {label: "Picture", name: picture, widget: image, required: false}
+      - {label: "Status", name: status, widget: select, options: [approved, draft], default: approved, hint: "Draft versions are kept but not shown."}
+
+  - name: city-changes
+    label: "3. City changes"
+    label_singular: "city change"
+    description: "Only for something that is different in one city, such as a pickup place or a local rule."
+    folder: editor/content/city-changes
+    extension: json
+    format: json
+    create: true
+    slug: "{{city}}-{{answer}}"
+    identifier_field: answer
+    summary: "{{city}} · {{answer}}"
+    fields:
+      - {label: "City", name: city, widget: relation, collection: cities, search_fields: [name, code], value_field: code, display_fields: [name]}
+      - {label: "Which answer", name: answer, widget: relation, collection: shared, search_fields: [question, id, no], value_field: id, display_fields: ["{{no}} {{question}}"]}
+      - {label: "Short answer", name: short, widget: text}
+      - {label: "Steps", name: steps, widget: list, required: false, field: {label: Step, name: step, widget: string}}
+      - {label: "Good to know", name: note, widget: text, required: false}
+      - {label: "Picture", name: picture, widget: image, required: false}
+      - {label: "Status", name: status, widget: select, options: [approved, draft], default: approved}
+
+  - name: countries
+    label: "4. Countries and their amounts"
+    label_singular: "country"
+    description: "New country? Add it here, fill in the amounts, and the report shows what is still missing."
+    folder: editor/content/countries
+    extension: json
+    format: json
+    create: true
+    delete: false
+    slug: "{{code}}"
+    identifier_field: name
+    fields:
+      - {label: "Country code (two letters)", name: code, widget: string, pattern: ['^[a-z]{2}$', "two small letters, for example dk"]}
+      - {label: "Name", name: name, widget: string}
+      - {label: "Owner", name: owner, widget: string}
+      - {label: "Backup", name: backup, widget: string}
+      - {label: "Language", name: language, widget: string, default: English}
+      - {label: "Time zone", name: time_zone, widget: string, hint: "For example Europe/Copenhagen"}
+      - {label: "Clock", name: clock, widget: select, options: ["12-hour", "24-hour"], default: "12-hour"}
+      - label: "Amounts and names"
+        name: amounts
+        widget: object
+        collapsed: false
+        fields:
+          - {label: "Day new missions are posted (for example: Tuesday)", name: "posting_day", widget: string, required: false}
+          - {label: "Who to tell about a pickup problem (for example: team leader)", name: "pickup_contact", widget: string, required: false}
+          - {label: "Charge for a lost pack (for example: 500 DKK)", name: "lost_pack", widget: string, required: false}
+          - {label: "Hours we answer the app chat (for example: Monday to Friday, 9:00 AM to 5:30 PM)", name: "office_hours", widget: string, required: false}
+          - {label: "How early BAs can check in (for example: 20 minutes)", name: "check_in_opens", widget: string, required: false}
+          - {label: "How late BAs can check in (for example: 30 minutes)", name: "check_in_closes", widget: string, required: false}
+          - {label: "Length of one mission (for example: 3 hours)", name: "mission_length", widget: string, required: false}
+          - {label: "Pay for one mission (for example: 450 DKK)", name: "pay_per_mission", widget: string, required: false}
+          - {label: "Bonus for new customers (for example: 7.5 DKK for every first-time customer who orders with your code)", name: "bonus", widget: string, required: false}
+          - {label: "How long orders count for the bonus (for example: 2 weeks)", name: "bonus_window", widget: string, required: false}
+          - {label: "Referral reward for each person (for example: 1,400 kr)", name: "referral", widget: string, required: false}
+          - {label: "Missions a friend must complete (for example: 8 missions)", name: "referral_missions", widget: string, required: false}
+
+  - name: cities
+    label: "5. Cities and pickups"
+    label_singular: "city"
+    folder: editor/content/cities
+    extension: json
+    format: json
+    create: true
+    slug: "{{country}}-{{code}}"
+    identifier_field: name
+    view_groups: [{label: Country, field: country}]
+    fields:
+      - {label: "Country", name: country, widget: relation, collection: countries, search_fields: [name], value_field: code, display_fields: [name]}
+      - {label: "City link name", name: code, widget: string, pattern: ['^[a-z0-9]+(-[a-z0-9]+)*$', "small letters and dashes, for example new-york"]}
+      - {label: "Name", name: name, widget: string}
+      - {label: "Owner", name: owner, widget: string, required: false}
+      - {label: "Backup", name: backup, widget: string, required: false}
+      - {label: "How pickups work", name: pickup_method, widget: select, options: [{label: "Team leaders post times in their sheet", value: team-leader}, {label: "Fixed weekly times (below)", value: fixed}, {label: "To confirm", value: to-confirm}]}
+      - {label: "Team leader pickup sheet (link)", name: pickup_sheet, widget: string, required: false, hint: "If set, the guide shows this week's pickups live from the sheet. The sheet must be viewable by anyone with the link."}
+      - label: "Fixed pickup times"
+        name: pickups
+        widget: list
+        required: false
+        summary: "{{fields.day}}, {{fields.time}}"
+        fields:
+          - {label: Day, name: day, widget: select, options: [Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday]}
+          - {label: "Time (12-hour, for example 3:00 to 4:00 PM)", name: time, widget: string}
+          - {label: Place, name: address, widget: string, required: false}
+          - {label: Note, name: note, widget: string, required: false}
+
+  - name: settings
+    label: "6. Website text and topics"
+    files:
+      - name: site
+        label: "Website text and topics"
+        file: editor/content/site.json
+        format: json
+        fields:
+          - label: "Website text"
+            name: text
+            widget: object
+            fields:
+              - {label: "Page title", name: home_title, widget: string}
+              - {label: "Intro line", name: home_intro, widget: string}
+              - {label: "Search hint", name: search_hint, widget: string}
+              - {label: "'On a mission now' heading", name: urgent_title, widget: string}
+              - {label: "'Good to know' heading", name: note_title, widget: string}
+              - {label: "When a city has no answer yet", name: missing_answer, widget: string}
+              - {label: "When search finds nothing", name: no_result, widget: string}
+          - label: "Topics"
+            name: topics
+            widget: list
+            summary: "{{fields.no}} {{fields.name}}"
+            fields:
+              - {label: Number, name: no, widget: string}
+              - {label: Name, name: name, widget: string}
+              - {label: "Under the name", name: sub, widget: string}
+              - {label: "Link name", name: link, widget: string}
+      - name: amounts
+        label: "Amount names (the {curly} names)"
+        file: editor/content/amounts.json
+        format: json
+        fields:
+          - label: "Amounts"
+            name: amounts
+            widget: list
+            summary: "{{fields.no}} {{fields.name}} ({{fields.label}})"
+            fields:
+              - {label: Number, name: no, widget: string}
+              - {label: "What it is", name: label, widget: string}
+              - {label: "Name in curly brackets", name: name, widget: string, pattern: ['^[a-z_0-9]+$', "small letters and underscores"]}
+              - {label: Example, name: example, widget: string}

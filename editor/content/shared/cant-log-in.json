@@ -1,0 +1,21 @@
+{
+  "no": "Q4",
+  "id": "cant-log-in",
+  "topic": "booking-missions",
+  "question": "I can't log in to the app",
+  "needed_everywhere": true,
+  "short": "Try these in order, logging in again after each one.",
+  "steps": [
+    "Check your email and password, or tap Forgot Password.",
+    "Switch to a different network.",
+    "Update the app, then restart your phone.",
+    "Still stuck? Message your team leader."
+  ],
+  "note": "",
+  "picture": "",
+  "urgent": false,
+  "type": "shared",
+  "ready_to_send": "",
+  "contact": "",
+  "search_words": ""
+}

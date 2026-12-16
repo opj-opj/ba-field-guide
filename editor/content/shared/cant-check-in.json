@@ -1,0 +1,20 @@
+{
+  "no": "Q10",
+  "id": "cant-check-in",
+  "topic": "checking-in-and-out",
+  "question": "I can't check in",
+  "needed_everywhere": true,
+  "short": "Your pack probably isn't scanned in yet.",
+  "steps": [
+    "Scan it in the Pickup tab.",
+    "Close the app completely, open it and try again.",
+    "Still stuck? Message us in the app chat. We answer {office_hours}."
+  ],
+  "note": "",
+  "picture": "",
+  "urgent": true,
+  "type": "fill",
+  "ready_to_send": "",
+  "contact": "",
+  "search_words": ""
+}

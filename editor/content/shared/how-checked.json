@@ -1,0 +1,18 @@
+{
+  "no": "Q30",
+  "id": "how-checked",
+  "topic": "your-results",
+  "question": "How are missions checked?",
+  "needed_everywhere": true,
+  "short": "Every mission is recorded in the app and compared with other missions automatically.",
+  "steps": [
+    "That's why location stays on the whole time."
+  ],
+  "note": "",
+  "picture": "",
+  "urgent": false,
+  "type": "shared",
+  "ready_to_send": "",
+  "contact": "",
+  "search_words": ""
+}
